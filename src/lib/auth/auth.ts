@@ -10,7 +10,7 @@ import { requiresTwoFactor, verifyTotpCode } from "@/lib/auth/totp";
 import { recordAuditLog } from "@/lib/security/audit";
 
 const CredentialsSchema = z.object({
-  email: z.string().email(),
+  email: z.string().trim().email(),
   password: z.string().min(1),
   totpCode: z.string().optional(),
 });
@@ -105,7 +105,11 @@ if (process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET) {
 }
 
 export const authConfig: NextAuthConfig = {
-  adapter: PrismaAdapter(prisma),
+  trustHost: true,
+  secret: process.env.AUTH_SECRET || process.env.NEXTAUTH_SECRET,
+  ...(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET
+    ? { adapter: PrismaAdapter(prisma) }
+    : {}),
   session: {
     strategy: "jwt",
     maxAge: 60 * 60 * 8, // 8-hour short-lived session
