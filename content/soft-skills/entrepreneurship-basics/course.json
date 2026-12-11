@@ -10,10 +10,7 @@
     "Complete a structured personal reflection exercise you can reuse.",
     "Apply curated free resources to sustain long-term growth."
   ],
-  "toolsRequired": [
-    "Smartphone or Browser",
-    "Notebook / Google Docs"
-  ],
+  "toolsRequired": ["Smartphone or Browser", "Notebook / Google Docs"],
   "type": "SOFT",
   "durationWeeks": 2,
   "beginnerPriceKobo": 0,
@@ -28,10 +25,7 @@
         "Apply start with a painful problem, not a product in your weekly routine.",
         "Apply the 1-page lean canvas in your weekly routine."
       ],
-      "topics": [
-        "Start with a Painful Problem, Not a Product",
-        "The 1-Page Lean Canvas"
-      ],
+      "topics": ["Start with a Painful Problem, Not a Product", "The 1-Page Lean Canvas"],
       "lessons": [
         {
           "title": "Start with a Painful Problem, Not a Product",

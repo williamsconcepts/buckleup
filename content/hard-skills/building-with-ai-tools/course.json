@@ -872,12 +872,7 @@
         "Apply User feedback in a browser-based hands-on exercise.",
         "Deliver a verified weekly assignment meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "Live preview link",
-        "Mobile testing",
-        "User feedback",
-        "Beginner review"
-      ],
+      "topics": ["Live preview link", "Mobile testing", "User feedback", "Beginner review"],
       "lessons": [
         {
           "title": "Live preview link — Core Concepts & Walkthrough",

@@ -143,7 +143,9 @@ async function main() {
     await prisma.$disconnect();
   }
 
-  console.log(`Material generation complete: ${pdfCount} PDFs and ${pptxCount} PPTX decks created.`);
+  console.log(
+    `Material generation complete: ${pdfCount} PDFs and ${pptxCount} PPTX decks created.`
+  );
 }
 
 main().catch((err) => {

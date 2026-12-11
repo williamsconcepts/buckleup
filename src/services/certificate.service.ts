@@ -21,9 +21,14 @@ export function evaluateCertificateEligibility(
   const missing: string[] = [];
 
   if (input.totalWeeks > 0 && input.completedWeeks < input.totalWeeks) {
-    missing.push(`Complete all ${input.totalWeeks} weeks (${input.completedWeeks}/${input.totalWeeks} done).`);
+    missing.push(
+      `Complete all ${input.totalWeeks} weeks (${input.completedWeeks}/${input.totalWeeks} done).`
+    );
   }
-  if (input.totalRequiredAssignments > 0 && input.passedAssignments < input.totalRequiredAssignments) {
+  if (
+    input.totalRequiredAssignments > 0 &&
+    input.passedAssignments < input.totalRequiredAssignments
+  ) {
     missing.push(
       `Pass all graded assignments (${input.passedAssignments}/${input.totalRequiredAssignments} passed).`
     );
@@ -104,13 +109,16 @@ export async function generateCertificatePdfBytes(input: CertificatePdfInput): P
     color: navy,
   });
 
-  page.drawText("has successfully completed all coursework, graded assignments, and assessments for", {
-    x: 68,
-    y: 318,
-    size: 13,
-    font: regularFont,
-    color: slate,
-  });
+  page.drawText(
+    "has successfully completed all coursework, graded assignments, and assessments for",
+    {
+      x: 68,
+      y: 318,
+      size: 13,
+      font: regularFont,
+      color: slate,
+    }
+  );
 
   page.drawText(input.courseTitle, {
     x: 68,

@@ -79,7 +79,11 @@ export function canStudentSubmit(params: {
       reason: "This assignment has already been graded and cannot be overwritten.",
     };
   }
-  if (params.dueAt && (params.now ?? new Date()) > params.dueAt && params.existingStatus !== "RESUBMIT_REQUESTED") {
+  if (
+    params.dueAt &&
+    (params.now ?? new Date()) > params.dueAt &&
+    params.existingStatus !== "RESUBMIT_REQUESTED"
+  ) {
     return {
       allowed: false,
       reason: "The submission deadline has passed.",

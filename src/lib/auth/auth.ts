@@ -5,11 +5,7 @@ import { PrismaAdapter } from "@auth/prisma-adapter";
 import type { Role } from "@prisma/client";
 import { z } from "zod";
 import { prisma } from "@/lib/db/prisma";
-import {
-  getNextLockoutState,
-  isAccountLocked,
-  verifyPassword,
-} from "@/lib/auth/password";
+import { getNextLockoutState, isAccountLocked, verifyPassword } from "@/lib/auth/password";
 import { requiresTwoFactor, verifyTotpCode } from "@/lib/auth/totp";
 import { recordAuditLog } from "@/lib/security/audit";
 

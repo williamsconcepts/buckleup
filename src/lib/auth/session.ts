@@ -1,10 +1,6 @@
 import type { Role } from "@prisma/client";
 import { auth } from "@/lib/auth/auth";
-import {
-  assertAuthenticated,
-  assertRole,
-  type AuthenticatedUser,
-} from "@/lib/auth/rbac";
+import { assertAuthenticated, assertRole, type AuthenticatedUser } from "@/lib/auth/rbac";
 
 export async function getCurrentUser(): Promise<AuthenticatedUser | null> {
   const session = await auth();

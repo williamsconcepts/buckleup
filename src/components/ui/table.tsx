@@ -15,27 +15,24 @@ export function TableHeader({
 }: React.HTMLAttributes<HTMLTableSectionElement>) {
   return (
     <thead
-      className={cn("border-b border-tint-mid bg-tint-soft text-caption uppercase tracking-wide text-slate-heading", className)}
+      className={cn(
+        "border-b border-tint-mid bg-tint-soft text-caption uppercase tracking-wide text-slate-heading",
+        className
+      )}
       {...props}
     />
   );
 }
 
-export function TableBody({
-  className,
-  ...props
-}: React.HTMLAttributes<HTMLTableSectionElement>) {
+export function TableBody({ className, ...props }: React.HTMLAttributes<HTMLTableSectionElement>) {
   return <tbody className={cn("divide-y divide-tint-mid", className)} {...props} />;
 }
 
 export function TableRow({ className, ...props }: React.HTMLAttributes<HTMLTableRowElement>) {
-  return <tr className={cn("transition-colors hover:bg-tint-soft/60", className)} {...props} />;
+  return <tr className={cn("hover:bg-tint-soft/60 transition-colors", className)} {...props} />;
 }
 
-export function TableHead({
-  className,
-  ...props
-}: React.ThHTMLAttributes<HTMLTableCellElement>) {
+export function TableHead({ className, ...props }: React.ThHTMLAttributes<HTMLTableCellElement>) {
   return <th className={cn("px-4 py-3 font-semibold", className)} {...props} />;
 }
 
@@ -46,7 +43,7 @@ export function TableCell({
 }: React.TdHTMLAttributes<HTMLTableCellElement> & { numeric?: boolean }) {
   return (
     <td
-      className={cn("px-4 py-3 text-slate-body", numeric && "tabular-nums text-right", className)}
+      className={cn("px-4 py-3 text-slate-body", numeric && "text-right tabular-nums", className)}
       {...props}
     />
   );

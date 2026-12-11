@@ -22,7 +22,15 @@ export async function GET() {
       include: { actor: { select: { email: true, role: true } } },
     });
 
-    const header = ["Timestamp", "ActorEmail", "ActorRole", "Action", "EntityType", "EntityId", "IP"];
+    const header = [
+      "Timestamp",
+      "ActorEmail",
+      "ActorRole",
+      "Action",
+      "EntityType",
+      "EntityId",
+      "IP",
+    ];
     const rows = logs.map((l) => [
       l.createdAt.toISOString(),
       l.actor?.email ?? "system",

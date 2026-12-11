@@ -166,7 +166,7 @@ export default async function LearnCoursePage({
                           <BookOpen className="h-3.5 w-3.5" aria-hidden="true" /> Lesson {idx + 1} ·{" "}
                           {lesson.type}
                         </span>
-                        <span className="tabular-nums text-caption text-slate-muted">
+                        <span className="text-caption tabular-nums text-slate-muted">
                           {lesson.durationMinutes ?? 15} mins
                         </span>
                       </div>
@@ -195,7 +195,7 @@ export default async function LearnCoursePage({
                   <CardHeader>
                     <div className="flex items-center justify-between">
                       <Badge variant="orange">Graded Assignment</Badge>
-                      <span className="tabular-nums text-caption font-semibold text-navy">
+                      <span className="text-caption font-semibold tabular-nums text-navy">
                         Max Score: {activeWeek.assignment.maxScore}
                       </span>
                     </div>
@@ -211,7 +211,7 @@ export default async function LearnCoursePage({
                             <span>
                               <strong>{r.criterion}:</strong> {r.description}
                             </span>
-                            <span className="tabular-nums font-semibold text-navy">
+                            <span className="font-semibold tabular-nums text-navy">
                               {r.points} pts
                             </span>
                           </li>

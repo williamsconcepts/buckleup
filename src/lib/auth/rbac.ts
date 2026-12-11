@@ -94,9 +94,7 @@ export function getDashboardPathForRole(role: Role): string {
   }
 }
 
-export function assertAuthenticated(
-  user: AuthenticatedUser | null | undefined
-): AuthenticatedUser {
+export function assertAuthenticated(user: AuthenticatedUser | null | undefined): AuthenticatedUser {
   if (!user) {
     throw new AuthorizationError("Authentication required.", 401);
   }

@@ -8,6 +8,7 @@
 - **Tools**: Lovable (Free Tier), Vercel v0 / Bolt.new, Supabase (Free Tier), GitHub
 
 ## Target Outcomes
+
 - Write clear PRDs, user flows, and data models that AI builders execute accurately.
 - Build responsive multi-page apps iteratively using Lovable and similar AI tools.
 - Connect authentication, PostgreSQL databases, and form validation cleanly.
@@ -16,11 +17,13 @@
 ## Weekly Curriculum
 
 ### Week 1 (BEGINNER): The AI-Assisted Builder Mindset & Tool Landscape
+
 Week 1 of Building with AI Tools focuses on Lovable, Bolt, v0 & Replit, What AI builds well vs poorly, Product thinking first, Scoping an MVP, with hands-on exercises and a graded deliverable.
 
 **Topics:** Lovable, Bolt, v0 & Replit · What AI builds well vs poorly · Product thinking first · Scoping an MVP
 
 **Lessons:**
+
 1. Lovable, Bolt, v0 & Replit — Core Concepts & Walkthrough (VIDEO, 18m)
 2. What AI builds well vs poorly — Core Concepts & Walkthrough (TEXT, 14m)
 3. Product thinking first — Core Concepts & Walkthrough (TEXT, 14m)
@@ -33,11 +36,13 @@ Week 1 of Building with AI Tools focuses on Lovable, Bolt, v0 & Replit, What AI 
 **Quiz:** 5 auto-graded questions.
 
 ### Week 2 (BEGINNER): Writing Product Specs & User Flows for AI
+
 Week 2 of Building with AI Tools focuses on One-page PRD, User stories & acceptance criteria, Screen-by-screen inventory, Avoiding scope creep, with hands-on exercises and a graded deliverable.
 
 **Topics:** One-page PRD · User stories & acceptance criteria · Screen-by-screen inventory · Avoiding scope creep
 
 **Lessons:**
+
 1. One-page PRD — Core Concepts & Walkthrough (VIDEO, 18m)
 2. User stories & acceptance criteria — Core Concepts & Walkthrough (TEXT, 14m)
 3. Screen-by-screen inventory — Core Concepts & Walkthrough (TEXT, 14m)
@@ -50,11 +55,13 @@ Week 2 of Building with AI Tools focuses on One-page PRD, User stories & accepta
 **Quiz:** 5 auto-graded questions.
 
 ### Week 3 (BEGINNER): Iterative UI Prompting & Brand Consistency
+
 Week 3 of Building with AI Tools focuses on Setting color & typography rules, Avoiding generic AI templates, Responsive mobile checks, Targeted component edits, with hands-on exercises and a graded deliverable.
 
 **Topics:** Setting color & typography rules · Avoiding generic AI templates · Responsive mobile checks · Targeted component edits
 
 **Lessons:**
+
 1. Setting color & typography rules — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Avoiding generic AI templates — Core Concepts & Walkthrough (TEXT, 14m)
 3. Responsive mobile checks — Core Concepts & Walkthrough (TEXT, 14m)
@@ -67,11 +74,13 @@ Week 3 of Building with AI Tools focuses on Setting color & typography rules, Av
 **Quiz:** 5 auto-graded questions.
 
 ### Week 4 (BEGINNER): Interactive State, Forms & Validations
+
 Week 4 of Building with AI Tools focuses on Client state & filtering, Form validation UX, Empty/loading/error states, Testing edge cases, with hands-on exercises and a graded deliverable.
 
 **Topics:** Client state & filtering · Form validation UX · Empty/loading/error states · Testing edge cases
 
 **Lessons:**
+
 1. Client state & filtering — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Form validation UX — Core Concepts & Walkthrough (TEXT, 14m)
 3. Empty/loading/error states — Core Concepts & Walkthrough (TEXT, 14m)
@@ -84,11 +93,13 @@ Week 4 of Building with AI Tools focuses on Client state & filtering, Form valid
 **Quiz:** 5 auto-graded questions.
 
 ### Week 5 (BEGINNER): Debugging AI-Generated Code Effectively
+
 Week 5 of Building with AI Tools focuses on Reading console & network errors, Targeted bug-fix prompts, GitHub sync & rollback, Preventing prompt loops, with hands-on exercises and a graded deliverable.
 
 **Topics:** Reading console & network errors · Targeted bug-fix prompts · GitHub sync & rollback · Preventing prompt loops
 
 **Lessons:**
+
 1. Reading console & network errors — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Targeted bug-fix prompts — Core Concepts & Walkthrough (TEXT, 14m)
 3. GitHub sync & rollback — Core Concepts & Walkthrough (TEXT, 14m)
@@ -101,11 +112,13 @@ Week 5 of Building with AI Tools focuses on Reading console & network errors, Ta
 **Quiz:** 5 auto-graded questions.
 
 ### Week 6 (BEGINNER): Beginner Milestone: Deployed Interactive MVP
+
 Week 6 of Building with AI Tools focuses on Live preview link, Mobile testing, User feedback, Beginner review, with hands-on exercises and a graded deliverable.
 
 **Topics:** Live preview link · Mobile testing · User feedback · Beginner review
 
 **Lessons:**
+
 1. Live preview link — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Mobile testing — Core Concepts & Walkthrough (TEXT, 14m)
 3. User feedback — Core Concepts & Walkthrough (TEXT, 14m)
@@ -118,11 +131,13 @@ Week 6 of Building with AI Tools focuses on Live preview link, Mobile testing, U
 **Quiz:** 5 auto-graded questions.
 
 ### Week 7 (INTERMEDIATE): Connecting a Real Database (Supabase / Postgres)
+
 Week 7 of Building with AI Tools focuses on Tables & relationships, CRUD operations, Environment variables, Persisting user data, with hands-on exercises and a graded deliverable.
 
 **Topics:** Tables & relationships · CRUD operations · Environment variables · Persisting user data
 
 **Lessons:**
+
 1. Tables & relationships — Core Concepts & Walkthrough (VIDEO, 18m)
 2. CRUD operations — Core Concepts & Walkthrough (TEXT, 14m)
 3. Environment variables — Core Concepts & Walkthrough (TEXT, 14m)
@@ -135,11 +150,13 @@ Week 7 of Building with AI Tools focuses on Tables & relationships, CRUD operati
 **Quiz:** 5 auto-graded questions.
 
 ### Week 8 (INTERMEDIATE): Authentication, Roles & Row-Level Security (RLS)
+
 Week 8 of Building with AI Tools focuses on Email/password auth, Protected routes, Why RLS matters, Preventing data leaks, with hands-on exercises and a graded deliverable.
 
 **Topics:** Email/password auth · Protected routes · Why RLS matters · Preventing data leaks
 
 **Lessons:**
+
 1. Email/password auth — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Protected routes — Core Concepts & Walkthrough (TEXT, 14m)
 3. Why RLS matters — Core Concepts & Walkthrough (TEXT, 14m)
@@ -152,11 +169,13 @@ Week 8 of Building with AI Tools focuses on Email/password auth, Protected route
 **Quiz:** 5 auto-graded questions.
 
 ### Week 9 (INTERMEDIATE): Integrating External APIs, Email & Payments
+
 Week 9 of Building with AI Tools focuses on Webhooks & server functions, Transactional emails, Paystack checkout overview, Keeping secrets server-side, with hands-on exercises and a graded deliverable.
 
 **Topics:** Webhooks & server functions · Transactional emails · Paystack checkout overview · Keeping secrets server-side
 
 **Lessons:**
+
 1. Webhooks & server functions — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Transactional emails — Core Concepts & Walkthrough (TEXT, 14m)
 3. Paystack checkout overview — Core Concepts & Walkthrough (TEXT, 14m)
@@ -169,11 +188,13 @@ Week 9 of Building with AI Tools focuses on Webhooks & server functions, Transac
 **Quiz:** 5 auto-graded questions.
 
 ### Week 10 (INTERMEDIATE): Automations & AI Features Inside Your App
+
 Week 10 of Building with AI Tools focuses on Adding AI summarize/classify endpoints, Rate limiting API calls, Cost caps, Fallback UX, with hands-on exercises and a graded deliverable.
 
 **Topics:** Adding AI summarize/classify endpoints · Rate limiting API calls · Cost caps · Fallback UX
 
 **Lessons:**
+
 1. Adding AI summarize/classify endpoints — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Rate limiting API calls — Core Concepts & Walkthrough (TEXT, 14m)
 3. Cost caps — Core Concepts & Walkthrough (TEXT, 14m)
@@ -186,11 +207,13 @@ Week 10 of Building with AI Tools focuses on Adding AI summarize/classify endpoi
 **Quiz:** 5 auto-graded questions.
 
 ### Week 11 (INTERMEDIATE): Security, Performance & QA Audit for AI Apps
+
 Week 11 of Building with AI Tools focuses on Checking exposed API keys, Input sanitization, Mobile Lighthouse audit, Writing smoke tests, with hands-on exercises and a graded deliverable.
 
 **Topics:** Checking exposed API keys · Input sanitization · Mobile Lighthouse audit · Writing smoke tests
 
 **Lessons:**
+
 1. Checking exposed API keys — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Input sanitization — Core Concepts & Walkthrough (TEXT, 14m)
 3. Mobile Lighthouse audit — Core Concepts & Walkthrough (TEXT, 14m)
@@ -203,11 +226,13 @@ Week 11 of Building with AI Tools focuses on Checking exposed API keys, Input sa
 **Quiz:** 5 auto-graded questions.
 
 ### Week 12 (INTERMEDIATE): Capstone Project: Launch Your Live Full-Stack App
+
 Week 12 of Building with AI Tools focuses on Custom domain / Vercel deploy, Demo video / walkthrough, Portfolio README, Launch checklist, with hands-on exercises and a graded deliverable.
 
 **Topics:** Custom domain / Vercel deploy · Demo video / walkthrough · Portfolio README · Launch checklist
 
 **Lessons:**
+
 1. Custom domain / Vercel deploy — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Demo video / walkthrough — Core Concepts & Walkthrough (TEXT, 14m)
 3. Portfolio README — Core Concepts & Walkthrough (TEXT, 14m)

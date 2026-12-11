@@ -11,11 +11,7 @@
     "Handle missing values, duplicates, date parsing, and outliers systematically.",
     "Create clear publication-ready charts and a reproducible capstone notebook."
   ],
-  "toolsRequired": [
-    "Google Colab (Free Browser Notebooks)",
-    "Kaggle Datasets",
-    "GitHub"
-  ],
+  "toolsRequired": ["Google Colab (Free Browser Notebooks)", "Kaggle Datasets", "GitHub"],
   "type": "HARD",
   "durationWeeks": 12,
   "beginnerPriceKobo": 3500000,
@@ -199,12 +195,7 @@
         "Apply if/elif/else in a browser-based hands-on exercise.",
         "Deliver a verified weekly assignment meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "Lists & slicing",
-        "Dictionaries",
-        "if/elif/else",
-        "for loops"
-      ],
+      "topics": ["Lists & slicing", "Dictionaries", "if/elif/else", "for loops"],
       "lessons": [
         {
           "title": "Lists & slicing — Core Concepts & Walkthrough",
@@ -703,12 +694,7 @@
         "Apply assign() & vectorized ops in a browser-based hands-on exercise.",
         "Deliver a verified weekly assignment meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "Boolean masks",
-        "query() syntax",
-        "assign() & vectorized ops",
-        "value_counts()"
-      ],
+      "topics": ["Boolean masks", "query() syntax", "assign() & vectorized ops", "value_counts()"],
       "lessons": [
         {
           "title": "Boolean masks — Core Concepts & Walkthrough",
@@ -1207,12 +1193,7 @@
         "Apply merge() (inner/left) in a browser-based hands-on exercise.",
         "Deliver a verified weekly assignment meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "groupby() & agg()",
-        "pivot_table()",
-        "merge() (inner/left)",
-        "concat()"
-      ],
+      "topics": ["groupby() & agg()", "pivot_table()", "merge() (inner/left)", "concat()"],
       "lessons": [
         {
           "title": "groupby() & agg() — Core Concepts & Walkthrough",

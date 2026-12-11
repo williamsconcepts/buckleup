@@ -3,7 +3,11 @@
 import * as React from "react";
 import { Alert } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
-import { gradeQuizAttempt, type QuizGradeResult, type QuizQuestion } from "@/services/learning.service";
+import {
+  gradeQuizAttempt,
+  type QuizGradeResult,
+  type QuizQuestion,
+} from "@/services/learning.service";
 
 export function QuizRunner({
   weekNumber,
@@ -21,10 +25,13 @@ export function QuizRunner({
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-4 rounded-lg border border-tint-mid bg-white p-5">
+    <form
+      onSubmit={handleSubmit}
+      className="space-y-4 rounded-lg border border-tint-mid bg-white p-5"
+    >
       <div className="flex items-center justify-between border-b border-tint-mid pb-3">
         <h3 className="text-h4 text-navy">Week {weekNumber} Knowledge Check</h3>
-        <span className="tabular-nums text-caption text-slate-muted">
+        <span className="text-caption tabular-nums text-slate-muted">
           {questions.length} questions · Pass mark 70%
         </span>
       </div>

@@ -29,7 +29,7 @@ export default function AdminDashboardPage() {
         <Card>
           <CardHeader>
             <CardDescription>Catalog Courses</CardDescription>
-            <CardTitle className="tabular-nums text-h1">{SEED_COURSES.length}</CardTitle>
+            <CardTitle className="text-h1 tabular-nums">{SEED_COURSES.length}</CardTitle>
             <p className="text-caption text-slate-muted">
               {hardCount} Hard Skills · {softCount} Free Soft Skills
             </p>
@@ -38,14 +38,14 @@ export default function AdminDashboardPage() {
         <Card>
           <CardHeader>
             <CardDescription>Active Enrollments</CardDescription>
-            <CardTitle className="tabular-nums text-h1">1,284</CardTitle>
+            <CardTitle className="text-h1 tabular-nums">1,284</CardTitle>
             <p className="text-caption text-success-text">Across 5 categories</p>
           </CardHeader>
         </Card>
         <Card>
           <CardHeader>
             <CardDescription>Verified Revenue (NGN)</CardDescription>
-            <CardTitle className="tabular-nums text-h1 text-navy">
+            <CardTitle className="text-h1 tabular-nums text-navy">
               {formatNgnFromKobo(1425000000)}
             </CardTitle>
             <p className="text-caption text-slate-muted">Paystack verified</p>
@@ -54,7 +54,7 @@ export default function AdminDashboardPage() {
         <Card>
           <CardHeader>
             <CardDescription>Pending Price Approvals</CardDescription>
-            <CardTitle className="tabular-nums text-h1 text-brand-orange-accessible">2</CardTitle>
+            <CardTitle className="text-h1 tabular-nums text-brand-orange-accessible">2</CardTitle>
             <p className="text-caption text-slate-muted">Requires admin review</p>
           </CardHeader>
         </Card>
@@ -95,7 +95,9 @@ export default function AdminDashboardPage() {
             </TableHeader>
             <TableBody>
               <TableRow>
-                <TableCell className="font-mono text-caption text-navy">PRICE_RULE_UPDATED</TableCell>
+                <TableCell className="font-mono text-caption text-navy">
+                  PRICE_RULE_UPDATED
+                </TableCell>
                 <TableCell>Web Development Category</TableCell>
                 <TableCell>admin@buckleupacademy.org</TableCell>
                 <TableCell>

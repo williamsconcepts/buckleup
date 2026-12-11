@@ -4,13 +4,7 @@ import { Search } from "lucide-react";
 import { PublicFooter, PublicHeader } from "@/components/layout/portal-shell";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import {
-  Card,
-  CardDescription,
-  CardFooter,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
+import { Card, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input, Select } from "@/components/ui/input";
 import { StateBlock } from "@/components/ui/state-block";
 import { SEED_CATEGORIES, SEED_COURSES } from "@/lib/db/seed-data";
@@ -135,9 +129,11 @@ export default async function CatalogPage({
                   <CardHeader>
                     <div className="flex items-center justify-between gap-2">
                       <Badge variant={isSoft ? "success" : "navy"}>
-                        {isSoft ? "Free Soft Skill" : categoryMap.get(course.categorySlug) ?? "Hard Skill"}
+                        {isSoft
+                          ? "Free Soft Skill"
+                          : (categoryMap.get(course.categorySlug) ?? "Hard Skill")}
                       </Badge>
-                      <span className="tabular-nums text-caption text-slate-muted">
+                      <span className="text-caption tabular-nums text-slate-muted">
                         {course.durationWeeks} {course.durationWeeks === 1 ? "Week" : "Weeks"}
                       </span>
                     </div>
@@ -149,7 +145,7 @@ export default async function CatalogPage({
                       <p className="text-caption text-slate-muted">
                         {isSoft ? "Self-paced" : "Beginner / Intermediate"}
                       </p>
-                      <p className="tabular-nums text-small font-semibold text-navy">
+                      <p className="text-small font-semibold tabular-nums text-navy">
                         {isSoft
                           ? "Free"
                           : `${formatNgnFromKobo(beginner?.priceKobo ?? 0)} / ${formatNgnFromKobo(

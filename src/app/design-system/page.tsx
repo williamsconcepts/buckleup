@@ -79,9 +79,7 @@ export default function DesignSystemPage() {
             <div className="flex h-8 w-8 items-center justify-center rounded-md bg-brand-orange text-navy">
               <GraduationCap className="h-5 w-5" aria-hidden="true" />
             </div>
-            <span className="text-body font-bold tracking-tight text-white">
-              Buckle Up Academy
-            </span>
+            <span className="text-body font-bold tracking-tight text-white">Buckle Up Academy</span>
             <Badge variant="orange" className="ml-2">
               Design System v1
             </Badge>
@@ -144,14 +142,14 @@ export default function DesignSystemPage() {
                     style={{ backgroundColor: token.hex, color: token.textHex }}
                   >
                     <span className="text-small font-semibold">{token.name}</span>
-                    <span className="tabular-nums rounded bg-black/15 px-1.5 py-0.5 text-caption font-medium">
+                    <span className="rounded bg-black/15 px-1.5 py-0.5 text-caption font-medium tabular-nums">
                       {token.hex}
                     </span>
                   </div>
                   <div className="space-y-1.5 p-3">
                     <div className="flex items-center justify-between text-caption">
                       <code className="text-brand-blue">{token.cssVar}</code>
-                      <span className="tabular-nums font-semibold text-navy">
+                      <span className="font-semibold tabular-nums text-navy">
                         {ratio}:1 {passesAA ? "AA" : "Graphical"}
                       </span>
                     </div>
@@ -197,7 +195,7 @@ export default function DesignSystemPage() {
               <span className="text-caption text-slate-muted">Lesson &amp; paragraph text</span>
             </div>
             <div className="flex flex-col justify-between gap-2 p-4 sm:flex-row sm:items-baseline">
-              <span className="tabular-nums text-h4 text-navy">
+              <span className="text-h4 tabular-nums text-navy">
                 ₦35,000 &nbsp;|&nbsp; ₦45,000 &nbsp;|&nbsp; Week 04 of 12 (33%)
               </span>
               <span className="text-caption text-slate-muted">Tabular numerals</span>
@@ -317,7 +315,7 @@ export default function DesignSystemPage() {
                 <CardHeader>
                   <div className="flex items-center justify-between">
                     <Badge variant="navy">Hard Skill</Badge>
-                    <span className="tabular-nums text-caption font-medium text-slate-muted">
+                    <span className="text-caption font-medium tabular-nums text-slate-muted">
                       12 Weeks
                     </span>
                   </div>
@@ -328,7 +326,7 @@ export default function DesignSystemPage() {
                   </CardDescription>
                 </CardHeader>
                 <CardFooter>
-                  <span className="tabular-nums text-h4 text-navy">
+                  <span className="text-h4 tabular-nums text-navy">
                     {formatNgnFromKobo(3000000)}
                   </span>
                   <Button size="sm" variant="primary">
@@ -351,11 +349,11 @@ export default function DesignSystemPage() {
                 <CardContent className="space-y-2">
                   <div className="flex items-center justify-between rounded border border-tint-mid bg-white px-3 py-2 text-small">
                     <span>Week 02 Guide (PDF)</span>
-                    <span className="tabular-nums text-caption text-slate-muted">420 KB</span>
+                    <span className="text-caption tabular-nums text-slate-muted">420 KB</span>
                   </div>
                   <div className="flex items-center justify-between rounded border border-tint-mid bg-white px-3 py-2 text-small">
                     <span>Week 02 Slides (PPTX)</span>
-                    <span className="tabular-nums text-caption text-slate-muted">890 KB</span>
+                    <span className="text-caption tabular-nums text-slate-muted">890 KB</span>
                   </div>
                 </CardContent>
                 <CardFooter>

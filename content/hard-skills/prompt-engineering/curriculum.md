@@ -8,6 +8,7 @@
 - **Tools**: Google AI Studio (Free), ChatGPT / Gemini Web (Free), Google Docs / Sheets
 
 ## Target Outcomes
+
 - Write clear, structured prompts using Role, Context, Task, Constraints, and Output Format.
 - Apply few-shot prompting, step-by-step reasoning, and self-critique loops.
 - Detect hallucinations, verify facts, and enforce strict JSON/table output schemas.
@@ -16,11 +17,13 @@
 ## Weekly Curriculum
 
 ### Week 1 (BEGINNER): How Large Language Models Actually Work
+
 Week 1 of Prompt Engineering focuses on Tokens & context windows, Next-token prediction, Temperature & determinism, Strengths & blind spots, with hands-on exercises and a graded deliverable.
 
 **Topics:** Tokens & context windows · Next-token prediction · Temperature & determinism · Strengths & blind spots
 
 **Lessons:**
+
 1. Tokens & context windows — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Next-token prediction — Core Concepts & Walkthrough (TEXT, 14m)
 3. Temperature & determinism — Core Concepts & Walkthrough (TEXT, 14m)
@@ -33,11 +36,13 @@ Week 1 of Prompt Engineering focuses on Tokens & context windows, Next-token pre
 **Quiz:** 5 auto-graded questions.
 
 ### Week 2 (BEGINNER): The Structured Prompt Framework (RCTCF)
+
 Week 2 of Prompt Engineering focuses on Role & audience, Context & constraints, Task decomposition, Explicit output format, with hands-on exercises and a graded deliverable.
 
 **Topics:** Role & audience · Context & constraints · Task decomposition · Explicit output format
 
 **Lessons:**
+
 1. Role & audience — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Context & constraints — Core Concepts & Walkthrough (TEXT, 14m)
 3. Task decomposition — Core Concepts & Walkthrough (TEXT, 14m)
@@ -50,11 +55,13 @@ Week 2 of Prompt Engineering focuses on Role & audience, Context & constraints, 
 **Quiz:** 5 auto-graded questions.
 
 ### Week 3 (BEGINNER): Few-Shot Prompting & Tone Control
+
 Week 3 of Prompt Engineering focuses on Zero-shot vs few-shot, Selecting diverse examples, Brand voice alignment, Avoiding robotic AI phrasing, with hands-on exercises and a graded deliverable.
 
 **Topics:** Zero-shot vs few-shot · Selecting diverse examples · Brand voice alignment · Avoiding robotic AI phrasing
 
 **Lessons:**
+
 1. Zero-shot vs few-shot — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Selecting diverse examples — Core Concepts & Walkthrough (TEXT, 14m)
 3. Brand voice alignment — Core Concepts & Walkthrough (TEXT, 14m)
@@ -67,11 +74,13 @@ Week 3 of Prompt Engineering focuses on Zero-shot vs few-shot, Selecting diverse
 **Quiz:** 5 auto-graded questions.
 
 ### Week 4 (BEGINNER): Structured Outputs: Tables, Markdown & JSON
+
 Week 4 of Prompt Engineering focuses on Enforcing schemas, Extracting fields from messy text, Handling missing values, Validation checks, with hands-on exercises and a graded deliverable.
 
 **Topics:** Enforcing schemas · Extracting fields from messy text · Handling missing values · Validation checks
 
 **Lessons:**
+
 1. Enforcing schemas — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Extracting fields from messy text — Core Concepts & Walkthrough (TEXT, 14m)
 3. Handling missing values — Core Concepts & Walkthrough (TEXT, 14m)
@@ -84,11 +93,13 @@ Week 4 of Prompt Engineering focuses on Enforcing schemas, Extracting fields fro
 **Quiz:** 5 auto-graded questions.
 
 ### Week 5 (BEGINNER): Reasoning, Decomposition & Prompt Chaining
+
 Week 5 of Prompt Engineering focuses on Breaking complex tasks into steps, Sequential prompt chains, Draft -> Critique -> Revise, Verification prompts, with hands-on exercises and a graded deliverable.
 
 **Topics:** Breaking complex tasks into steps · Sequential prompt chains · Draft -> Critique -> Revise · Verification prompts
 
 **Lessons:**
+
 1. Breaking complex tasks into steps — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Sequential prompt chains — Core Concepts & Walkthrough (TEXT, 14m)
 3. Draft -> Critique -> Revise — Core Concepts & Walkthrough (TEXT, 14m)
@@ -101,11 +112,13 @@ Week 5 of Prompt Engineering focuses on Breaking complex tasks into steps, Seque
 **Quiz:** 5 auto-graded questions.
 
 ### Week 6 (BEGINNER): Beginner Milestone: Personal Productivity Prompt Kit
+
 Week 6 of Prompt Engineering focuses on Organizing prompt libraries, Version notes, Time-saved benchmarks, Beginner review, with hands-on exercises and a graded deliverable.
 
 **Topics:** Organizing prompt libraries · Version notes · Time-saved benchmarks · Beginner review
 
 **Lessons:**
+
 1. Organizing prompt libraries — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Version notes — Core Concepts & Walkthrough (TEXT, 14m)
 3. Time-saved benchmarks — Core Concepts & Walkthrough (TEXT, 14m)
@@ -118,11 +131,13 @@ Week 6 of Prompt Engineering focuses on Organizing prompt libraries, Version not
 **Quiz:** 5 auto-graded questions.
 
 ### Week 7 (INTERMEDIATE): Preventing Hallucinations & Grounding with Sources
+
 Week 7 of Prompt Engineering focuses on Why hallucinations happen, Grounding in provided text, Citation requirements, Abstention ('I don't know'), with hands-on exercises and a graded deliverable.
 
 **Topics:** Why hallucinations happen · Grounding in provided text · Citation requirements · Abstention ('I don't know')
 
 **Lessons:**
+
 1. Why hallucinations happen — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Grounding in provided text — Core Concepts & Walkthrough (TEXT, 14m)
 3. Citation requirements — Core Concepts & Walkthrough (TEXT, 14m)
@@ -135,11 +150,13 @@ Week 7 of Prompt Engineering focuses on Why hallucinations happen, Grounding in 
 **Quiz:** 5 auto-graded questions.
 
 ### Week 8 (INTERMEDIATE): Prompt Evaluation & Rubric Testing
+
 Week 8 of Prompt Engineering focuses on Test sets & edge cases, Pass/fail rubrics, Comparing prompt v1 vs v2, Regression tracking, with hands-on exercises and a graded deliverable.
 
 **Topics:** Test sets & edge cases · Pass/fail rubrics · Comparing prompt v1 vs v2 · Regression tracking
 
 **Lessons:**
+
 1. Test sets & edge cases — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Pass/fail rubrics — Core Concepts & Walkthrough (TEXT, 14m)
 3. Comparing prompt v1 vs v2 — Core Concepts & Walkthrough (TEXT, 14m)
@@ -152,11 +169,13 @@ Week 8 of Prompt Engineering focuses on Test sets & edge cases, Pass/fail rubric
 **Quiz:** 5 auto-graded questions.
 
 ### Week 9 (INTERMEDIATE): Multimodal Prompting (Images, PDFs & Tables)
+
 Week 9 of Prompt Engineering focuses on Analyzing receipts & charts, Summarizing long PDFs, Extracting tables from scans, Verification habits, with hands-on exercises and a graded deliverable.
 
 **Topics:** Analyzing receipts & charts · Summarizing long PDFs · Extracting tables from scans · Verification habits
 
 **Lessons:**
+
 1. Analyzing receipts & charts — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Summarizing long PDFs — Core Concepts & Walkthrough (TEXT, 14m)
 3. Extracting tables from scans — Core Concepts & Walkthrough (TEXT, 14m)
@@ -169,11 +188,13 @@ Week 9 of Prompt Engineering focuses on Analyzing receipts & charts, Summarizing
 **Quiz:** 5 auto-graded questions.
 
 ### Week 10 (INTERMEDIATE): Data, Coding & Spreadsheet Prompting
+
 Week 10 of Prompt Engineering focuses on Generating Excel & SQL formulas, Explaining errors, Writing test cases, Reviewing AI code safely, with hands-on exercises and a graded deliverable.
 
 **Topics:** Generating Excel & SQL formulas · Explaining errors · Writing test cases · Reviewing AI code safely
 
 **Lessons:**
+
 1. Generating Excel & SQL formulas — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Explaining errors — Core Concepts & Walkthrough (TEXT, 14m)
 3. Writing test cases — Core Concepts & Walkthrough (TEXT, 14m)
@@ -186,11 +207,13 @@ Week 10 of Prompt Engineering focuses on Generating Excel & SQL formulas, Explai
 **Quiz:** 5 auto-graded questions.
 
 ### Week 11 (INTERMEDIATE): AI Safety, Privacy, NDPR & Prompt Injection
+
 Week 11 of Prompt Engineering focuses on PII redaction before prompting, Prompt injection attacks, Copyright & attribution, Organizational AI policies, with hands-on exercises and a graded deliverable.
 
 **Topics:** PII redaction before prompting · Prompt injection attacks · Copyright & attribution · Organizational AI policies
 
 **Lessons:**
+
 1. PII redaction before prompting — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Prompt injection attacks — Core Concepts & Walkthrough (TEXT, 14m)
 3. Copyright & attribution — Core Concepts & Walkthrough (TEXT, 14m)
@@ -203,11 +226,13 @@ Week 11 of Prompt Engineering focuses on PII redaction before prompting, Prompt 
 **Quiz:** 5 auto-graded questions.
 
 ### Week 12 (INTERMEDIATE): Capstone Project: Evaluated Domain Prompt Playbook
+
 Week 12 of Prompt Engineering focuses on 10-template playbook, Edge-case test matrix, Usage SOP, Portfolio publish, with hands-on exercises and a graded deliverable.
 
 **Topics:** 10-template playbook · Edge-case test matrix · Usage SOP · Portfolio publish
 
 **Lessons:**
+
 1. 10-template playbook — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Edge-case test matrix — Core Concepts & Walkthrough (TEXT, 14m)
 3. Usage SOP — Core Concepts & Walkthrough (TEXT, 14m)

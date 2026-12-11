@@ -55,10 +55,13 @@ export async function generateWeeklyGuidePdf(
       font: bold,
       color: rgb(254 / 255, 161 / 255, 103 / 255),
     });
-    page.drawText(
-      sanitizePdfText(`${course.title} | Week ${week.weekNumber} (${week.level})`),
-      { x: 40, y: 792, size: 15, font: bold, color: WHITE }
-    );
+    page.drawText(sanitizePdfText(`${course.title} | Week ${week.weekNumber} (${week.level})`), {
+      x: 40,
+      y: 792,
+      size: 15,
+      font: bold,
+      color: WHITE,
+    });
   };
 
   const ensureSpace = (needed: number) => {
@@ -158,13 +161,25 @@ export async function generateSoftSkillSummaryPdf(
     font: bold,
     color: rgb(254 / 255, 161 / 255, 103 / 255),
   });
-  page.drawText(sanitizePdfText(course.title), { x: 40, y: 790, size: 17, font: bold, color: WHITE });
+  page.drawText(sanitizePdfText(course.title), {
+    x: 40,
+    y: 790,
+    size: 17,
+    font: bold,
+    color: WHITE,
+  });
 
   let y = 740;
   const writeLines = (text: string, size = 10, isBold = false, x = 40) => {
     for (const line of wrapText(text, x > 40 ? 78 : 86)) {
       if (y < 48) return;
-      page.drawText(line, { x, y, size, font: isBold ? bold : regular, color: isBold ? NAVY : SLATE });
+      page.drawText(line, {
+        x,
+        y,
+        size,
+        font: isBold ? bold : regular,
+        color: isBold ? NAVY : SLATE,
+      });
       y -= size + 4;
     }
     y -= 4;

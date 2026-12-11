@@ -76,7 +76,10 @@ const config: Config = {
         sans: ["var(--font-inter)", "system-ui", "-apple-system", "sans-serif"],
       },
       fontSize: {
-        display: ["2.25rem", { lineHeight: "2.75rem", letterSpacing: "-0.02em", fontWeight: "700" }],
+        display: [
+          "2.25rem",
+          { lineHeight: "2.75rem", letterSpacing: "-0.02em", fontWeight: "700" },
+        ],
         h1: ["1.875rem", { lineHeight: "2.375rem", letterSpacing: "-0.015em", fontWeight: "700" }],
         h2: ["1.5rem", { lineHeight: "2rem", letterSpacing: "-0.01em", fontWeight: "600" }],
         h3: ["1.25rem", { lineHeight: "1.75rem", fontWeight: "600" }],

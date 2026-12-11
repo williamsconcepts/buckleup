@@ -46,7 +46,7 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
         ref={ref}
         aria-invalid={hasError || undefined}
         className={cn(
-          "flex h-10 w-full rounded-md border bg-white px-3 py-2 text-small text-navy placeholder:text-slate-muted transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus-visible:ring-offset-1 disabled:cursor-not-allowed disabled:bg-tint-soft disabled:opacity-60",
+          "flex h-10 w-full rounded-md border bg-white px-3 py-2 text-small text-navy transition-colors placeholder:text-slate-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus-visible:ring-offset-1 disabled:cursor-not-allowed disabled:bg-tint-soft disabled:opacity-60",
           hasError
             ? "border-danger focus-visible:ring-danger"
             : "border-tint-strong hover:border-brand-blue-soft",
@@ -70,7 +70,7 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
         ref={ref}
         aria-invalid={hasError || undefined}
         className={cn(
-          "flex min-h-[96px] w-full rounded-md border bg-white px-3 py-2 text-small text-navy placeholder:text-slate-muted transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus-visible:ring-offset-1 disabled:cursor-not-allowed disabled:bg-tint-soft disabled:opacity-60",
+          "flex min-h-[96px] w-full rounded-md border bg-white px-3 py-2 text-small text-navy transition-colors placeholder:text-slate-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus-visible:ring-offset-1 disabled:cursor-not-allowed disabled:bg-tint-soft disabled:opacity-60",
           hasError
             ? "border-danger focus-visible:ring-danger"
             : "border-tint-strong hover:border-brand-blue-soft",
@@ -108,4 +108,3 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
   }
 );
 Select.displayName = "Select";
-

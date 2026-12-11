@@ -23,11 +23,15 @@ async function main() {
       totalCourses += 1;
       totalWeeks += result.weeksImported;
       totalLessons += result.lessonsImported;
-      console.log(`Imported ${result.slug}: ${result.weeksImported} weeks, ${result.lessonsImported} lessons`);
+      console.log(
+        `Imported ${result.slug}: ${result.weeksImported} weeks, ${result.lessonsImported} lessons`
+      );
     }
   }
 
-  console.log(`Bulk import finished: ${totalCourses} courses, ${totalWeeks} weeks, ${totalLessons} lessons.`);
+  console.log(
+    `Bulk import finished: ${totalCourses} courses, ${totalWeeks} weeks, ${totalLessons} lessons.`
+  );
 }
 
 main().catch((err) => {

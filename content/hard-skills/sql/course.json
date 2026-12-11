@@ -11,11 +11,7 @@
     "Use CTEs, subqueries, and window functions (ROW_NUMBER, RANK, running totals).",
     "Design normalized relational schemas with primary/foreign keys and indexes."
   ],
-  "toolsRequired": [
-    "SQLite Online (Browser)",
-    "DB Fiddle (PostgreSQL)",
-    "dbdiagram.io"
-  ],
+  "toolsRequired": ["SQLite Online (Browser)", "DB Fiddle (PostgreSQL)", "dbdiagram.io"],
   "type": "HARD",
   "durationWeeks": 12,
   "beginnerPriceKobo": 3000000,

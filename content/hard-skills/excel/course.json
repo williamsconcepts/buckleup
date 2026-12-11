@@ -11,10 +11,7 @@
     "Summarize thousands of rows instantly with PivotTables, slicers, and charts.",
     "Design an interactive executive KPI dashboard for business decision-making."
   ],
-  "toolsRequired": [
-    "Microsoft Excel for the Web (Free)",
-    "Google Sheets (Browser/Tablet)"
-  ],
+  "toolsRequired": ["Microsoft Excel for the Web (Free)", "Google Sheets (Browser/Tablet)"],
   "type": "HARD",
   "durationWeeks": 12,
   "beginnerPriceKobo": 2500000,
@@ -198,12 +195,7 @@
         "Apply Nested IF & IFS in a browser-based hands-on exercise.",
         "Deliver a verified weekly assignment meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "SUM, AVERAGE, MIN, MAX",
-        "IF, AND, OR",
-        "Nested IF & IFS",
-        "IFERROR hygiene"
-      ],
+      "topics": ["SUM, AVERAGE, MIN, MAX", "IF, AND, OR", "Nested IF & IFS", "IFERROR hygiene"],
       "lessons": [
         {
           "title": "SUM, AVERAGE, MIN, MAX — Core Concepts & Walkthrough",
@@ -366,12 +358,7 @@
         "Apply Wildcards in a browser-based hands-on exercise.",
         "Deliver a verified weekly assignment meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "SUMIF vs SUMIFS",
-        "COUNTIFS & AVERAGEIFS",
-        "Wildcards",
-        "Date-range criteria"
-      ],
+      "topics": ["SUMIF vs SUMIFS", "COUNTIFS & AVERAGEIFS", "Wildcards", "Date-range criteria"],
       "lessons": [
         {
           "title": "SUMIF vs SUMIFS — Core Concepts & Walkthrough",
@@ -702,12 +689,7 @@
         "Apply INDEX/MATCH in a browser-based hands-on exercise.",
         "Deliver a verified weekly assignment meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "VLOOKUP limits",
-        "XLOOKUP exact & fallback",
-        "INDEX/MATCH",
-        "Two-way lookups"
-      ],
+      "topics": ["VLOOKUP limits", "XLOOKUP exact & fallback", "INDEX/MATCH", "Two-way lookups"],
       "lessons": [
         {
           "title": "VLOOKUP limits — Core Concepts & Walkthrough",
@@ -1878,12 +1860,7 @@
         "Apply Executive memo in a browser-based hands-on exercise.",
         "Deliver a verified capstone project meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "Dashboard layout grid",
-        "KPI cards & sparklines",
-        "Executive memo",
-        "QA audit"
-      ],
+      "topics": ["Dashboard layout grid", "KPI cards & sparklines", "Executive memo", "QA audit"],
       "lessons": [
         {
           "title": "Dashboard layout grid — Core Concepts & Walkthrough",

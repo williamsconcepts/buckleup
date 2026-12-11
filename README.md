@@ -3,6 +3,7 @@
 Buckle Up Academy is a production-grade Learning Management System (LMS) and complete curriculum repository designed for practical, mobile-first, low-bandwidth learning.
 
 ## Platform Highlights
+
 - **Two Catalog Tracks**:
   - **Soft Skills (8 courses)**: Free, self-paced, 1–2 weeks with instant enrollment and 1-page PDF summaries.
   - **Hard Skills (10 courses)**: Paid per level in NGN (integer kobo via Paystack), 12 weeks (`BEGINNER` Weeks 1–6, `INTERMEDIATE` Weeks 7–12; `ADVANCED` reserved in schema for future use).
@@ -14,6 +15,7 @@ Buckle Up Academy is a production-grade Learning Management System (LMS) and com
   - Programmatic material generator creating **128 branded PDFs** and **120 PowerPoint decks** (`scripts/generate-materials/`)
 
 ## Quick Start
+
 ```bash
 npm install
 cp .env.example .env
@@ -22,6 +24,7 @@ npm run dev
 ```
 
 Open:
+
 - `/` — Landing page
 - `/catalog` — Public course catalog (Soft & Hard Skills)
 - `/design-system` — Buckle Up brand tokens & UI library
@@ -32,6 +35,7 @@ Open:
 - `/verify/BUA-2026-SAMPLE` — Public certificate verification
 
 ## Content & Material Scripts
+
 ```bash
 # Regenerate all 18 validated course.json & curriculum.md files
 npx tsx scripts/build-curricula.ts
@@ -44,6 +48,7 @@ npx tsx scripts/generate-materials/index.ts
 ```
 
 ## Quality, Security & Tests
+
 ```bash
 npm run typecheck       # TypeScript strict mode
 npm run lint            # ESLint

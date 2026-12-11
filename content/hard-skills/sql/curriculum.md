@@ -8,6 +8,7 @@
 - **Tools**: SQLite Online (Browser), DB Fiddle (PostgreSQL), dbdiagram.io
 
 ## Target Outcomes
+
 - Write accurate SELECT, WHERE, ORDER BY, GROUP BY, and HAVING queries.
 - Combine multi-table business datasets using INNER, LEFT, RIGHT, and SELF JOINs.
 - Use CTEs, subqueries, and window functions (ROW_NUMBER, RANK, running totals).
@@ -16,11 +17,13 @@
 ## Weekly Curriculum
 
 ### Week 1 (BEGINNER): Relational Databases & Basic SELECT Queries
+
 Week 1 of SQL focuses on Tables, rows & columns, SELECT & aliases, DISTINCT & LIMIT, Sorting with ORDER BY, with hands-on exercises and a graded deliverable.
 
 **Topics:** Tables, rows & columns · SELECT & aliases · DISTINCT & LIMIT · Sorting with ORDER BY
 
 **Lessons:**
+
 1. Tables, rows & columns — Core Concepts & Walkthrough (VIDEO, 18m)
 2. SELECT & aliases — Core Concepts & Walkthrough (TEXT, 14m)
 3. DISTINCT & LIMIT — Core Concepts & Walkthrough (TEXT, 14m)
@@ -33,11 +36,13 @@ Week 1 of SQL focuses on Tables, rows & columns, SELECT & aliases, DISTINCT & LI
 **Quiz:** 5 auto-graded questions.
 
 ### Week 2 (BEGINNER): Filtering Data with WHERE & Pattern Matching
+
 Week 2 of SQL focuses on Comparison operators, AND/OR/NOT precedence, IN, BETWEEN, LIKE, Handling NULL values, with hands-on exercises and a graded deliverable.
 
 **Topics:** Comparison operators · AND/OR/NOT precedence · IN, BETWEEN, LIKE · Handling NULL values
 
 **Lessons:**
+
 1. Comparison operators — Core Concepts & Walkthrough (VIDEO, 18m)
 2. AND/OR/NOT precedence — Core Concepts & Walkthrough (TEXT, 14m)
 3. IN, BETWEEN, LIKE — Core Concepts & Walkthrough (TEXT, 14m)
@@ -50,11 +55,13 @@ Week 2 of SQL focuses on Comparison operators, AND/OR/NOT precedence, IN, BETWEE
 **Quiz:** 5 auto-graded questions.
 
 ### Week 3 (BEGINNER): Aggregations: COUNT, SUM, AVG & GROUP BY
+
 Week 3 of SQL focuses on Aggregate functions, GROUP BY rules, HAVING vs WHERE, Rounding & formatting, with hands-on exercises and a graded deliverable.
 
 **Topics:** Aggregate functions · GROUP BY rules · HAVING vs WHERE · Rounding & formatting
 
 **Lessons:**
+
 1. Aggregate functions — Core Concepts & Walkthrough (VIDEO, 18m)
 2. GROUP BY rules — Core Concepts & Walkthrough (TEXT, 14m)
 3. HAVING vs WHERE — Core Concepts & Walkthrough (TEXT, 14m)
@@ -67,11 +74,13 @@ Week 3 of SQL focuses on Aggregate functions, GROUP BY rules, HAVING vs WHERE, R
 **Quiz:** 5 auto-graded questions.
 
 ### Week 4 (BEGINNER): Joining Tables: INNER & LEFT JOIN
+
 Week 4 of SQL focuses on Primary & foreign keys, INNER JOIN, LEFT JOIN & finding missing rows, Multi-table joins, with hands-on exercises and a graded deliverable.
 
 **Topics:** Primary & foreign keys · INNER JOIN · LEFT JOIN & finding missing rows · Multi-table joins
 
 **Lessons:**
+
 1. Primary & foreign keys — Core Concepts & Walkthrough (VIDEO, 18m)
 2. INNER JOIN — Core Concepts & Walkthrough (TEXT, 14m)
 3. LEFT JOIN & finding missing rows — Core Concepts & Walkthrough (TEXT, 14m)
@@ -84,11 +93,13 @@ Week 4 of SQL focuses on Primary & foreign keys, INNER JOIN, LEFT JOIN & finding
 **Quiz:** 5 auto-graded questions.
 
 ### Week 5 (BEGINNER): Data Transformation: CASE, Dates & Strings
+
 Week 5 of SQL focuses on CASE WHEN bucketing, String functions, Date extraction & intervals, COALESCE, with hands-on exercises and a graded deliverable.
 
 **Topics:** CASE WHEN bucketing · String functions · Date extraction & intervals · COALESCE
 
 **Lessons:**
+
 1. CASE WHEN bucketing — Core Concepts & Walkthrough (VIDEO, 18m)
 2. String functions — Core Concepts & Walkthrough (TEXT, 14m)
 3. Date extraction & intervals — Core Concepts & Walkthrough (TEXT, 14m)
@@ -101,11 +112,13 @@ Week 5 of SQL focuses on CASE WHEN bucketing, String functions, Date extraction 
 **Quiz:** 5 auto-graded questions.
 
 ### Week 6 (BEGINNER): Beginner Milestone: Retail Operations Query Pack
+
 Week 6 of SQL focuses on Query readability, Validating row counts, Avoiding join fan-out, Beginner review, with hands-on exercises and a graded deliverable.
 
 **Topics:** Query readability · Validating row counts · Avoiding join fan-out · Beginner review
 
 **Lessons:**
+
 1. Query readability — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Validating row counts — Core Concepts & Walkthrough (TEXT, 14m)
 3. Avoiding join fan-out — Core Concepts & Walkthrough (TEXT, 14m)
@@ -118,11 +131,13 @@ Week 6 of SQL focuses on Query readability, Validating row counts, Avoiding join
 **Quiz:** 5 auto-graded questions.
 
 ### Week 7 (INTERMEDIATE): Subqueries & Common Table Expressions (CTEs)
+
 Week 7 of SQL focuses on Scalar & table subqueries, WITH clause CTEs, Chaining CTEs, Readability & debugging, with hands-on exercises and a graded deliverable.
 
 **Topics:** Scalar & table subqueries · WITH clause CTEs · Chaining CTEs · Readability & debugging
 
 **Lessons:**
+
 1. Scalar & table subqueries — Core Concepts & Walkthrough (VIDEO, 18m)
 2. WITH clause CTEs — Core Concepts & Walkthrough (TEXT, 14m)
 3. Chaining CTEs — Core Concepts & Walkthrough (TEXT, 14m)
@@ -135,11 +150,13 @@ Week 7 of SQL focuses on Scalar & table subqueries, WITH clause CTEs, Chaining C
 **Quiz:** 5 auto-graded questions.
 
 ### Week 8 (INTERMEDIATE): Window Functions for Analytics
+
 Week 8 of SQL focuses on OVER() & PARTITION BY, ROW_NUMBER, RANK, DENSE_RANK, LAG & LEAD, Running totals, with hands-on exercises and a graded deliverable.
 
 **Topics:** OVER() & PARTITION BY · ROW_NUMBER, RANK, DENSE_RANK · LAG & LEAD · Running totals
 
 **Lessons:**
+
 1. OVER() & PARTITION BY — Core Concepts & Walkthrough (VIDEO, 18m)
 2. ROW_NUMBER, RANK, DENSE_RANK — Core Concepts & Walkthrough (TEXT, 14m)
 3. LAG & LEAD — Core Concepts & Walkthrough (TEXT, 14m)
@@ -152,11 +169,13 @@ Week 8 of SQL focuses on OVER() & PARTITION BY, ROW_NUMBER, RANK, DENSE_RANK, LA
 **Quiz:** 5 auto-graded questions.
 
 ### Week 9 (INTERMEDIATE): Set Operations & Cohort Analysis
+
 Week 9 of SQL focuses on UNION vs UNION ALL, INTERSECT & EXCEPT, First-purchase cohorts, Retention tables, with hands-on exercises and a graded deliverable.
 
 **Topics:** UNION vs UNION ALL · INTERSECT & EXCEPT · First-purchase cohorts · Retention tables
 
 **Lessons:**
+
 1. UNION vs UNION ALL — Core Concepts & Walkthrough (VIDEO, 18m)
 2. INTERSECT & EXCEPT — Core Concepts & Walkthrough (TEXT, 14m)
 3. First-purchase cohorts — Core Concepts & Walkthrough (TEXT, 14m)
@@ -169,11 +188,13 @@ Week 9 of SQL focuses on UNION vs UNION ALL, INTERSECT & EXCEPT, First-purchase 
 **Quiz:** 5 auto-graded questions.
 
 ### Week 10 (INTERMEDIATE): Database Design, Normalization & Constraints
+
 Week 10 of SQL focuses on 1NF, 2NF, 3NF, NOT NULL, UNIQUE, CHECK, Foreign key cascade rules, ER modeling, with hands-on exercises and a graded deliverable.
 
 **Topics:** 1NF, 2NF, 3NF · NOT NULL, UNIQUE, CHECK · Foreign key cascade rules · ER modeling
 
 **Lessons:**
+
 1. 1NF, 2NF, 3NF — Core Concepts & Walkthrough (VIDEO, 18m)
 2. NOT NULL, UNIQUE, CHECK — Core Concepts & Walkthrough (TEXT, 14m)
 3. Foreign key cascade rules — Core Concepts & Walkthrough (TEXT, 14m)
@@ -186,11 +207,13 @@ Week 10 of SQL focuses on 1NF, 2NF, 3NF, NOT NULL, UNIQUE, CHECK, Foreign key ca
 **Quiz:** 5 auto-graded questions.
 
 ### Week 11 (INTERMEDIATE): Indexes, EXPLAIN & Query Optimization
+
 Week 11 of SQL focuses on B-Tree indexes, Composite index order, Reading EXPLAIN ANALYZE, SARGable predicates, with hands-on exercises and a graded deliverable.
 
 **Topics:** B-Tree indexes · Composite index order · Reading EXPLAIN ANALYZE · SARGable predicates
 
 **Lessons:**
+
 1. B-Tree indexes — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Composite index order — Core Concepts & Walkthrough (TEXT, 14m)
 3. Reading EXPLAIN ANALYZE — Core Concepts & Walkthrough (TEXT, 14m)
@@ -203,11 +226,13 @@ Week 11 of SQL focuses on B-Tree indexes, Composite index order, Reading EXPLAIN
 **Quiz:** 5 auto-graded questions.
 
 ### Week 12 (INTERMEDIATE): Capstone Project: Fintech & E-Commerce SQL Suite
+
 Week 12 of SQL focuses on End-to-end schema, Executive SQL pack, Performance checklist, Documentation, with hands-on exercises and a graded deliverable.
 
 **Topics:** End-to-end schema · Executive SQL pack · Performance checklist · Documentation
 
 **Lessons:**
+
 1. End-to-end schema — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Executive SQL pack — Core Concepts & Walkthrough (TEXT, 14m)
 3. Performance checklist — Core Concepts & Walkthrough (TEXT, 14m)

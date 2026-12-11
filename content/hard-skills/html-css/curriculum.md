@@ -8,6 +8,7 @@
 - **Tools**: GitHub Codespaces (Free Browser IDE), CodePen, Chrome DevTools, GitHub Pages
 
 ## Target Outcomes
+
 - Author semantic, accessible HTML5 documents for any business or personal site.
 - Style responsive mobile-first layouts using CSS Flexbox, Grid, and custom properties.
 - Audit pages for WCAG AA color contrast, keyboard navigation, and fast mobile loading.
@@ -16,11 +17,13 @@
 ## Weekly Curriculum
 
 ### Week 1 (BEGINNER): How the Web Works & Semantic HTML5
+
 Week 1 of HTML & CSS focuses on HTTP & browsers, HTML document structure, Headings, lists & links, Semantic landmarks, with hands-on exercises and a graded deliverable.
 
 **Topics:** HTTP & browsers · HTML document structure · Headings, lists & links · Semantic landmarks
 
 **Lessons:**
+
 1. HTTP & browsers — Core Concepts & Walkthrough (VIDEO, 18m)
 2. HTML document structure — Core Concepts & Walkthrough (TEXT, 14m)
 3. Headings, lists & links — Core Concepts & Walkthrough (TEXT, 14m)
@@ -33,11 +36,13 @@ Week 1 of HTML & CSS focuses on HTTP & browsers, HTML document structure, Headin
 **Quiz:** 5 auto-graded questions.
 
 ### Week 2 (BEGINNER): Forms, Tables & Media Elements
+
 Week 2 of HTML & CSS focuses on Accessible forms & labels, Input types & validation, Data tables, Responsive images & alt text, with hands-on exercises and a graded deliverable.
 
 **Topics:** Accessible forms & labels · Input types & validation · Data tables · Responsive images & alt text
 
 **Lessons:**
+
 1. Accessible forms & labels — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Input types & validation — Core Concepts & Walkthrough (TEXT, 14m)
 3. Data tables — Core Concepts & Walkthrough (TEXT, 14m)
@@ -50,11 +55,13 @@ Week 2 of HTML & CSS focuses on Accessible forms & labels, Input types & validat
 **Quiz:** 5 auto-graded questions.
 
 ### Week 3 (BEGINNER): CSS Selectors, Cascade & Typography
+
 Week 3 of HTML & CSS focuses on Selectors & specificity, Colors & WCAG contrast, Google Fonts & type scale, CSS custom properties, with hands-on exercises and a graded deliverable.
 
 **Topics:** Selectors & specificity · Colors & WCAG contrast · Google Fonts & type scale · CSS custom properties
 
 **Lessons:**
+
 1. Selectors & specificity — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Colors & WCAG contrast — Core Concepts & Walkthrough (TEXT, 14m)
 3. Google Fonts & type scale — Core Concepts & Walkthrough (TEXT, 14m)
@@ -67,11 +74,13 @@ Week 3 of HTML & CSS focuses on Selectors & specificity, Colors & WCAG contrast,
 **Quiz:** 5 auto-graded questions.
 
 ### Week 4 (BEGINNER): The CSS Box Model & Spacing Systems
+
 Week 4 of HTML & CSS focuses on Content, padding, border, margin, box-sizing: border-box, Display modes, 4/8px spacing grids, with hands-on exercises and a graded deliverable.
 
 **Topics:** Content, padding, border, margin · box-sizing: border-box · Display modes · 4/8px spacing grids
 
 **Lessons:**
+
 1. Content, padding, border, margin — Core Concepts & Walkthrough (VIDEO, 18m)
 2. box-sizing: border-box — Core Concepts & Walkthrough (TEXT, 14m)
 3. Display modes — Core Concepts & Walkthrough (TEXT, 14m)
@@ -84,11 +93,13 @@ Week 4 of HTML & CSS focuses on Content, padding, border, margin, box-sizing: bo
 **Quiz:** 5 auto-graded questions.
 
 ### Week 5 (BEGINNER): Flexbox Layouts for Navigation & Cards
+
 Week 5 of HTML & CSS focuses on Main vs cross axis, flex-wrap & gap, Responsive navbars, Card alignment, with hands-on exercises and a graded deliverable.
 
 **Topics:** Main vs cross axis · flex-wrap & gap · Responsive navbars · Card alignment
 
 **Lessons:**
+
 1. Main vs cross axis — Core Concepts & Walkthrough (VIDEO, 18m)
 2. flex-wrap & gap — Core Concepts & Walkthrough (TEXT, 14m)
 3. Responsive navbars — Core Concepts & Walkthrough (TEXT, 14m)
@@ -101,11 +112,13 @@ Week 5 of HTML & CSS focuses on Main vs cross axis, flex-wrap & gap, Responsive 
 **Quiz:** 5 auto-graded questions.
 
 ### Week 6 (BEGINNER): Beginner Milestone: Single-Page Responsive Site
+
 Week 6 of HTML & CSS focuses on Media queries, Mobile-first breakpoints, DevTools mobile emulation, Beginner review, with hands-on exercises and a graded deliverable.
 
 **Topics:** Media queries · Mobile-first breakpoints · DevTools mobile emulation · Beginner review
 
 **Lessons:**
+
 1. Media queries — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Mobile-first breakpoints — Core Concepts & Walkthrough (TEXT, 14m)
 3. DevTools mobile emulation — Core Concepts & Walkthrough (TEXT, 14m)
@@ -118,11 +131,13 @@ Week 6 of HTML & CSS focuses on Media queries, Mobile-first breakpoints, DevTool
 **Quiz:** 5 auto-graded questions.
 
 ### Week 7 (INTERMEDIATE): CSS Grid for Two-Dimensional Page Layouts
+
 Week 7 of HTML & CSS focuses on grid-template-columns & fr, minmax() & auto-fit, Grid areas, Combining Grid & Flexbox, with hands-on exercises and a graded deliverable.
 
 **Topics:** grid-template-columns & fr · minmax() & auto-fit · Grid areas · Combining Grid & Flexbox
 
 **Lessons:**
+
 1. grid-template-columns & fr — Core Concepts & Walkthrough (VIDEO, 18m)
 2. minmax() & auto-fit — Core Concepts & Walkthrough (TEXT, 14m)
 3. Grid areas — Core Concepts & Walkthrough (TEXT, 14m)
@@ -135,11 +150,13 @@ Week 7 of HTML & CSS focuses on grid-template-columns & fr, minmax() & auto-fit,
 **Quiz:** 5 auto-graded questions.
 
 ### Week 8 (INTERMEDIATE): Design Tokens, Theming & Maintainable CSS
+
 Week 8 of HTML & CSS focuses on CSS variables architecture, Component naming conventions, Light/dark surfaces, Avoiding specificity wars, with hands-on exercises and a graded deliverable.
 
 **Topics:** CSS variables architecture · Component naming conventions · Light/dark surfaces · Avoiding specificity wars
 
 **Lessons:**
+
 1. CSS variables architecture — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Component naming conventions — Core Concepts & Walkthrough (TEXT, 14m)
 3. Light/dark surfaces — Core Concepts & Walkthrough (TEXT, 14m)
@@ -152,11 +169,13 @@ Week 8 of HTML & CSS focuses on CSS variables architecture, Component naming con
 **Quiz:** 5 auto-graded questions.
 
 ### Week 9 (INTERMEDIATE): Transitions, Micro-Interactions & Reduced Motion
+
 Week 9 of HTML & CSS focuses on CSS transitions, Focus-visible states, Hover/active states, prefers-reduced-motion, with hands-on exercises and a graded deliverable.
 
 **Topics:** CSS transitions · Focus-visible states · Hover/active states · prefers-reduced-motion
 
 **Lessons:**
+
 1. CSS transitions — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Focus-visible states — Core Concepts & Walkthrough (TEXT, 14m)
 3. Hover/active states — Core Concepts & Walkthrough (TEXT, 14m)
@@ -169,11 +188,13 @@ Week 9 of HTML & CSS focuses on CSS transitions, Focus-visible states, Hover/act
 **Quiz:** 5 auto-graded questions.
 
 ### Week 10 (INTERMEDIATE): Web Accessibility (WCAG AA) Deep Dive
+
 Week 10 of HTML & CSS focuses on Screen reader landmarks, Keyboard tab order, Color contrast ratios, ARIA essentials, with hands-on exercises and a graded deliverable.
 
 **Topics:** Screen reader landmarks · Keyboard tab order · Color contrast ratios · ARIA essentials
 
 **Lessons:**
+
 1. Screen reader landmarks — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Keyboard tab order — Core Concepts & Walkthrough (TEXT, 14m)
 3. Color contrast ratios — Core Concepts & Walkthrough (TEXT, 14m)
@@ -186,11 +207,13 @@ Week 10 of HTML & CSS focuses on Screen reader landmarks, Keyboard tab order, Co
 **Quiz:** 5 auto-graded questions.
 
 ### Week 11 (INTERMEDIATE): Performance Optimization for Slow Mobile Networks
+
 Week 11 of HTML & CSS focuses on WebP/AVIF image sizing, Lazy loading, Critical CSS, Core Web Vitals (LCP/CLS), with hands-on exercises and a graded deliverable.
 
 **Topics:** WebP/AVIF image sizing · Lazy loading · Critical CSS · Core Web Vitals (LCP/CLS)
 
 **Lessons:**
+
 1. WebP/AVIF image sizing — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Lazy loading — Core Concepts & Walkthrough (TEXT, 14m)
 3. Critical CSS — Core Concepts & Walkthrough (TEXT, 14m)
@@ -203,11 +226,13 @@ Week 11 of HTML & CSS focuses on WebP/AVIF image sizing, Lazy loading, Critical 
 **Quiz:** 5 auto-graded questions.
 
 ### Week 12 (INTERMEDIATE): Capstone Project: Launch Your Live Multi-Page Site
+
 Week 12 of HTML & CSS focuses on Git & GitHub Pages deploy, Cross-browser QA, Capstone rubric review, Portfolio presentation, with hands-on exercises and a graded deliverable.
 
 **Topics:** Git & GitHub Pages deploy · Cross-browser QA · Capstone rubric review · Portfolio presentation
 
 **Lessons:**
+
 1. Git & GitHub Pages deploy — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Cross-browser QA — Core Concepts & Walkthrough (TEXT, 14m)
 3. Capstone rubric review — Core Concepts & Walkthrough (TEXT, 14m)

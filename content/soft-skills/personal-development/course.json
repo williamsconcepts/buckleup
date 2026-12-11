@@ -10,10 +10,7 @@
     "Complete a structured personal reflection exercise you can reuse.",
     "Apply curated free resources to sustain long-term growth."
   ],
-  "toolsRequired": [
-    "Smartphone or Browser",
-    "Notebook / Google Docs"
-  ],
+  "toolsRequired": ["Smartphone or Browser", "Notebook / Google Docs"],
   "type": "SOFT",
   "durationWeeks": 2,
   "beginnerPriceKobo": 0,
@@ -28,10 +25,7 @@
         "Apply self-awareness & values audit in your weekly routine.",
         "Apply how habits form (cue, routine, reward) in your weekly routine."
       ],
-      "topics": [
-        "Self-Awareness & Values Audit",
-        "How Habits Form (Cue, Routine, Reward)"
-      ],
+      "topics": ["Self-Awareness & Values Audit", "How Habits Form (Cue, Routine, Reward)"],
       "lessons": [
         {
           "title": "Self-Awareness & Values Audit",
@@ -121,10 +115,7 @@
         "Apply growth mindset & handling setbacks in your weekly routine.",
         "Apply weekly personal review system in your weekly routine."
       ],
-      "topics": [
-        "Growth Mindset & Handling Setbacks",
-        "Weekly Personal Review System"
-      ],
+      "topics": ["Growth Mindset & Handling Setbacks", "Weekly Personal Review System"],
       "lessons": [
         {
           "title": "Growth Mindset & Handling Setbacks",

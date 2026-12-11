@@ -45,14 +45,17 @@ describe("Button", () => {
     expect(button).toHaveAttribute("aria-busy", "true");
   });
 
-  it("renders child element when asChild is true", () => {
+  it("renders child element when asChild is true and preserves both text color and custom font size", () => {
     render(
       <Button asChild variant="secondary" size="sm">
-        <a href="/catalog">Browse Catalog</a>
+        <a href="https://buckleupacademy.org/catalog">Enroll Free</a>
       </Button>
     );
-    const link = screen.getByRole("link", { name: "Browse Catalog" });
-    expect(link).toHaveAttribute("href", "/catalog");
+    const link = screen.getByRole("link", { name: "Enroll Free" });
+    expect(link).toHaveAttribute("href", "https://buckleupacademy.org/catalog");
+    expect(link.className).toContain("text-white");
+    expect(link.className).toContain("text-small");
+    expect(link.className).toContain("bg-navy");
   });
 });
 

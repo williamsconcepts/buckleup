@@ -8,10 +8,7 @@ import {
   validateProposedPriceKobo,
 } from "@/services/pricing.service";
 import { AuthorizationError } from "@/lib/auth/rbac";
-import {
-  generatePaymentReference,
-  verifyPaystackSignature,
-} from "@/lib/payments/paystack";
+import { generatePaymentReference, verifyPaystackSignature } from "@/lib/payments/paystack";
 import { assertVerifiedAmountMatches, PaymentServiceError } from "@/services/payment.service";
 import {
   calculateProgressPercent,
@@ -38,24 +35,49 @@ describe("Editable pricing & promo discount rules", () => {
     const rule = { minPriceKobo: 1500000, maxPriceKobo: 10000000, requireAdminApproval: false };
 
     expect(() =>
-      validateProposedPriceKobo({ courseType: "SOFT", actorRole: "ADMIN", newPriceKobo: 500000, rule })
+      validateProposedPriceKobo({
+        courseType: "SOFT",
+        actorRole: "ADMIN",
+        newPriceKobo: 500000,
+        rule,
+      })
     ).toThrow(PricingError);
 
     expect(() =>
-      validateProposedPriceKobo({ courseType: "HARD", actorRole: "STUDENT", newPriceKobo: 3000000, rule })
+      validateProposedPriceKobo({
+        courseType: "HARD",
+        actorRole: "STUDENT",
+        newPriceKobo: 3000000,
+        rule,
+      })
     ).toThrow(AuthorizationError);
 
     expect(() =>
-      validateProposedPriceKobo({ courseType: "HARD", actorRole: "INSTRUCTOR", newPriceKobo: 500000, rule })
+      validateProposedPriceKobo({
+        courseType: "HARD",
+        actorRole: "INSTRUCTOR",
+        newPriceKobo: 500000,
+        rule,
+      })
     ).toThrow(PricingError);
 
     expect(() =>
-      validateProposedPriceKobo({ courseType: "HARD", actorRole: "INSTRUCTOR", newPriceKobo: 3500000, rule })
+      validateProposedPriceKobo({
+        courseType: "HARD",
+        actorRole: "INSTRUCTOR",
+        newPriceKobo: 3500000,
+        rule,
+      })
     ).not.toThrow();
 
     // Admin can set prices outside instructor guardrails
     expect(() =>
-      validateProposedPriceKobo({ courseType: "HARD", actorRole: "ADMIN", newPriceKobo: 12000000, rule })
+      validateProposedPriceKobo({
+        courseType: "HARD",
+        actorRole: "ADMIN",
+        newPriceKobo: 12000000,
+        rule,
+      })
     ).not.toThrow();
   });
 
@@ -73,15 +95,27 @@ describe("Editable pricing & promo discount rules", () => {
     expect(pct.discountAmountKobo).toBe(700000);
     expect(pct.finalPriceKobo).toBe(2800000);
 
-    const fixed = applyDiscountKobo(3500000, { ...activeWindow, type: "FIXED_KOBO", value: 500000 }, now);
+    const fixed = applyDiscountKobo(
+      3500000,
+      { ...activeWindow, type: "FIXED_KOBO", value: 500000 },
+      now
+    );
     expect(fixed.finalPriceKobo).toBe(3000000);
 
     expect(() =>
-      applyDiscountKobo(3500000, { ...activeWindow, currentUses: 10, type: "PERCENTAGE", value: 10 }, now)
+      applyDiscountKobo(
+        3500000,
+        { ...activeWindow, currentUses: 10, type: "PERCENTAGE", value: 10 },
+        now
+      )
     ).toThrow(PricingError);
 
     expect(() =>
-      applyDiscountKobo(3500000, { ...activeWindow, isActive: false, type: "PERCENTAGE", value: 10 }, now)
+      applyDiscountKobo(
+        3500000,
+        { ...activeWindow, isActive: false, type: "PERCENTAGE", value: 10 },
+        now
+      )
     ).toThrow(PricingError);
   });
 });
@@ -89,7 +123,10 @@ describe("Editable pricing & promo discount rules", () => {
 describe("Paystack webhook signature & amount-tampering protection", () => {
   it("verifies valid HMAC-SHA512 signatures and rejects forged or tampered payloads", () => {
     const secret = "sk_test_buckleup_secret_key";
-    const body = JSON.stringify({ event: "charge.success", data: { reference: "BUA-123", amount: 3500000 } });
+    const body = JSON.stringify({
+      event: "charge.success",
+      data: { reference: "BUA-123", amount: 3500000 },
+    });
     const sig = crypto.createHmac("sha512", secret).update(body).digest("hex");
 
     expect(verifyPaystackSignature(body, sig, secret)).toBe(true);

@@ -20,9 +20,7 @@ export async function GET() {
         deletedAt: null,
         isActive: true,
         course: { type: "HARD", deletedAt: null },
-        ...(user.role === "INSTRUCTOR"
-          ? { instructors: { some: { instructorId: user.id } } }
-          : {}),
+        ...(user.role === "INSTRUCTOR" ? { instructors: { some: { instructorId: user.id } } } : {}),
       },
       include: {
         course: { include: { category: { include: { priceRules: true } } } },

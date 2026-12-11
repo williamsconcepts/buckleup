@@ -1,10 +1,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/db/prisma";
 
-export async function GET(
-  _request: Request,
-  context: { params: Promise<{ certId: string }> }
-) {
+export async function GET(_request: Request, context: { params: Promise<{ certId: string }> }) {
   const { certId } = await context.params;
   const cleaned = certId.trim().toUpperCase();
 

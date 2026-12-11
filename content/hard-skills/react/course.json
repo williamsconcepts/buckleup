@@ -32,12 +32,7 @@
         "Apply Functional components in a browser-based hands-on exercise.",
         "Deliver a verified weekly assignment meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "Declarative UI",
-        "JSX rules",
-        "Functional components",
-        "Composing layouts"
-      ],
+      "topics": ["Declarative UI", "JSX rules", "Functional components", "Composing layouts"],
       "lessons": [
         {
           "title": "Declarative UI — Core Concepts & Walkthrough",

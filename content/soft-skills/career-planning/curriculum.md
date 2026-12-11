@@ -8,6 +8,7 @@
 - **Tools**: Smartphone or Browser, Notebook / Google Docs
 
 ## Target Outcomes
+
 - Understand practical frameworks for career planning.
 - Complete a structured personal reflection exercise you can reuse.
 - Apply curated free resources to sustain long-term growth.
@@ -15,11 +16,13 @@
 ## Weekly Curriculum
 
 ### Week 1 (BEGINNER): Career Planning — Part 1
+
 A free 2-week self-paced guide to researching career paths, auditing job descriptions, building proof of work, and preparing for interviews.
 
 **Topics:** Researching Roles & Market Demand · Skill-Gap Analysis & 90-Day Plan
 
 **Lessons:**
+
 1. Researching Roles & Market Demand (TEXT, 12m)
 2. Skill-Gap Analysis & 90-Day Plan (TEXT, 12m)
 
@@ -28,11 +31,13 @@ A free 2-week self-paced guide to researching career paths, auditing job descrip
 **Quiz:** 3 auto-graded questions.
 
 ### Week 2 (BEGINNER): Career Planning — Part 2
+
 A free 2-week self-paced guide to researching career paths, auditing job descriptions, building proof of work, and preparing for interviews.
 
 **Topics:** Informational Interviews & Mentorship · Interview Preparation with the STAR Method
 
 **Lessons:**
+
 1. Informational Interviews & Mentorship (TEXT, 12m)
 2. Interview Preparation with the STAR Method (TEXT, 12m)
 

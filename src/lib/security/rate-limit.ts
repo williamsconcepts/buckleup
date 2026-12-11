@@ -88,7 +88,10 @@ export function sanitizeRichText(dirty: string): string {
  * Validate redirect targets to block Open Redirect attacks.
  * Only relative internal paths starting with a single `/` are permitted.
  */
-export function getSafeRedirectPath(target: string | null | undefined, fallback = "/dashboard"): string {
+export function getSafeRedirectPath(
+  target: string | null | undefined,
+  fallback = "/dashboard"
+): string {
   if (!target) {
     return fallback;
   }
@@ -126,7 +129,10 @@ export function isTrustedOrigin(
 
 export type AllowedUploadKind = "pdf" | "pptx" | "png" | "jpeg" | "zip";
 
-const MAGIC_BYTES: Record<AllowedUploadKind, { signature: number[]; mime: string; maxBytes: number }> = {
+const MAGIC_BYTES: Record<
+  AllowedUploadKind,
+  { signature: number[]; mime: string; maxBytes: number }
+> = {
   pdf: { signature: [0x25, 0x50, 0x44, 0x46], mime: "application/pdf", maxBytes: 15 * 1024 * 1024 },
   pptx: {
     signature: [0x50, 0x4b, 0x03, 0x04],
@@ -163,7 +169,10 @@ export function validateFileMagicBytes(
   }
   const matchesSignature = spec.signature.every((byte, idx) => bytes[idx] === byte);
   if (!matchesSignature) {
-    return { valid: false, reason: `File content does not match expected ${expectedKind.toUpperCase()} signature.` };
+    return {
+      valid: false,
+      reason: `File content does not match expected ${expectedKind.toUpperCase()} signature.`,
+    };
   }
   return { valid: true, mimeType: spec.mime };
 }

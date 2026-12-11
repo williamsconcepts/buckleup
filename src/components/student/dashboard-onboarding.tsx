@@ -71,7 +71,11 @@ export function StudentDashboardOnboarding({
   const visibleCourses = React.useMemo(() => {
     return SEED_COURSES.filter((c) => {
       if (c.type !== activeTab) return false;
-      if (activeTab === "HARD" && selectedCategory !== "all" && c.categorySlug !== selectedCategory) {
+      if (
+        activeTab === "HARD" &&
+        selectedCategory !== "all" &&
+        c.categorySlug !== selectedCategory
+      ) {
         return false;
       }
       return true;
@@ -214,7 +218,7 @@ export function StudentDashboardOnboarding({
                     <Badge variant={isSoft ? "success" : "orange"}>
                       {isSoft ? "Free · Instant Access" : "Beginner (W1–6)"}
                     </Badge>
-                    <span className="tabular-nums text-caption text-slate-muted">
+                    <span className="text-caption tabular-nums text-slate-muted">
                       {course.durationWeeks} {course.durationWeeks === 1 ? "Week" : "Weeks"}
                     </span>
                   </div>
@@ -226,7 +230,7 @@ export function StudentDashboardOnboarding({
                     <p className="text-caption text-slate-muted">
                       {isSoft ? "Self-paced" : "Beginner tuition"}
                     </p>
-                    <p className="tabular-nums text-h4 text-navy">
+                    <p className="text-h4 tabular-nums text-navy">
                       {formatNgnFromKobo(beginner?.priceKobo ?? 0)}
                     </p>
                   </div>

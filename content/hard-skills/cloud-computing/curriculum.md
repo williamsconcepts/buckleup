@@ -8,6 +8,7 @@
 - **Tools**: AWS Skill Builder / Free Tier, Microsoft Learn Azure Sandbox (Free), Draw.io (Browser)
 
 ## Target Outcomes
+
 - Explain IaaS, PaaS, SaaS, regions, availability zones, and the Shared Responsibility Model.
 - Design secure cloud identity policies using IAM least privilege, MFA, and roles.
 - Compare and select core AWS & Azure services for compute, storage, databases, and networking.
@@ -16,11 +17,13 @@
 ## Weekly Curriculum
 
 ### Week 1 (BEGINNER): Cloud Computing Fundamentals & Economics
+
 Week 1 of Cloud Computing (AWS & Azure Fundamentals) focuses on On-prem vs Cloud, IaaS, PaaS, SaaS, CapEx vs OpEx, Regions & Availability Zones, with hands-on exercises and a graded deliverable.
 
 **Topics:** On-prem vs Cloud · IaaS, PaaS, SaaS · CapEx vs OpEx · Regions & Availability Zones
 
 **Lessons:**
+
 1. On-prem vs Cloud — Core Concepts & Walkthrough (VIDEO, 18m)
 2. IaaS, PaaS, SaaS — Core Concepts & Walkthrough (TEXT, 14m)
 3. CapEx vs OpEx — Core Concepts & Walkthrough (TEXT, 14m)
@@ -33,11 +36,13 @@ Week 1 of Cloud Computing (AWS & Azure Fundamentals) focuses on On-prem vs Cloud
 **Quiz:** 5 auto-graded questions.
 
 ### Week 2 (BEGINNER): Identity & Access Management (IAM & Entra ID)
+
 Week 2 of Cloud Computing (AWS & Azure Fundamentals) focuses on Root account protection, Users, groups & roles, Least privilege policies, MFA enforcement, with hands-on exercises and a graded deliverable.
 
 **Topics:** Root account protection · Users, groups & roles · Least privilege policies · MFA enforcement
 
 **Lessons:**
+
 1. Root account protection — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Users, groups & roles — Core Concepts & Walkthrough (TEXT, 14m)
 3. Least privilege policies — Core Concepts & Walkthrough (TEXT, 14m)
@@ -50,11 +55,13 @@ Week 2 of Cloud Computing (AWS & Azure Fundamentals) focuses on Root account pro
 **Quiz:** 5 auto-graded questions.
 
 ### Week 3 (BEGINNER): Cloud Compute: VMs, Containers & Serverless
+
 Week 3 of Cloud Computing (AWS & Azure Fundamentals) focuses on AWS EC2 & Azure VMs, Auto-scaling basics, Docker containers overview, Lambda & Azure Functions, with hands-on exercises and a graded deliverable.
 
 **Topics:** AWS EC2 & Azure VMs · Auto-scaling basics · Docker containers overview · Lambda & Azure Functions
 
 **Lessons:**
+
 1. AWS EC2 & Azure VMs — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Auto-scaling basics — Core Concepts & Walkthrough (TEXT, 14m)
 3. Docker containers overview — Core Concepts & Walkthrough (TEXT, 14m)
@@ -67,11 +74,13 @@ Week 3 of Cloud Computing (AWS & Azure Fundamentals) focuses on AWS EC2 & Azure 
 **Quiz:** 5 auto-graded questions.
 
 ### Week 4 (BEGINNER): Cloud Storage: Object, Block & File
+
 Week 4 of Cloud Computing (AWS & Azure Fundamentals) focuses on S3 & Azure Blob Storage, Storage tiers & lifecycle rules, Private buckets & signed URLs, Encryption at rest, with hands-on exercises and a graded deliverable.
 
 **Topics:** S3 & Azure Blob Storage · Storage tiers & lifecycle rules · Private buckets & signed URLs · Encryption at rest
 
 **Lessons:**
+
 1. S3 & Azure Blob Storage — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Storage tiers & lifecycle rules — Core Concepts & Walkthrough (TEXT, 14m)
 3. Private buckets & signed URLs — Core Concepts & Walkthrough (TEXT, 14m)
@@ -84,11 +93,13 @@ Week 4 of Cloud Computing (AWS & Azure Fundamentals) focuses on S3 & Azure Blob 
 **Quiz:** 5 auto-graded questions.
 
 ### Week 5 (BEGINNER): Cloud Networking Basics: VPC, Subnets & DNS
+
 Week 5 of Cloud Computing (AWS & Azure Fundamentals) focuses on IP addresses & CIDR basics, Public vs private subnets, Security groups & firewalls, DNS & CDNs, with hands-on exercises and a graded deliverable.
 
 **Topics:** IP addresses & CIDR basics · Public vs private subnets · Security groups & firewalls · DNS & CDNs
 
 **Lessons:**
+
 1. IP addresses & CIDR basics — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Public vs private subnets — Core Concepts & Walkthrough (TEXT, 14m)
 3. Security groups & firewalls — Core Concepts & Walkthrough (TEXT, 14m)
@@ -101,11 +112,13 @@ Week 5 of Cloud Computing (AWS & Azure Fundamentals) focuses on IP addresses & C
 **Quiz:** 5 auto-graded questions.
 
 ### Week 6 (BEGINNER): Beginner Milestone: Cloud Service Mapping
+
 Week 6 of Cloud Computing (AWS & Azure Fundamentals) focuses on AWS vs Azure service map, Shared Responsibility Model, Billing alerts, Beginner review, with hands-on exercises and a graded deliverable.
 
 **Topics:** AWS vs Azure service map · Shared Responsibility Model · Billing alerts · Beginner review
 
 **Lessons:**
+
 1. AWS vs Azure service map — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Shared Responsibility Model — Core Concepts & Walkthrough (TEXT, 14m)
 3. Billing alerts — Core Concepts & Walkthrough (TEXT, 14m)
@@ -118,11 +131,13 @@ Week 6 of Cloud Computing (AWS & Azure Fundamentals) focuses on AWS vs Azure ser
 **Quiz:** 5 auto-graded questions.
 
 ### Week 7 (INTERMEDIATE): Managed Databases & Backups in the Cloud
+
 Week 7 of Cloud Computing (AWS & Azure Fundamentals) focuses on RDS / Azure Database for PostgreSQL, Multi-AZ & read replicas, Automated backups & RPO/RTO, NoSQL vs Relational, with hands-on exercises and a graded deliverable.
 
 **Topics:** RDS / Azure Database for PostgreSQL · Multi-AZ & read replicas · Automated backups & RPO/RTO · NoSQL vs Relational
 
 **Lessons:**
+
 1. RDS / Azure Database for PostgreSQL — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Multi-AZ & read replicas — Core Concepts & Walkthrough (TEXT, 14m)
 3. Automated backups & RPO/RTO — Core Concepts & Walkthrough (TEXT, 14m)
@@ -135,11 +150,13 @@ Week 7 of Cloud Computing (AWS & Azure Fundamentals) focuses on RDS / Azure Data
 **Quiz:** 5 auto-graded questions.
 
 ### Week 8 (INTERMEDIATE): High Availability, Load Balancing & Caching
+
 Week 8 of Cloud Computing (AWS & Azure Fundamentals) focuses on Application Load Balancers, Health checks, CDN edge caching (Cloudflare), Stateless app design, with hands-on exercises and a graded deliverable.
 
 **Topics:** Application Load Balancers · Health checks · CDN edge caching (Cloudflare) · Stateless app design
 
 **Lessons:**
+
 1. Application Load Balancers — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Health checks — Core Concepts & Walkthrough (TEXT, 14m)
 3. CDN edge caching (Cloudflare) — Core Concepts & Walkthrough (TEXT, 14m)
@@ -152,11 +169,13 @@ Week 8 of Cloud Computing (AWS & Azure Fundamentals) focuses on Application Load
 **Quiz:** 5 auto-graded questions.
 
 ### Week 9 (INTERMEDIATE): Cloud Security, Encryption & Compliance
+
 Week 9 of Cloud Computing (AWS & Azure Fundamentals) focuses on TLS in transit & KMS at rest, Secrets Manager / Key Vault, WAF & DDoS protection, Audit trails (CloudTrail), with hands-on exercises and a graded deliverable.
 
 **Topics:** TLS in transit & KMS at rest · Secrets Manager / Key Vault · WAF & DDoS protection · Audit trails (CloudTrail)
 
 **Lessons:**
+
 1. TLS in transit & KMS at rest — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Secrets Manager / Key Vault — Core Concepts & Walkthrough (TEXT, 14m)
 3. WAF & DDoS protection — Core Concepts & Walkthrough (TEXT, 14m)
@@ -169,11 +188,13 @@ Week 9 of Cloud Computing (AWS & Azure Fundamentals) focuses on TLS in transit &
 **Quiz:** 5 auto-graded questions.
 
 ### Week 10 (INTERMEDIATE): Monitoring, Logging & Incident Response
+
 Week 10 of Cloud Computing (AWS & Azure Fundamentals) focuses on CloudWatch / Azure Monitor, Metrics, logs & alarms, Uptime checks, Post-incident reviews, with hands-on exercises and a graded deliverable.
 
 **Topics:** CloudWatch / Azure Monitor · Metrics, logs & alarms · Uptime checks · Post-incident reviews
 
 **Lessons:**
+
 1. CloudWatch / Azure Monitor — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Metrics, logs & alarms — Core Concepts & Walkthrough (TEXT, 14m)
 3. Uptime checks — Core Concepts & Walkthrough (TEXT, 14m)
@@ -186,11 +207,13 @@ Week 10 of Cloud Computing (AWS & Azure Fundamentals) focuses on CloudWatch / Az
 **Quiz:** 5 auto-graded questions.
 
 ### Week 11 (INTERMEDIATE): Infrastructure as Code & CI/CD Basics
+
 Week 11 of Cloud Computing (AWS & Azure Fundamentals) focuses on Why manual clicks drift, Terraform / Bicep concepts, GitHub Actions pipelines, Staging vs Production, with hands-on exercises and a graded deliverable.
 
 **Topics:** Why manual clicks drift · Terraform / Bicep concepts · GitHub Actions pipelines · Staging vs Production
 
 **Lessons:**
+
 1. Why manual clicks drift — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Terraform / Bicep concepts — Core Concepts & Walkthrough (TEXT, 14m)
 3. GitHub Actions pipelines — Core Concepts & Walkthrough (TEXT, 14m)
@@ -203,11 +226,13 @@ Week 11 of Cloud Computing (AWS & Azure Fundamentals) focuses on Why manual clic
 **Quiz:** 5 auto-graded questions.
 
 ### Week 12 (INTERMEDIATE): Capstone Project: Production Architecture & Cost Plan
+
 Week 12 of Cloud Computing (AWS & Azure Fundamentals) focuses on AWS/Azure Pricing Calculator, Architecture review, Security & HA sign-off, Presentation, with hands-on exercises and a graded deliverable.
 
 **Topics:** AWS/Azure Pricing Calculator · Architecture review · Security & HA sign-off · Presentation
 
 **Lessons:**
+
 1. AWS/Azure Pricing Calculator — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Architecture review — Core Concepts & Walkthrough (TEXT, 14m)
 3. Security & HA sign-off — Core Concepts & Walkthrough (TEXT, 14m)

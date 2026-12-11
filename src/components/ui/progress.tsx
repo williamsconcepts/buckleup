@@ -9,12 +9,7 @@ export interface ProgressBarProps {
   className?: string;
 }
 
-export function ProgressBar({
-  value,
-  label,
-  showValue = true,
-  className,
-}: ProgressBarProps) {
+export function ProgressBar({ value, label, showValue = true, className }: ProgressBarProps) {
   const safeValue = clampProgress(value);
 
   return (
@@ -23,7 +18,7 @@ export function ProgressBar({
         <div className="flex items-center justify-between text-caption">
           {label ? <span className="font-medium text-slate-heading">{label}</span> : <span />}
           {showValue ? (
-            <span className="tabular-nums font-semibold text-navy">{safeValue}%</span>
+            <span className="font-semibold tabular-nums text-navy">{safeValue}%</span>
           ) : null}
         </div>
       ) : null}
@@ -43,4 +38,3 @@ export function ProgressBar({
     </div>
   );
 }
-

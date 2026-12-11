@@ -53,7 +53,7 @@ export default function InstructorPricingPage() {
           <CardHeader>
             <div className="flex items-center justify-between">
               <Badge variant="orange">JavaScript — Beginner</Badge>
-              <span className="tabular-nums text-caption text-slate-muted">Currency: NGN</span>
+              <span className="text-caption tabular-nums text-slate-muted">Currency: NGN</span>
             </div>
             <CardTitle className="pt-2">Update Level Fee</CardTitle>
             <CardDescription>

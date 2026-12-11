@@ -11,7 +11,10 @@ import { SEED_COURSES } from "@/lib/db/seed-data";
 import { formatNgnFromKobo } from "@/lib/utils/format";
 import type { CourseBulkImportPayload } from "@/services/bulk-import.service";
 
-function loadCourseContentFromDisk(slug: string, type: "SOFT" | "HARD"): CourseBulkImportPayload | null {
+function loadCourseContentFromDisk(
+  slug: string,
+  type: "SOFT" | "HARD"
+): CourseBulkImportPayload | null {
   const folder = type === "HARD" ? "hard-skills" : "soft-skills";
   const filePath = path.join(process.cwd(), "content", folder, slug, "course.json");
   if (!fs.existsSync(filePath)) {
@@ -24,11 +27,7 @@ function loadCourseContentFromDisk(slug: string, type: "SOFT" | "HARD"): CourseB
   }
 }
 
-export default async function CourseDetailPage({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
+export default async function CourseDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const seedCourse = SEED_COURSES.find((c) => c.slug === slug);
   if (!seedCourse) {
@@ -51,7 +50,7 @@ export default async function CourseDetailPage({
               <Badge variant={isSoft ? "success" : "orange"}>
                 {isSoft ? "Free Soft Skill" : "12-Week Hard Skill"}
               </Badge>
-              <span className="tabular-nums text-caption text-tint-mid">
+              <span className="text-caption tabular-nums text-tint-mid">
                 {seedCourse.durationWeeks} {seedCourse.durationWeeks === 1 ? "Week" : "Weeks"}
               </span>
             </div>
@@ -76,17 +75,19 @@ export default async function CourseDetailPage({
                 >
                   <div>
                     <p className="text-small font-semibold text-white">{lvl.level}</p>
-                    <p className="tabular-nums text-caption text-tint-mid">
+                    <p className="text-caption tabular-nums text-tint-mid">
                       Weeks {lvl.startWeek}–{lvl.endWeek}
                     </p>
                   </div>
-                  <span className="tabular-nums text-h4 text-brand-orange-light">
+                  <span className="text-h4 tabular-nums text-brand-orange-light">
                     {formatNgnFromKobo(lvl.priceKobo)}
                   </span>
                 </div>
               ))}
             <Button asChild variant="primary" size="lg" className="w-full">
-              <Link href={isSoft ? `/learn/${seedCourse.slug}` : `/register?course=${seedCourse.slug}`}>
+              <Link
+                href={isSoft ? `/learn/${seedCourse.slug}` : `/register?course=${seedCourse.slug}`}
+              >
                 {isSoft ? "Enroll Free Now" : "Enroll & Pay via Paystack"}
               </Link>
             </Button>
@@ -105,7 +106,10 @@ export default async function CourseDetailPage({
                 <ul className="space-y-2 text-small text-slate-body">
                   {content.targetOutcomes.map((item) => (
                     <li key={item} className="flex gap-2">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-success" aria-hidden="true" />
+                      <CheckCircle2
+                        className="mt-0.5 h-4 w-4 shrink-0 text-success"
+                        aria-hidden="true"
+                      />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -137,9 +141,7 @@ export default async function CourseDetailPage({
             <h2 className="text-h2 text-navy">
               {isSoft ? "Course Outline (Self-Paced)" : "Beginner Track — Weeks 1 to 6"}
             </h2>
-            <Badge variant={isSoft ? "success" : "orange"}>
-              {isSoft ? "Free" : "Level 1"}
-            </Badge>
+            <Badge variant={isSoft ? "success" : "orange"}>{isSoft ? "Free" : "Level 1"}</Badge>
           </div>
 
           <div className="space-y-3">
@@ -152,8 +154,8 @@ export default async function CourseDetailPage({
                     </CardTitle>
                     <div className="flex items-center gap-2 text-caption text-slate-muted">
                       <span className="inline-flex items-center gap-1">
-                        <BookOpen className="h-3.5 w-3.5" aria-hidden="true" /> {week.lessons.length}{" "}
-                        lessons
+                        <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />{" "}
+                        {week.lessons.length} lessons
                       </span>
                       <span className="inline-flex items-center gap-1">
                         <FileText className="h-3.5 w-3.5" aria-hidden="true" /> PDF Guide

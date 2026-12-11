@@ -704,12 +704,7 @@
         "Apply Responsive navbars in a browser-based hands-on exercise.",
         "Deliver a verified weekly assignment meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "Main vs cross axis",
-        "flex-wrap & gap",
-        "Responsive navbars",
-        "Card alignment"
-      ],
+      "topics": ["Main vs cross axis", "flex-wrap & gap", "Responsive navbars", "Card alignment"],
       "lessons": [
         {
           "title": "Main vs cross axis — Core Concepts & Walkthrough",

@@ -8,6 +8,7 @@
 - **Tools**: StackBlitz / GitHub Codespaces, Vite + React, React Developer Tools, Vercel (Free Tier)
 
 ## Target Outcomes
+
 - Architect reusable, accessible React components with clean props and composition.
 - Manage local and shared state effectively using useState, useEffect, useReducer, and Context.
 - Build multi-page React apps with client routing, validated forms, and REST API integration.
@@ -16,11 +17,13 @@
 ## Weekly Curriculum
 
 ### Week 1 (BEGINNER): React Mental Model, JSX & Components
+
 Week 1 of React focuses on Declarative UI, JSX rules, Functional components, Composing layouts, with hands-on exercises and a graded deliverable.
 
 **Topics:** Declarative UI · JSX rules · Functional components · Composing layouts
 
 **Lessons:**
+
 1. Declarative UI — Core Concepts & Walkthrough (VIDEO, 18m)
 2. JSX rules — Core Concepts & Walkthrough (TEXT, 14m)
 3. Functional components — Core Concepts & Walkthrough (TEXT, 14m)
@@ -33,11 +36,13 @@ Week 1 of React focuses on Declarative UI, JSX rules, Functional components, Com
 **Quiz:** 5 auto-graded questions.
 
 ### Week 2 (BEGINNER): Props, Conditional Rendering & Lists
+
 Week 2 of React focuses on Passing & typing props, Keys in lists, Conditional UI, Children composition, with hands-on exercises and a graded deliverable.
 
 **Topics:** Passing & typing props · Keys in lists · Conditional UI · Children composition
 
 **Lessons:**
+
 1. Passing & typing props — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Keys in lists — Core Concepts & Walkthrough (TEXT, 14m)
 3. Conditional UI — Core Concepts & Walkthrough (TEXT, 14m)
@@ -50,11 +55,13 @@ Week 2 of React focuses on Passing & typing props, Keys in lists, Conditional UI
 **Quiz:** 5 auto-graded questions.
 
 ### Week 3 (BEGINNER): Interactive State with useState
+
 Week 3 of React focuses on State snapshots, Updating arrays & objects immutably, Controlled inputs, Lifting state up, with hands-on exercises and a graded deliverable.
 
 **Topics:** State snapshots · Updating arrays & objects immutably · Controlled inputs · Lifting state up
 
 **Lessons:**
+
 1. State snapshots — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Updating arrays & objects immutably — Core Concepts & Walkthrough (TEXT, 14m)
 3. Controlled inputs — Core Concepts & Walkthrough (TEXT, 14m)
@@ -67,11 +74,13 @@ Week 3 of React focuses on State snapshots, Updating arrays & objects immutably,
 **Quiz:** 5 auto-graded questions.
 
 ### Week 4 (BEGINNER): Forms, Validation & Accessible UI
+
 Week 4 of React focuses on Controlled forms, Field-level validation, Error banners & ARIA, Submit states, with hands-on exercises and a graded deliverable.
 
 **Topics:** Controlled forms · Field-level validation · Error banners & ARIA · Submit states
 
 **Lessons:**
+
 1. Controlled forms — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Field-level validation — Core Concepts & Walkthrough (TEXT, 14m)
 3. Error banners & ARIA — Core Concepts & Walkthrough (TEXT, 14m)
@@ -84,11 +93,13 @@ Week 4 of React focuses on Controlled forms, Field-level validation, Error banne
 **Quiz:** 5 auto-graded questions.
 
 ### Week 5 (BEGINNER): Side Effects & Data Fetching with useEffect
+
 Week 5 of React focuses on Effect lifecycle & cleanup, Fetching remote JSON, Loading skeletons, Error recovery, with hands-on exercises and a graded deliverable.
 
 **Topics:** Effect lifecycle & cleanup · Fetching remote JSON · Loading skeletons · Error recovery
 
 **Lessons:**
+
 1. Effect lifecycle & cleanup — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Fetching remote JSON — Core Concepts & Walkthrough (TEXT, 14m)
 3. Loading skeletons — Core Concepts & Walkthrough (TEXT, 14m)
@@ -101,11 +112,13 @@ Week 5 of React focuses on Effect lifecycle & cleanup, Fetching remote JSON, Loa
 **Quiz:** 5 auto-graded questions.
 
 ### Week 6 (BEGINNER): Beginner Milestone: Interactive Catalog App
+
 Week 6 of React focuses on Component organization, Responsive styling, State persistence, Beginner review, with hands-on exercises and a graded deliverable.
 
 **Topics:** Component organization · Responsive styling · State persistence · Beginner review
 
 **Lessons:**
+
 1. Component organization — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Responsive styling — Core Concepts & Walkthrough (TEXT, 14m)
 3. State persistence — Core Concepts & Walkthrough (TEXT, 14m)
@@ -118,11 +131,13 @@ Week 6 of React focuses on Component organization, Responsive styling, State per
 **Quiz:** 5 auto-graded questions.
 
 ### Week 7 (INTERMEDIATE): Client-Side Routing & Multi-Page Layouts
+
 Week 7 of React focuses on React Router setup, Dynamic route params, Nested layouts, 404 & fallback routes, with hands-on exercises and a graded deliverable.
 
 **Topics:** React Router setup · Dynamic route params · Nested layouts · 404 & fallback routes
 
 **Lessons:**
+
 1. React Router setup — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Dynamic route params — Core Concepts & Walkthrough (TEXT, 14m)
 3. Nested layouts — Core Concepts & Walkthrough (TEXT, 14m)
@@ -135,11 +150,13 @@ Week 7 of React focuses on React Router setup, Dynamic route params, Nested layo
 **Quiz:** 5 auto-graded questions.
 
 ### Week 8 (INTERMEDIATE): Custom Hooks & Reusable Logic
+
 Week 8 of React focuses on Extracting custom hooks, useLocalStorage & useDebounce, Separation of concerns, Hook rules, with hands-on exercises and a graded deliverable.
 
 **Topics:** Extracting custom hooks · useLocalStorage & useDebounce · Separation of concerns · Hook rules
 
 **Lessons:**
+
 1. Extracting custom hooks — Core Concepts & Walkthrough (VIDEO, 18m)
 2. useLocalStorage & useDebounce — Core Concepts & Walkthrough (TEXT, 14m)
 3. Separation of concerns — Core Concepts & Walkthrough (TEXT, 14m)
@@ -152,11 +169,13 @@ Week 8 of React focuses on Extracting custom hooks, useLocalStorage & useDebounc
 **Quiz:** 5 auto-graded questions.
 
 ### Week 9 (INTERMEDIATE): Shared State: Context API & useReducer
+
 Week 9 of React focuses on Prop drilling vs Context, useReducer patterns, Auth/Theme providers, Avoiding unnecessary re-renders, with hands-on exercises and a graded deliverable.
 
 **Topics:** Prop drilling vs Context · useReducer patterns · Auth/Theme providers · Avoiding unnecessary re-renders
 
 **Lessons:**
+
 1. Prop drilling vs Context — Core Concepts & Walkthrough (VIDEO, 18m)
 2. useReducer patterns — Core Concepts & Walkthrough (TEXT, 14m)
 3. Auth/Theme providers — Core Concepts & Walkthrough (TEXT, 14m)
@@ -169,11 +188,13 @@ Week 9 of React focuses on Prop drilling vs Context, useReducer patterns, Auth/T
 **Quiz:** 5 auto-graded questions.
 
 ### Week 10 (INTERMEDIATE): Performance Optimization & Code Splitting
+
 Week 10 of React focuses on React.lazy & Suspense, useMemo & useCallback wisely, Bundle size budgeting, Low-bandwidth UX, with hands-on exercises and a graded deliverable.
 
 **Topics:** React.lazy & Suspense · useMemo & useCallback wisely · Bundle size budgeting · Low-bandwidth UX
 
 **Lessons:**
+
 1. React.lazy & Suspense — Core Concepts & Walkthrough (VIDEO, 18m)
 2. useMemo & useCallback wisely — Core Concepts & Walkthrough (TEXT, 14m)
 3. Bundle size budgeting — Core Concepts & Walkthrough (TEXT, 14m)
@@ -186,11 +207,13 @@ Week 10 of React focuses on React.lazy & Suspense, useMemo & useCallback wisely,
 **Quiz:** 5 auto-graded questions.
 
 ### Week 11 (INTERMEDIATE): Testing React Apps with Vitest & RTL
+
 Week 11 of React focuses on Testing user behavior, userEvent interactions, Mocking API responses, Accessible queries, with hands-on exercises and a graded deliverable.
 
 **Topics:** Testing user behavior · userEvent interactions · Mocking API responses · Accessible queries
 
 **Lessons:**
+
 1. Testing user behavior — Core Concepts & Walkthrough (VIDEO, 18m)
 2. userEvent interactions — Core Concepts & Walkthrough (TEXT, 14m)
 3. Mocking API responses — Core Concepts & Walkthrough (TEXT, 14m)
@@ -203,11 +226,13 @@ Week 11 of React focuses on Testing user behavior, userEvent interactions, Mocki
 **Quiz:** 5 auto-graded questions.
 
 ### Week 12 (INTERMEDIATE): Capstone Project: Deploy Production React App
+
 Week 12 of React focuses on Production build, Environment variables, Vercel deployment, Capstone presentation, with hands-on exercises and a graded deliverable.
 
 **Topics:** Production build · Environment variables · Vercel deployment · Capstone presentation
 
 **Lessons:**
+
 1. Production build — Core Concepts & Walkthrough (VIDEO, 18m)
 2. Environment variables — Core Concepts & Walkthrough (TEXT, 14m)
 3. Vercel deployment — Core Concepts & Walkthrough (TEXT, 14m)

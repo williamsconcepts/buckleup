@@ -10,10 +10,7 @@
     "Complete a structured personal reflection exercise you can reuse.",
     "Apply curated free resources to sustain long-term growth."
   ],
-  "toolsRequired": [
-    "Smartphone or Browser",
-    "Notebook / Google Docs"
-  ],
+  "toolsRequired": ["Smartphone or Browser", "Notebook / Google Docs"],
   "type": "SOFT",
   "durationWeeks": 2,
   "beginnerPriceKobo": 0,
@@ -28,10 +25,7 @@
         "Apply researching roles & market demand in your weekly routine.",
         "Apply skill-gap analysis & 90-day plan in your weekly routine."
       ],
-      "topics": [
-        "Researching Roles & Market Demand",
-        "Skill-Gap Analysis & 90-Day Plan"
-      ],
+      "topics": ["Researching Roles & Market Demand", "Skill-Gap Analysis & 90-Day Plan"],
       "lessons": [
         {
           "title": "Researching Roles & Market Demand",

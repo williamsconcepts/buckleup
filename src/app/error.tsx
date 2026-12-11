@@ -18,7 +18,7 @@ export default function GlobalError({
 
   return (
     <div className="flex min-h-screen flex-col items-center justify-center bg-tint-soft px-4 text-center">
-      <div className="w-full max-w-md space-y-4 rounded-lg border border-danger/35 bg-white p-6">
+      <div className="border-danger/35 w-full max-w-md space-y-4 rounded-lg border bg-white p-6">
         <div className="mx-auto flex h-10 w-10 items-center justify-center rounded-md bg-danger-soft text-danger-text">
           <AlertCircle className="h-5 w-5" aria-hidden="true" />
         </div>

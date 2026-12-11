@@ -7,7 +7,9 @@ export interface EmailMessage {
   html?: string;
 }
 
-export async function sendEmail(message: EmailMessage): Promise<{ delivered: boolean; id?: string }> {
+export async function sendEmail(
+  message: EmailMessage
+): Promise<{ delivered: boolean; id?: string }> {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.EMAIL_FROM || "Buckle Up Academy <no-reply@buckleupacademy.org>";
 

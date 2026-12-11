@@ -118,7 +118,12 @@ describe("Deny-by-default RBAC & IDOR guards", () => {
     expect(getDashboardPathForRole("ADMIN")).toBe("/admin/dashboard");
 
     expect(() => assertAuthenticated(null)).toThrow(AuthorizationError);
-    const student = { id: "u1", email: "s@b.org", role: "STUDENT" as const, twoFactorEnabled: false };
+    const student = {
+      id: "u1",
+      email: "s@b.org",
+      role: "STUDENT" as const,
+      twoFactorEnabled: false,
+    };
     const admin = { id: "a1", email: "a@b.org", role: "ADMIN" as const, twoFactorEnabled: true };
 
     expect(() => assertRole(student, ["ADMIN"])).toThrow(AuthorizationError);
@@ -143,7 +148,9 @@ describe("Security utilities: rate limit, CSRF, open redirect, XSS, magic bytes 
   });
 
   it("blocks XSS, open redirects, and untrusted CSRF origins", () => {
-    const clean = sanitizeRichText('<p>Hello</p><script>alert(1)</script><a href="javascript:alert(1)">bad</a>');
+    const clean = sanitizeRichText(
+      '<p>Hello</p><script>alert(1)</script><a href="javascript:alert(1)">bad</a>'
+    );
     expect(clean).not.toContain("<script>");
     expect(clean).not.toContain("javascript:");
     expect(clean).toContain("<p>Hello</p>");
@@ -173,7 +180,9 @@ describe("Security utilities: rate limit, CSRF, open redirect, XSS, magic bytes 
     const cleanScan = await scanBufferForMalware(validPdf);
     expect(cleanScan.clean).toBe(true);
 
-    const eicarBytes = new TextEncoder().encode("X5O!P%@AP[4\\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*");
+    const eicarBytes = new TextEncoder().encode(
+      "X5O!P%@AP[4\\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*"
+    );
     const infectedScan = await scanBufferForMalware(eicarBytes);
     expect(infectedScan.clean).toBe(false);
   });

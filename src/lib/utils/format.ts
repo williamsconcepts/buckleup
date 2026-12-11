@@ -60,4 +60,3 @@ export function getContrastRatio(foregroundHex: string, backgroundHex: string): 
   const darker = Math.min(l1, l2);
   return Number(((lighter + 0.05) / (darker + 0.05)).toFixed(2));
 }
-

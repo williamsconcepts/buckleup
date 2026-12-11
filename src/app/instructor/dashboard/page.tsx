@@ -47,19 +47,19 @@ export default function InstructorDashboardPage() {
         <Card>
           <CardHeader>
             <CardDescription>Assigned Students</CardDescription>
-            <CardTitle className="tabular-nums text-h1">42</CardTitle>
+            <CardTitle className="text-h1 tabular-nums">42</CardTitle>
           </CardHeader>
         </Card>
         <Card>
           <CardHeader>
             <CardDescription>Pending Submissions</CardDescription>
-            <CardTitle className="tabular-nums text-h1 text-brand-orange-accessible">7</CardTitle>
+            <CardTitle className="text-h1 tabular-nums text-brand-orange-accessible">7</CardTitle>
           </CardHeader>
         </Card>
         <Card>
           <CardHeader>
             <CardDescription>Assigned Course Levels</CardDescription>
-            <CardTitle className="tabular-nums text-h1">3</CardTitle>
+            <CardTitle className="text-h1 tabular-nums">3</CardTitle>
           </CardHeader>
         </Card>
       </div>

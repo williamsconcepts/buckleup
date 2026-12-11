@@ -8,6 +8,7 @@
 - **Tools**: Smartphone or Browser, Notebook / Google Docs
 
 ## Target Outcomes
+
 - Understand practical frameworks for goal setting & academic excellence.
 - Complete a structured personal reflection exercise you can reuse.
 - Apply curated free resources to sustain long-term growth.
@@ -15,11 +16,13 @@
 ## Weekly Curriculum
 
 ### Week 1 (BEGINNER): Goal Setting & Academic Excellence
+
 A free 1-week course covering SMART goal decomposition, active recall, spaced repetition, and exam/project execution.
 
 **Topics:** Outcome Goals vs Process Goals · Active Recall & Spaced Repetition · Deep Study Sessions & Note Synthesis · Overcoming Exam & Deadline Anxiety
 
 **Lessons:**
+
 1. Outcome Goals vs Process Goals (TEXT, 12m)
 2. Active Recall & Spaced Repetition (TEXT, 12m)
 3. Deep Study Sessions & Note Synthesis (TEXT, 12m)

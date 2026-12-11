@@ -18,4 +18,3 @@ test.describe("Design System page", () => {
     await expect(page.getByRole("dialog")).not.toBeVisible();
   });
 });
-

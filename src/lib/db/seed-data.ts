@@ -81,7 +81,8 @@ export const SEED_CATEGORIES: SeedCategory[] = [
   {
     slug: "web-development",
     name: "Web Development",
-    description: "Build responsive websites and interactive applications with HTML/CSS, JavaScript, and React.",
+    description:
+      "Build responsive websites and interactive applications with HTML/CSS, JavaScript, and React.",
     courseType: "HARD",
     displayOrder: 2,
     defaultPriceRule: { minPriceKobo: 1500000, maxPriceKobo: 10000000 },
@@ -89,7 +90,8 @@ export const SEED_CATEGORIES: SeedCategory[] = [
   {
     slug: "data-and-databases",
     name: "Data and Databases",
-    description: "Query databases, clean spreadsheets, and analyse datasets using SQL, Excel, and Python.",
+    description:
+      "Query databases, clean spreadsheets, and analyse datasets using SQL, Excel, and Python.",
     courseType: "HARD",
     displayOrder: 3,
     defaultPriceRule: { minPriceKobo: 1500000, maxPriceKobo: 10000000 },
@@ -97,7 +99,8 @@ export const SEED_CATEGORIES: SeedCategory[] = [
   {
     slug: "cloud",
     name: "Cloud",
-    description: "Understand modern cloud infrastructure, deployment, and security across AWS and Azure.",
+    description:
+      "Understand modern cloud infrastructure, deployment, and security across AWS and Azure.",
     courseType: "HARD",
     displayOrder: 4,
     defaultPriceRule: { minPriceKobo: 2000000, maxPriceKobo: 12000000 },
@@ -105,7 +108,8 @@ export const SEED_CATEGORIES: SeedCategory[] = [
   {
     slug: "ai",
     name: "AI",
-    description: "Master structured prompt engineering and build practical software with modern AI tools.",
+    description:
+      "Master structured prompt engineering and build practical software with modern AI tools.",
     courseType: "HARD",
     displayOrder: 5,
     defaultPriceRule: { minPriceKobo: 1500000, maxPriceKobo: 10000000 },
@@ -311,7 +315,8 @@ export const SEED_COURSES: SeedCourse[] = [
     categorySlug: "soft-skills",
     title: "Career Planning",
     subtitle: "Map your target role, skill gaps, and 90-day job search strategy.",
-    overview: "Practical career mapping for students, career switchers, and early-career professionals.",
+    overview:
+      "Practical career mapping for students, career switchers, and early-career professionals.",
     type: "SOFT",
     durationWeeks: 2,
     levels: createSoftSkillLevel("Career Planning", 2),
@@ -321,7 +326,8 @@ export const SEED_COURSES: SeedCourse[] = [
     categorySlug: "soft-skills",
     title: "Leadership & Social Development",
     subtitle: "Communicate clearly, collaborate well, and lead with accountability.",
-    overview: "Develop workplace communication, conflict resolution, and everyday leadership habits.",
+    overview:
+      "Develop workplace communication, conflict resolution, and everyday leadership habits.",
     type: "SOFT",
     durationWeeks: 2,
     levels: createSoftSkillLevel("Leadership & Social Development", 2),
@@ -374,7 +380,9 @@ export function validateSeedCatalog(): { categories: SeedCategory[]; courses: Se
   const courses = SEED_COURSES.map((course) => {
     const parsed = SeedCourseSchema.parse(course);
     if (!categorySlugs.has(parsed.categorySlug)) {
-      throw new Error(`Course "${parsed.slug}" references unknown category "${parsed.categorySlug}"`);
+      throw new Error(
+        `Course "${parsed.slug}" references unknown category "${parsed.categorySlug}"`
+      );
     }
     return parsed;
   });

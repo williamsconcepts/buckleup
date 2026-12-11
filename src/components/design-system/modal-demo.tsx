@@ -34,7 +34,7 @@ export function ModalDemo() {
         <div className="rounded-md border border-tint-mid bg-tint-soft p-3">
           <div className="flex items-center justify-between">
             <span className="text-slate-heading">Level fee (NGN)</span>
-            <span className="tabular-nums font-semibold text-navy">
+            <span className="font-semibold tabular-nums text-navy">
               {formatNgnFromKobo(3500000)}
             </span>
           </div>
@@ -43,4 +43,3 @@ export function ModalDemo() {
     </Modal>
   );
 }
-

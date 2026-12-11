@@ -44,8 +44,7 @@ export async function autoAssignInstructorForEnrollment(params: {
   }
 
   candidates.sort(
-    (a, b) =>
-      a.instructor._count.instructorAssignments - b.instructor._count.instructorAssignments
+    (a, b) => a.instructor._count.instructorAssignments - b.instructor._count.instructorAssignments
   );
 
   const chosen = candidates[0];
@@ -221,7 +220,10 @@ export async function finalizeVerifiedPayment(params: {
         where: { id: payment.id },
         data: { status: "FAILED", providerPayload: remote.raw as Prisma.InputJsonValue },
       });
-      throw new PaymentServiceError("Paystack transaction could not be verified as successful.", 400);
+      throw new PaymentServiceError(
+        "Paystack transaction could not be verified as successful.",
+        400
+      );
     }
     verifiedAmountKobo = remote.amountKobo;
     verifiedCurrency = remote.currency;

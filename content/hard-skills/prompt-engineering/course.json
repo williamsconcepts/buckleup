@@ -1879,12 +1879,7 @@
         "Apply Usage SOP in a browser-based hands-on exercise.",
         "Deliver a verified capstone project meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "10-template playbook",
-        "Edge-case test matrix",
-        "Usage SOP",
-        "Portfolio publish"
-      ],
+      "topics": ["10-template playbook", "Edge-case test matrix", "Usage SOP", "Portfolio publish"],
       "lessons": [
         {
           "title": "10-template playbook — Core Concepts & Walkthrough",

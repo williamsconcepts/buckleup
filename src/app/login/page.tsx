@@ -3,7 +3,7 @@
 import * as React from "react";
 import Link from "next/link";
 import { signIn } from "next-auth/react";
-import { ArrowLeft, GraduationCap, Lock, ShieldCheck } from "lucide-react";
+import { ArrowLeft, GraduationCap, ShieldCheck } from "lucide-react";
 import { GoogleSignInButton } from "@/components/auth/google-signin-button";
 import { Alert } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
@@ -14,7 +14,6 @@ import { PasswordInput } from "@/components/ui/password-input";
 export default function LoginPage() {
   const [email, setEmail] = React.useState("");
   const [password, setPassword] = React.useState("");
-  const [totpCode, setTotpCode] = React.useState("");
   const [error, setError] = React.useState<string | null>(null);
   const [loading, setLoading] = React.useState(false);
 
@@ -26,11 +25,10 @@ export default function LoginPage() {
       const result = await signIn("credentials", {
         email,
         password,
-        totpCode,
         redirect: false,
       });
       if (!result || result.error) {
-        setError("Invalid credentials or 2FA code. Account locks after 5 failed attempts.");
+        setError("Invalid email or password. Account locks after 5 failed attempts.");
       } else {
         // Route each user strictly to their own role's portal
         const sessionRes = await fetch("/api/auth/session");
@@ -134,29 +132,6 @@ export default function LoginPage() {
                   placeholder="Enter your password"
                   allowSuggest
                 />
-              </FormField>
-
-              <FormField
-                id="login-totp"
-                label="Two-factor code (if enabled)"
-                helperText="Mandatory for Instructor and Admin accounts."
-              >
-                <div className="relative">
-                  <Lock
-                    className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-slate-muted"
-                    aria-hidden="true"
-                  />
-                  <Input
-                    id="login-totp"
-                    type="text"
-                    inputMode="numeric"
-                    maxLength={6}
-                    className="pl-9 tabular-nums"
-                    value={totpCode}
-                    onChange={(e) => setTotpCode(e.target.value)}
-                    placeholder="123456"
-                  />
-                </div>
               </FormField>
 
               <Button

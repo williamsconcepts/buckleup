@@ -40,7 +40,11 @@ export async function POST(request: NextRequest) {
 
     return NextResponse.json(result, { status: 200 });
   } catch (error) {
-    if (error instanceof AuthorizationError || error instanceof PaymentServiceError || error instanceof PricingError) {
+    if (
+      error instanceof AuthorizationError ||
+      error instanceof PaymentServiceError ||
+      error instanceof PricingError
+    ) {
       return NextResponse.json({ error: error.message }, { status: error.statusCode });
     }
     return NextResponse.json({ error: "Unable to initialize payment." }, { status: 500 });

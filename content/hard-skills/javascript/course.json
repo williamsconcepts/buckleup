@@ -1880,12 +1880,7 @@
         "Apply Deployment in a browser-based hands-on exercise.",
         "Deliver a verified capstone project meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "End-to-end integration",
-        "Mobile QA",
-        "Deployment",
-        "Code walkthrough"
-      ],
+      "topics": ["End-to-end integration", "Mobile QA", "Deployment", "Code walkthrough"],
       "lessons": [
         {
           "title": "End-to-end integration — Core Concepts & Walkthrough",

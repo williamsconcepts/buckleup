@@ -10,13 +10,7 @@ export interface StateBlockProps {
   className?: string;
 }
 
-export function StateBlock({
-  variant,
-  title,
-  description,
-  action,
-  className,
-}: StateBlockProps) {
+export function StateBlock({ variant, title, description, action, className }: StateBlockProps) {
   const isError = variant === "error";
   const Icon = isError ? AlertCircle : FolderOpen;
 

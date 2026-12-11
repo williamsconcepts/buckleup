@@ -27,8 +27,20 @@ export async function generateWeeklyDeckPptx(
 
   const addSlideChrome = (slide: PptxGenJS.Slide, heading: string, slideNum: number) => {
     slide.background = { color: BRAND.white };
-    slide.addShape(pptx.ShapeType.rect, { x: 0, y: 0, w: 13.33, h: 0.85, fill: { color: BRAND.navy } });
-    slide.addShape(pptx.ShapeType.rect, { x: 0, y: 0.85, w: 13.33, h: 0.07, fill: { color: BRAND.orange } });
+    slide.addShape(pptx.ShapeType.rect, {
+      x: 0,
+      y: 0,
+      w: 13.33,
+      h: 0.85,
+      fill: { color: BRAND.navy },
+    });
+    slide.addShape(pptx.ShapeType.rect, {
+      x: 0,
+      y: 0.85,
+      w: 13.33,
+      h: 0.07,
+      fill: { color: BRAND.orange },
+    });
     slide.addText(heading, {
       x: 0.5,
       y: 0.18,
@@ -97,7 +109,10 @@ export async function generateWeeklyDeckPptx(
   const s2 = pptx.addSlide();
   addSlideChrome(s2, "Learning Objectives", 2);
   s2.addText(
-    week.learningObjectives.map((obj) => ({ text: obj, options: { bullet: true, breakLine: true } })),
+    week.learningObjectives.map((obj) => ({
+      text: obj,
+      options: { bullet: true, breakLine: true },
+    })),
     { x: 0.7, y: 1.4, w: 11.8, h: 4.8, fontSize: 18, color: BRAND.navy, paraSpaceAfter: 14 }
   );
 
@@ -114,7 +129,13 @@ export async function generateWeeklyDeckPptx(
       fill: { color: BRAND.tintSoft },
       line: { color: "DADEEF", width: 1 },
     });
-    s3.addShape(pptx.ShapeType.rect, { x: 0.7, y: yPos, w: 0.12, h: 0.9, fill: { color: BRAND.orange } });
+    s3.addShape(pptx.ShapeType.rect, {
+      x: 0.7,
+      y: yPos,
+      w: 0.12,
+      h: 0.9,
+      fill: { color: BRAND.orange },
+    });
     s3.addText(`${idx + 1}. ${topic}`, {
       x: 1.05,
       y: yPos + 0.2,
@@ -131,14 +152,17 @@ export async function generateWeeklyDeckPptx(
   for (const lesson of week.lessons) {
     const slide = pptx.addSlide();
     addSlideChrome(slide, lesson.title, slideCounter++);
-    slide.addText(lesson.content ?? "Follow the step-by-step walkthrough in your browser workspace.", {
-      x: 0.7,
-      y: 1.4,
-      w: 11.8,
-      h: 2.6,
-      fontSize: 16,
-      color: BRAND.slate,
-    });
+    slide.addText(
+      lesson.content ?? "Follow the step-by-step walkthrough in your browser workspace.",
+      {
+        x: 0.7,
+        y: 1.4,
+        w: 11.8,
+        h: 2.6,
+        fontSize: 16,
+        color: BRAND.slate,
+      }
+    );
     slide.addShape(pptx.ShapeType.rect, {
       x: 0.7,
       y: 4.3,
@@ -186,9 +210,13 @@ export async function generateWeeklyDeckPptx(
   // Key Terms Slide
   const sTerms = pptx.addSlide();
   addSlideChrome(sTerms, "Key Terms to Remember", slideCounter++);
-  const terms = week.keyTerms ?? week.topics.map((t) => ({ term: t, definition: "Core weekly concept." }));
+  const terms =
+    week.keyTerms ?? week.topics.map((t) => ({ term: t, definition: "Core weekly concept." }));
   sTerms.addText(
-    terms.map((t) => ({ text: `${t.term} — ${t.definition}`, options: { bullet: true, breakLine: true } })),
+    terms.map((t) => ({
+      text: `${t.term} — ${t.definition}`,
+      options: { bullet: true, breakLine: true },
+    })),
     { x: 0.7, y: 1.4, w: 11.8, h: 5.0, fontSize: 15, color: BRAND.slate, paraSpaceAfter: 10 }
   );
 
@@ -227,9 +255,18 @@ export async function generateWeeklyDeckPptx(
   addSlideChrome(sRecap, "Weekly Recap & Knowledge Check", slideCounter++);
   sRecap.addText(
     [
-      { text: `Review your Week ${week.weekNumber} PDF Study Guide offline anytime.`, options: { bullet: true, breakLine: true } },
-      { text: `Complete the ${week.quiz.length}-question auto-graded quiz in your Buckle Up portal (70% pass mark).`, options: { bullet: true, breakLine: true } },
-      { text: "Submit your graded assignment before the weekly deadline for instructor feedback.", options: { bullet: true, breakLine: true } },
+      {
+        text: `Review your Week ${week.weekNumber} PDF Study Guide offline anytime.`,
+        options: { bullet: true, breakLine: true },
+      },
+      {
+        text: `Complete the ${week.quiz.length}-question auto-graded quiz in your Buckle Up portal (70% pass mark).`,
+        options: { bullet: true, breakLine: true },
+      },
+      {
+        text: "Submit your graded assignment before the weekly deadline for instructor feedback.",
+        options: { bullet: true, breakLine: true },
+      },
     ],
     { x: 0.7, y: 1.6, w: 11.8, h: 4.2, fontSize: 17, color: BRAND.navy, paraSpaceAfter: 14 }
   );

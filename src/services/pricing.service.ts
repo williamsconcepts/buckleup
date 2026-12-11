@@ -39,7 +39,10 @@ export function validateProposedPriceKobo(params: {
   rule: EffectivePriceRule | null;
 }): void {
   if (params.courseType === "SOFT") {
-    throw new PricingError("Soft-skill courses are always free and their price cannot be edited.", 400);
+    throw new PricingError(
+      "Soft-skill courses are always free and their price cannot be edited.",
+      400
+    );
   }
   if (!Number.isInteger(params.newPriceKobo) || params.newPriceKobo < 0) {
     throw new PricingError("Price must be a non-negative integer in kobo.", 400);

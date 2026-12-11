@@ -10,10 +10,7 @@
     "Complete a structured personal reflection exercise you can reuse.",
     "Apply curated free resources to sustain long-term growth."
   ],
-  "toolsRequired": [
-    "Smartphone or Browser",
-    "Notebook / Google Docs"
-  ],
+  "toolsRequired": ["Smartphone or Browser", "Notebook / Google Docs"],
   "type": "SOFT",
   "durationWeeks": 1,
   "beginnerPriceKobo": 0,

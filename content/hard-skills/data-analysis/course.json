@@ -536,12 +536,7 @@
         "Apply Cross-tabulation in a browser-based hands-on exercise.",
         "Deliver a verified weekly assignment meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "Segmentation",
-        "PivotTables",
-        "Cross-tabulation",
-        "Spotting anomalies"
-      ],
+      "topics": ["Segmentation", "PivotTables", "Cross-tabulation", "Spotting anomalies"],
       "lessons": [
         {
           "title": "Segmentation — Core Concepts & Walkthrough",
@@ -1376,12 +1371,7 @@
         "Apply Retention heatmaps in a browser-based hands-on exercise.",
         "Deliver a verified weekly assignment meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "Conversion funnels",
-        "Drop-off diagnosis",
-        "Retention heatmaps",
-        "LTV basics"
-      ],
+      "topics": ["Conversion funnels", "Drop-off diagnosis", "Retention heatmaps", "LTV basics"],
       "lessons": [
         {
           "title": "Conversion funnels — Core Concepts & Walkthrough",
@@ -1880,12 +1870,7 @@
         "Apply Rubric QA in a browser-based hands-on exercise.",
         "Deliver a verified capstone project meeting the Buckle Up rubric."
       ],
-      "topics": [
-        "Full case study writeup",
-        "Public portfolio link",
-        "Rubric QA",
-        "Presentation"
-      ],
+      "topics": ["Full case study writeup", "Public portfolio link", "Rubric QA", "Presentation"],
       "lessons": [
         {
           "title": "Full case study writeup — Core Concepts & Walkthrough",

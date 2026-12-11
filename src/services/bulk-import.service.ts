@@ -65,7 +65,10 @@ export const WeekImportSchema = z.object({
 });
 
 export const CourseBulkImportSchema = z.object({
-  slug: z.string().min(2).regex(/^[a-z0-9-]+$/),
+  slug: z
+    .string()
+    .min(2)
+    .regex(/^[a-z0-9-]+$/),
   categorySlug: z.string().min(2),
   title: z.string().min(2),
   subtitle: z.string().min(5),

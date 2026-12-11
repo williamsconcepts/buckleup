@@ -30,7 +30,7 @@ export function Modal({
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
       {trigger ? <Dialog.Trigger asChild>{trigger}</Dialog.Trigger> : null}
       <Dialog.Portal>
-        <Dialog.Overlay className="fixed inset-0 z-50 bg-navy/60" />
+        <Dialog.Overlay className="bg-navy/60 fixed inset-0 z-50" />
         <Dialog.Content
           className={cn(
             "fixed left-1/2 top-1/2 z-50 w-[calc(100%-2rem)] max-w-lg -translate-x-1/2 -translate-y-1/2 rounded-lg border border-tint-mid bg-white shadow-modal focus:outline-none",
@@ -55,7 +55,7 @@ export function Modal({
           </div>
           <div className="p-5">{children}</div>
           {footer ? (
-            <div className="flex items-center justify-end gap-2 border-t border-tint-mid bg-tint-soft/50 px-5 py-3.5">
+            <div className="bg-tint-soft/50 flex items-center justify-end gap-2 border-t border-tint-mid px-5 py-3.5">
               {footer}
             </div>
           ) : null}

@@ -37,10 +37,7 @@ export function PublicHeader() {
           <Link href="/catalog" className="text-small text-tint-mid hover:text-white">
             Full Catalog
           </Link>
-          <Link
-            href="/verify/BUA-2026-SAMPLE"
-            className="text-small text-tint-mid hover:text-white"
-          >
+          <Link href="/verify" className="text-small text-tint-mid hover:text-white">
             Verify Certificate
           </Link>
         </nav>
@@ -114,7 +111,7 @@ export function PublicFooter() {
               </Link>
             </li>
             <li>
-              <Link href="/verify/BUA-2026-SAMPLE" className="hover:text-white">
+              <Link href="/verify" className="hover:text-white">
                 Verify a Certificate
               </Link>
             </li>
@@ -144,7 +141,7 @@ const PORTAL_NAV: Record<"STUDENT" | "INSTRUCTOR" | "ADMIN", NavItem[]> = {
     { href: "/dashboard", label: "My Learning", icon: LayoutDashboard },
     { href: "/catalog", label: "Browse Catalog", icon: BookOpen },
     { href: "/learn/javascript", label: "Course Player", icon: ClipboardCheck },
-    { href: "/verify/BUA-2026-SAMPLE", label: "Certificates", icon: Award },
+    { href: "/verify", label: "Certificates", icon: Award },
   ],
   INSTRUCTOR: [
     { href: "/instructor/dashboard", label: "Overview & Grading", icon: LayoutDashboard },
