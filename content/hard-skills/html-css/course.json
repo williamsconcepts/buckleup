@@ -1,0 +1,2042 @@
+{
+  "slug": "html-css",
+  "categorySlug": "web-development",
+  "title": "HTML & CSS",
+  "subtitle": "Build clean, responsive, accessible web pages from scratch.",
+  "overview": "Take your first step into web development with zero prior coding experience. Over 12 structured weeks you will master semantic HTML5, modern CSS layout (Flexbox and Grid), responsive mobile-first design, accessibility, and deployment.",
+  "prerequisites": "Zero prior experience required. All exercises run in free browser-based tools on laptops or tablets.",
+  "targetOutcomes": [
+    "Author semantic, accessible HTML5 documents for any business or personal site.",
+    "Style responsive mobile-first layouts using CSS Flexbox, Grid, and custom properties.",
+    "Audit pages for WCAG AA color contrast, keyboard navigation, and fast mobile loading.",
+    "Deploy a multi-page portfolio and local business website live on GitHub Pages."
+  ],
+  "toolsRequired": [
+    "GitHub Codespaces (Free Browser IDE)",
+    "CodePen",
+    "Chrome DevTools",
+    "GitHub Pages"
+  ],
+  "type": "HARD",
+  "durationWeeks": 12,
+  "beginnerPriceKobo": 3000000,
+  "intermediatePriceKobo": 4000000,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "How the Web Works & Semantic HTML5",
+      "summary": "Week 1 of HTML & CSS focuses on HTTP & browsers, HTML document structure, Headings, lists & links, Semantic landmarks, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of HTTP & browsers and HTML document structure.",
+        "Apply Headings, lists & links in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "HTTP & browsers",
+        "HTML document structure",
+        "Headings, lists & links",
+        "Semantic landmarks"
+      ],
+      "lessons": [
+        {
+          "title": "HTTP & browsers — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn HTTP & browsers within How the Web Works & Semantic HTML5. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": true
+        },
+        {
+          "title": "HTML document structure — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn HTML document structure within How the Web Works & Semantic HTML5. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Headings, lists & links — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Headings, lists & links within How the Web Works & Semantic HTML5. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Semantic landmarks — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Semantic landmarks within How the Web Works & Semantic HTML5. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 1 Hands-On Lab",
+        "instructions": "Create a structured personal bio page in CodePen.",
+        "tool": "GitHub Codespaces (Free Browser IDE)"
+      },
+      "assignment": {
+        "title": "Week 1 Assignment: How the Web Works & Semantic HTML5",
+        "instructions": "Build a semantic 1-page community profile with header, main, section, and footer.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 7,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "html-css-w1-q1",
+          "prompt": "Which topic is a primary focus of Week 1 (How the Web Works & Semantic HTML5)?",
+          "options": [
+            "HTTP & browsers",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "HTTP & browsers is a foundational concept introduced in Week 1."
+        },
+        {
+          "id": "html-css-w1-q2",
+          "prompt": "What is the recommended practice approach for HTML document structure?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "html-css-w1-q3",
+          "prompt": "Why is Headings, lists & links important in real-world HTML & CSS projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Headings, lists & links directly improves real-world output quality."
+        },
+        {
+          "id": "html-css-w1-q4",
+          "prompt": "Before submitting your Week 1 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "html-css-w1-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces (Free Browser IDE)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces (Free Browser IDE)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "HTTP & browsers",
+          "definition": "Core Week 1 concept in HTML & CSS applied during How the Web Works & Semantic HTML5."
+        },
+        {
+          "term": "HTML document structure",
+          "definition": "Core Week 1 concept in HTML & CSS applied during How the Web Works & Semantic HTML5."
+        },
+        {
+          "term": "Headings, lists & links",
+          "definition": "Core Week 1 concept in HTML & CSS applied during How the Web Works & Semantic HTML5."
+        },
+        {
+          "term": "Semantic landmarks",
+          "definition": "Core Week 1 concept in HTML & CSS applied during How the Web Works & Semantic HTML5."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN HTML Basics",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Forms, Tables & Media Elements",
+      "summary": "Week 2 of HTML & CSS focuses on Accessible forms & labels, Input types & validation, Data tables, Responsive images & alt text, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Accessible forms & labels and Input types & validation.",
+        "Apply Data tables in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Accessible forms & labels",
+        "Input types & validation",
+        "Data tables",
+        "Responsive images & alt text"
+      ],
+      "lessons": [
+        {
+          "title": "Accessible forms & labels — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Accessible forms & labels within Forms, Tables & Media Elements. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Input types & validation — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Input types & validation within Forms, Tables & Media Elements. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Data tables — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Data tables within Forms, Tables & Media Elements. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Responsive images & alt text — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Responsive images & alt text within Forms, Tables & Media Elements. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 2 Hands-On Lab",
+        "instructions": "Build a course registration form with native HTML5 validation.",
+        "tool": "GitHub Codespaces (Free Browser IDE)"
+      },
+      "assignment": {
+        "title": "Week 2 Assignment: Forms, Tables & Media Elements",
+        "instructions": "Create an accessible event registration & schedule page.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 14,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "html-css-w2-q1",
+          "prompt": "Which topic is a primary focus of Week 2 (Forms, Tables & Media Elements)?",
+          "options": [
+            "Accessible forms & labels",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Accessible forms & labels is a foundational concept introduced in Week 2."
+        },
+        {
+          "id": "html-css-w2-q2",
+          "prompt": "What is the recommended practice approach for Input types & validation?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "html-css-w2-q3",
+          "prompt": "Why is Data tables important in real-world HTML & CSS projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Data tables directly improves real-world output quality."
+        },
+        {
+          "id": "html-css-w2-q4",
+          "prompt": "Before submitting your Week 2 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "html-css-w2-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces (Free Browser IDE)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces (Free Browser IDE)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Accessible forms & labels",
+          "definition": "Core Week 2 concept in HTML & CSS applied during Forms, Tables & Media Elements."
+        },
+        {
+          "term": "Input types & validation",
+          "definition": "Core Week 2 concept in HTML & CSS applied during Forms, Tables & Media Elements."
+        },
+        {
+          "term": "Data tables",
+          "definition": "Core Week 2 concept in HTML & CSS applied during Forms, Tables & Media Elements."
+        },
+        {
+          "term": "Responsive images & alt text",
+          "definition": "Core Week 2 concept in HTML & CSS applied during Forms, Tables & Media Elements."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Web Forms",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Forms"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 3,
+      "level": "BEGINNER",
+      "title": "CSS Selectors, Cascade & Typography",
+      "summary": "Week 3 of HTML & CSS focuses on Selectors & specificity, Colors & WCAG contrast, Google Fonts & type scale, CSS custom properties, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Selectors & specificity and Colors & WCAG contrast.",
+        "Apply Google Fonts & type scale in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Selectors & specificity",
+        "Colors & WCAG contrast",
+        "Google Fonts & type scale",
+        "CSS custom properties"
+      ],
+      "lessons": [
+        {
+          "title": "Selectors & specificity — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Selectors & specificity within CSS Selectors, Cascade & Typography. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Colors & WCAG contrast — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Colors & WCAG contrast within CSS Selectors, Cascade & Typography. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Google Fonts & type scale — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Google Fonts & type scale within CSS Selectors, Cascade & Typography. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "CSS custom properties — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn CSS custom properties within CSS Selectors, Cascade & Typography. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 3 Hands-On Lab",
+        "instructions": "Style a blog article with a clean 1.5 line-height reading layout.",
+        "tool": "GitHub Codespaces (Free Browser IDE)"
+      },
+      "assignment": {
+        "title": "Week 3 Assignment: CSS Selectors, Cascade & Typography",
+        "instructions": "Apply a cohesive brand palette and typography scale to your bio page.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 21,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "html-css-w3-q1",
+          "prompt": "Which topic is a primary focus of Week 3 (CSS Selectors, Cascade & Typography)?",
+          "options": [
+            "Selectors & specificity",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Selectors & specificity is a foundational concept introduced in Week 3."
+        },
+        {
+          "id": "html-css-w3-q2",
+          "prompt": "What is the recommended practice approach for Colors & WCAG contrast?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "html-css-w3-q3",
+          "prompt": "Why is Google Fonts & type scale important in real-world HTML & CSS projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Google Fonts & type scale directly improves real-world output quality."
+        },
+        {
+          "id": "html-css-w3-q4",
+          "prompt": "Before submitting your Week 3 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "html-css-w3-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces (Free Browser IDE)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces (Free Browser IDE)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Selectors & specificity",
+          "definition": "Core Week 3 concept in HTML & CSS applied during CSS Selectors, Cascade & Typography."
+        },
+        {
+          "term": "Colors & WCAG contrast",
+          "definition": "Core Week 3 concept in HTML & CSS applied during CSS Selectors, Cascade & Typography."
+        },
+        {
+          "term": "Google Fonts & type scale",
+          "definition": "Core Week 3 concept in HTML & CSS applied during CSS Selectors, Cascade & Typography."
+        },
+        {
+          "term": "CSS custom properties",
+          "definition": "Core Week 3 concept in HTML & CSS applied during CSS Selectors, Cascade & Typography."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN CSS First Steps",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 4,
+      "level": "BEGINNER",
+      "title": "The CSS Box Model & Spacing Systems",
+      "summary": "Week 4 of HTML & CSS focuses on Content, padding, border, margin, box-sizing: border-box, Display modes, 4/8px spacing grids, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Content, padding, border, margin and box-sizing: border-box.",
+        "Apply Display modes in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Content, padding, border, margin",
+        "box-sizing: border-box",
+        "Display modes",
+        "4/8px spacing grids"
+      ],
+      "lessons": [
+        {
+          "title": "Content, padding, border, margin — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Content, padding, border, margin within The CSS Box Model & Spacing Systems. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "box-sizing: border-box — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn box-sizing: border-box within The CSS Box Model & Spacing Systems. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Display modes — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Display modes within The CSS Box Model & Spacing Systems. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "4/8px spacing grids — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn 4/8px spacing grids within The CSS Box Model & Spacing Systems. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 4 Hands-On Lab",
+        "instructions": "Build three structured pricing cards with consistent spacing.",
+        "tool": "GitHub Codespaces (Free Browser IDE)"
+      },
+      "assignment": {
+        "title": "Week 4 Assignment: The CSS Box Model & Spacing Systems",
+        "instructions": "Create a clean product pricing comparison layout.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 28,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "html-css-w4-q1",
+          "prompt": "Which topic is a primary focus of Week 4 (The CSS Box Model & Spacing Systems)?",
+          "options": [
+            "Content, padding, border, margin",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Content, padding, border, margin is a foundational concept introduced in Week 4."
+        },
+        {
+          "id": "html-css-w4-q2",
+          "prompt": "What is the recommended practice approach for box-sizing: border-box?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "html-css-w4-q3",
+          "prompt": "Why is Display modes important in real-world HTML & CSS projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Display modes directly improves real-world output quality."
+        },
+        {
+          "id": "html-css-w4-q4",
+          "prompt": "Before submitting your Week 4 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "html-css-w4-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces (Free Browser IDE)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces (Free Browser IDE)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Content, padding, border, margin",
+          "definition": "Core Week 4 concept in HTML & CSS applied during The CSS Box Model & Spacing Systems."
+        },
+        {
+          "term": "box-sizing: border-box",
+          "definition": "Core Week 4 concept in HTML & CSS applied during The CSS Box Model & Spacing Systems."
+        },
+        {
+          "term": "Display modes",
+          "definition": "Core Week 4 concept in HTML & CSS applied during The CSS Box Model & Spacing Systems."
+        },
+        {
+          "term": "4/8px spacing grids",
+          "definition": "Core Week 4 concept in HTML & CSS applied during The CSS Box Model & Spacing Systems."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Box Model",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/The_box_model"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 5,
+      "level": "BEGINNER",
+      "title": "Flexbox Layouts for Navigation & Cards",
+      "summary": "Week 5 of HTML & CSS focuses on Main vs cross axis, flex-wrap & gap, Responsive navbars, Card alignment, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Main vs cross axis and flex-wrap & gap.",
+        "Apply Responsive navbars in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Main vs cross axis",
+        "flex-wrap & gap",
+        "Responsive navbars",
+        "Card alignment"
+      ],
+      "lessons": [
+        {
+          "title": "Main vs cross axis — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Main vs cross axis within Flexbox Layouts for Navigation & Cards. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "flex-wrap & gap — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn flex-wrap & gap within Flexbox Layouts for Navigation & Cards. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Responsive navbars — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Responsive navbars within Flexbox Layouts for Navigation & Cards. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Card alignment — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Card alignment within Flexbox Layouts for Navigation & Cards. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 5 Hands-On Lab",
+        "instructions": "Build a responsive navigation bar and 3-column feature strip.",
+        "tool": "GitHub Codespaces (Free Browser IDE)"
+      },
+      "assignment": {
+        "title": "Week 5 Assignment: Flexbox Layouts for Navigation & Cards",
+        "instructions": "Recreate a responsive landing header and course card row.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 35,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "html-css-w5-q1",
+          "prompt": "Which topic is a primary focus of Week 5 (Flexbox Layouts for Navigation & Cards)?",
+          "options": [
+            "Main vs cross axis",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Main vs cross axis is a foundational concept introduced in Week 5."
+        },
+        {
+          "id": "html-css-w5-q2",
+          "prompt": "What is the recommended practice approach for flex-wrap & gap?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "html-css-w5-q3",
+          "prompt": "Why is Responsive navbars important in real-world HTML & CSS projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Responsive navbars directly improves real-world output quality."
+        },
+        {
+          "id": "html-css-w5-q4",
+          "prompt": "Before submitting your Week 5 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "html-css-w5-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces (Free Browser IDE)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces (Free Browser IDE)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Main vs cross axis",
+          "definition": "Core Week 5 concept in HTML & CSS applied during Flexbox Layouts for Navigation & Cards."
+        },
+        {
+          "term": "flex-wrap & gap",
+          "definition": "Core Week 5 concept in HTML & CSS applied during Flexbox Layouts for Navigation & Cards."
+        },
+        {
+          "term": "Responsive navbars",
+          "definition": "Core Week 5 concept in HTML & CSS applied during Flexbox Layouts for Navigation & Cards."
+        },
+        {
+          "term": "Card alignment",
+          "definition": "Core Week 5 concept in HTML & CSS applied during Flexbox Layouts for Navigation & Cards."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Flexbox Guide",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 6,
+      "level": "BEGINNER",
+      "title": "Beginner Milestone: Single-Page Responsive Site",
+      "summary": "Week 6 of HTML & CSS focuses on Media queries, Mobile-first breakpoints, DevTools mobile emulation, Beginner review, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Media queries and Mobile-first breakpoints.",
+        "Apply DevTools mobile emulation in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Media queries",
+        "Mobile-first breakpoints",
+        "DevTools mobile emulation",
+        "Beginner review"
+      ],
+      "lessons": [
+        {
+          "title": "Media queries — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Media queries within Beginner Milestone: Single-Page Responsive Site. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Mobile-first breakpoints — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Mobile-first breakpoints within Beginner Milestone: Single-Page Responsive Site. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "DevTools mobile emulation — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn DevTools mobile emulation within Beginner Milestone: Single-Page Responsive Site. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Beginner review — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Beginner review within Beginner Milestone: Single-Page Responsive Site. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 6 Hands-On Lab",
+        "instructions": "Test your layout at 360px, 768px, and 1280px viewports.",
+        "tool": "GitHub Codespaces (Free Browser IDE)"
+      },
+      "assignment": {
+        "title": "Week 6 Assignment: Beginner Milestone: Single-Page Responsive Site",
+        "instructions": "Submit your deployed mobile-first 1-page portfolio (Beginner Milestone).",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 42,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "html-css-w6-q1",
+          "prompt": "Which topic is a primary focus of Week 6 (Beginner Milestone: Single-Page Responsive Site)?",
+          "options": [
+            "Media queries",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Media queries is a foundational concept introduced in Week 6."
+        },
+        {
+          "id": "html-css-w6-q2",
+          "prompt": "What is the recommended practice approach for Mobile-first breakpoints?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "html-css-w6-q3",
+          "prompt": "Why is DevTools mobile emulation important in real-world HTML & CSS projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "DevTools mobile emulation directly improves real-world output quality."
+        },
+        {
+          "id": "html-css-w6-q4",
+          "prompt": "Before submitting your Week 6 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "html-css-w6-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces (Free Browser IDE)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces (Free Browser IDE)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Media queries",
+          "definition": "Core Week 6 concept in HTML & CSS applied during Beginner Milestone: Single-Page Responsive Site."
+        },
+        {
+          "term": "Mobile-first breakpoints",
+          "definition": "Core Week 6 concept in HTML & CSS applied during Beginner Milestone: Single-Page Responsive Site."
+        },
+        {
+          "term": "DevTools mobile emulation",
+          "definition": "Core Week 6 concept in HTML & CSS applied during Beginner Milestone: Single-Page Responsive Site."
+        },
+        {
+          "term": "Beginner review",
+          "definition": "Core Week 6 concept in HTML & CSS applied during Beginner Milestone: Single-Page Responsive Site."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Responsive Design",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 7,
+      "level": "INTERMEDIATE",
+      "title": "CSS Grid for Two-Dimensional Page Layouts",
+      "summary": "Week 7 of HTML & CSS focuses on grid-template-columns & fr, minmax() & auto-fit, Grid areas, Combining Grid & Flexbox, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of grid-template-columns & fr and minmax() & auto-fit.",
+        "Apply Grid areas in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "grid-template-columns & fr",
+        "minmax() & auto-fit",
+        "Grid areas",
+        "Combining Grid & Flexbox"
+      ],
+      "lessons": [
+        {
+          "title": "grid-template-columns & fr — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn grid-template-columns & fr within CSS Grid for Two-Dimensional Page Layouts. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "minmax() & auto-fit — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn minmax() & auto-fit within CSS Grid for Two-Dimensional Page Layouts. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Grid areas — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Grid areas within CSS Grid for Two-Dimensional Page Layouts. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Combining Grid & Flexbox — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Combining Grid & Flexbox within CSS Grid for Two-Dimensional Page Layouts. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 7 Hands-On Lab",
+        "instructions": "Build a responsive dashboard shell using CSS Grid.",
+        "tool": "GitHub Codespaces (Free Browser IDE)"
+      },
+      "assignment": {
+        "title": "Week 7 Assignment: CSS Grid for Two-Dimensional Page Layouts",
+        "instructions": "Construct an editorial magazine and course catalog grid.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 49,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "html-css-w7-q1",
+          "prompt": "Which topic is a primary focus of Week 7 (CSS Grid for Two-Dimensional Page Layouts)?",
+          "options": [
+            "grid-template-columns & fr",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "grid-template-columns & fr is a foundational concept introduced in Week 7."
+        },
+        {
+          "id": "html-css-w7-q2",
+          "prompt": "What is the recommended practice approach for minmax() & auto-fit?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "html-css-w7-q3",
+          "prompt": "Why is Grid areas important in real-world HTML & CSS projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Grid areas directly improves real-world output quality."
+        },
+        {
+          "id": "html-css-w7-q4",
+          "prompt": "Before submitting your Week 7 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "html-css-w7-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces (Free Browser IDE)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces (Free Browser IDE)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "grid-template-columns & fr",
+          "definition": "Core Week 7 concept in HTML & CSS applied during CSS Grid for Two-Dimensional Page Layouts."
+        },
+        {
+          "term": "minmax() & auto-fit",
+          "definition": "Core Week 7 concept in HTML & CSS applied during CSS Grid for Two-Dimensional Page Layouts."
+        },
+        {
+          "term": "Grid areas",
+          "definition": "Core Week 7 concept in HTML & CSS applied during CSS Grid for Two-Dimensional Page Layouts."
+        },
+        {
+          "term": "Combining Grid & Flexbox",
+          "definition": "Core Week 7 concept in HTML & CSS applied during CSS Grid for Two-Dimensional Page Layouts."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN CSS Grid",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Grids"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 8,
+      "level": "INTERMEDIATE",
+      "title": "Design Tokens, Theming & Maintainable CSS",
+      "summary": "Week 8 of HTML & CSS focuses on CSS variables architecture, Component naming conventions, Light/dark surfaces, Avoiding specificity wars, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of CSS variables architecture and Component naming conventions.",
+        "Apply Light/dark surfaces in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "CSS variables architecture",
+        "Component naming conventions",
+        "Light/dark surfaces",
+        "Avoiding specificity wars"
+      ],
+      "lessons": [
+        {
+          "title": "CSS variables architecture — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn CSS variables architecture within Design Tokens, Theming & Maintainable CSS. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Component naming conventions — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Component naming conventions within Design Tokens, Theming & Maintainable CSS. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Light/dark surfaces — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Light/dark surfaces within Design Tokens, Theming & Maintainable CSS. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Avoiding specificity wars — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Avoiding specificity wars within Design Tokens, Theming & Maintainable CSS. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 8 Hands-On Lab",
+        "instructions": "Refactor a stylesheet to use semantic design tokens.",
+        "tool": "GitHub Codespaces (Free Browser IDE)"
+      },
+      "assignment": {
+        "title": "Week 8 Assignment: Design Tokens, Theming & Maintainable CSS",
+        "instructions": "Build a reusable mini component library sheet (buttons, alerts, tables).",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 56,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "html-css-w8-q1",
+          "prompt": "Which topic is a primary focus of Week 8 (Design Tokens, Theming & Maintainable CSS)?",
+          "options": [
+            "CSS variables architecture",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "CSS variables architecture is a foundational concept introduced in Week 8."
+        },
+        {
+          "id": "html-css-w8-q2",
+          "prompt": "What is the recommended practice approach for Component naming conventions?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "html-css-w8-q3",
+          "prompt": "Why is Light/dark surfaces important in real-world HTML & CSS projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Light/dark surfaces directly improves real-world output quality."
+        },
+        {
+          "id": "html-css-w8-q4",
+          "prompt": "Before submitting your Week 8 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "html-css-w8-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces (Free Browser IDE)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces (Free Browser IDE)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "CSS variables architecture",
+          "definition": "Core Week 8 concept in HTML & CSS applied during Design Tokens, Theming & Maintainable CSS."
+        },
+        {
+          "term": "Component naming conventions",
+          "definition": "Core Week 8 concept in HTML & CSS applied during Design Tokens, Theming & Maintainable CSS."
+        },
+        {
+          "term": "Light/dark surfaces",
+          "definition": "Core Week 8 concept in HTML & CSS applied during Design Tokens, Theming & Maintainable CSS."
+        },
+        {
+          "term": "Avoiding specificity wars",
+          "definition": "Core Week 8 concept in HTML & CSS applied during Design Tokens, Theming & Maintainable CSS."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN CSS Custom Properties",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 9,
+      "level": "INTERMEDIATE",
+      "title": "Transitions, Micro-Interactions & Reduced Motion",
+      "summary": "Week 9 of HTML & CSS focuses on CSS transitions, Focus-visible states, Hover/active states, prefers-reduced-motion, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of CSS transitions and Focus-visible states.",
+        "Apply Hover/active states in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "CSS transitions",
+        "Focus-visible states",
+        "Hover/active states",
+        "prefers-reduced-motion"
+      ],
+      "lessons": [
+        {
+          "title": "CSS transitions — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn CSS transitions within Transitions, Micro-Interactions & Reduced Motion. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Focus-visible states — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Focus-visible states within Transitions, Micro-Interactions & Reduced Motion. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Hover/active states — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Hover/active states within Transitions, Micro-Interactions & Reduced Motion. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "prefers-reduced-motion — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn prefers-reduced-motion within Transitions, Micro-Interactions & Reduced Motion. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 9 Hands-On Lab",
+        "instructions": "Add subtle accessible hover and focus states to interactive cards.",
+        "tool": "GitHub Codespaces (Free Browser IDE)"
+      },
+      "assignment": {
+        "title": "Week 9 Assignment: Transitions, Micro-Interactions & Reduced Motion",
+        "instructions": "Enhance your component library with accessible motion and focus states.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 63,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "html-css-w9-q1",
+          "prompt": "Which topic is a primary focus of Week 9 (Transitions, Micro-Interactions & Reduced Motion)?",
+          "options": [
+            "CSS transitions",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "CSS transitions is a foundational concept introduced in Week 9."
+        },
+        {
+          "id": "html-css-w9-q2",
+          "prompt": "What is the recommended practice approach for Focus-visible states?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "html-css-w9-q3",
+          "prompt": "Why is Hover/active states important in real-world HTML & CSS projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Hover/active states directly improves real-world output quality."
+        },
+        {
+          "id": "html-css-w9-q4",
+          "prompt": "Before submitting your Week 9 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "html-css-w9-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces (Free Browser IDE)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces (Free Browser IDE)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "CSS transitions",
+          "definition": "Core Week 9 concept in HTML & CSS applied during Transitions, Micro-Interactions & Reduced Motion."
+        },
+        {
+          "term": "Focus-visible states",
+          "definition": "Core Week 9 concept in HTML & CSS applied during Transitions, Micro-Interactions & Reduced Motion."
+        },
+        {
+          "term": "Hover/active states",
+          "definition": "Core Week 9 concept in HTML & CSS applied during Transitions, Micro-Interactions & Reduced Motion."
+        },
+        {
+          "term": "prefers-reduced-motion",
+          "definition": "Core Week 9 concept in HTML & CSS applied during Transitions, Micro-Interactions & Reduced Motion."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN CSS Transitions",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_transitions"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 10,
+      "level": "INTERMEDIATE",
+      "title": "Web Accessibility (WCAG AA) Deep Dive",
+      "summary": "Week 10 of HTML & CSS focuses on Screen reader landmarks, Keyboard tab order, Color contrast ratios, ARIA essentials, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Screen reader landmarks and Keyboard tab order.",
+        "Apply Color contrast ratios in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Screen reader landmarks",
+        "Keyboard tab order",
+        "Color contrast ratios",
+        "ARIA essentials"
+      ],
+      "lessons": [
+        {
+          "title": "Screen reader landmarks — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Screen reader landmarks within Web Accessibility (WCAG AA) Deep Dive. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Keyboard tab order — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Keyboard tab order within Web Accessibility (WCAG AA) Deep Dive. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Color contrast ratios — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Color contrast ratios within Web Accessibility (WCAG AA) Deep Dive. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "ARIA essentials — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn ARIA essentials within Web Accessibility (WCAG AA) Deep Dive. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 10 Hands-On Lab",
+        "instructions": "Audit a sample page using Lighthouse Accessibility.",
+        "tool": "GitHub Codespaces (Free Browser IDE)"
+      },
+      "assignment": {
+        "title": "Week 10 Assignment: Web Accessibility (WCAG AA) Deep Dive",
+        "instructions": "Remediate 10 accessibility defects in a provided starter template.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 70,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "html-css-w10-q1",
+          "prompt": "Which topic is a primary focus of Week 10 (Web Accessibility (WCAG AA) Deep Dive)?",
+          "options": [
+            "Screen reader landmarks",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Screen reader landmarks is a foundational concept introduced in Week 10."
+        },
+        {
+          "id": "html-css-w10-q2",
+          "prompt": "What is the recommended practice approach for Keyboard tab order?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "html-css-w10-q3",
+          "prompt": "Why is Color contrast ratios important in real-world HTML & CSS projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Color contrast ratios directly improves real-world output quality."
+        },
+        {
+          "id": "html-css-w10-q4",
+          "prompt": "Before submitting your Week 10 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "html-css-w10-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces (Free Browser IDE)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces (Free Browser IDE)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Screen reader landmarks",
+          "definition": "Core Week 10 concept in HTML & CSS applied during Web Accessibility (WCAG AA) Deep Dive."
+        },
+        {
+          "term": "Keyboard tab order",
+          "definition": "Core Week 10 concept in HTML & CSS applied during Web Accessibility (WCAG AA) Deep Dive."
+        },
+        {
+          "term": "Color contrast ratios",
+          "definition": "Core Week 10 concept in HTML & CSS applied during Web Accessibility (WCAG AA) Deep Dive."
+        },
+        {
+          "term": "ARIA essentials",
+          "definition": "Core Week 10 concept in HTML & CSS applied during Web Accessibility (WCAG AA) Deep Dive."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "web.dev Learn Accessibility",
+          "url": "https://web.dev/learn/accessibility"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 11,
+      "level": "INTERMEDIATE",
+      "title": "Performance Optimization for Slow Mobile Networks",
+      "summary": "Week 11 of HTML & CSS focuses on WebP/AVIF image sizing, Lazy loading, Critical CSS, Core Web Vitals (LCP/CLS), with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of WebP/AVIF image sizing and Lazy loading.",
+        "Apply Critical CSS in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "WebP/AVIF image sizing",
+        "Lazy loading",
+        "Critical CSS",
+        "Core Web Vitals (LCP/CLS)"
+      ],
+      "lessons": [
+        {
+          "title": "WebP/AVIF image sizing — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn WebP/AVIF image sizing within Performance Optimization for Slow Mobile Networks. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Lazy loading — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Lazy loading within Performance Optimization for Slow Mobile Networks. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Critical CSS — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Critical CSS within Performance Optimization for Slow Mobile Networks. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Core Web Vitals (LCP/CLS) — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Core Web Vitals (LCP/CLS) within Performance Optimization for Slow Mobile Networks. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 11 Hands-On Lab",
+        "instructions": "Compress and optimize assets to keep page weight under 300 KB.",
+        "tool": "GitHub Codespaces (Free Browser IDE)"
+      },
+      "assignment": {
+        "title": "Week 11 Assignment: Performance Optimization for Slow Mobile Networks",
+        "instructions": "Produce a before/after Lighthouse performance optimization report.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 77,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "html-css-w11-q1",
+          "prompt": "Which topic is a primary focus of Week 11 (Performance Optimization for Slow Mobile Networks)?",
+          "options": [
+            "WebP/AVIF image sizing",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "WebP/AVIF image sizing is a foundational concept introduced in Week 11."
+        },
+        {
+          "id": "html-css-w11-q2",
+          "prompt": "What is the recommended practice approach for Lazy loading?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "html-css-w11-q3",
+          "prompt": "Why is Critical CSS important in real-world HTML & CSS projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Critical CSS directly improves real-world output quality."
+        },
+        {
+          "id": "html-css-w11-q4",
+          "prompt": "Before submitting your Week 11 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "html-css-w11-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces (Free Browser IDE)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces (Free Browser IDE)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "WebP/AVIF image sizing",
+          "definition": "Core Week 11 concept in HTML & CSS applied during Performance Optimization for Slow Mobile Networks."
+        },
+        {
+          "term": "Lazy loading",
+          "definition": "Core Week 11 concept in HTML & CSS applied during Performance Optimization for Slow Mobile Networks."
+        },
+        {
+          "term": "Critical CSS",
+          "definition": "Core Week 11 concept in HTML & CSS applied during Performance Optimization for Slow Mobile Networks."
+        },
+        {
+          "term": "Core Web Vitals (LCP/CLS)",
+          "definition": "Core Week 11 concept in HTML & CSS applied during Performance Optimization for Slow Mobile Networks."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "web.dev Performance",
+          "url": "https://web.dev/learn/performance"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 12,
+      "level": "INTERMEDIATE",
+      "title": "Capstone Project: Launch Your Live Multi-Page Site",
+      "summary": "Week 12 of HTML & CSS focuses on Git & GitHub Pages deploy, Cross-browser QA, Capstone rubric review, Portfolio presentation, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Git & GitHub Pages deploy and Cross-browser QA.",
+        "Apply Capstone rubric review in a browser-based hands-on exercise.",
+        "Deliver a verified capstone project meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Git & GitHub Pages deploy",
+        "Cross-browser QA",
+        "Capstone rubric review",
+        "Portfolio presentation"
+      ],
+      "lessons": [
+        {
+          "title": "Git & GitHub Pages deploy — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Git & GitHub Pages deploy within Capstone Project: Launch Your Live Multi-Page Site. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Cross-browser QA — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Cross-browser QA within Capstone Project: Launch Your Live Multi-Page Site. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Capstone rubric review — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Capstone rubric review within Capstone Project: Launch Your Live Multi-Page Site. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Portfolio presentation — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Portfolio presentation within Capstone Project: Launch Your Live Multi-Page Site. Work through the step-by-step examples in GitHub Codespaces (Free Browser IDE), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 12 Hands-On Lab",
+        "instructions": "Deploy your staging build to GitHub Pages and test on a phone.",
+        "tool": "GitHub Codespaces (Free Browser IDE)"
+      },
+      "assignment": {
+        "title": "Capstone: Multi-Page Responsive Local Business & Portfolio Website",
+        "instructions": "Design, code, and deploy a 4-page responsive website (Home, Services, Pricing, Contact) for a Nigerian SME using semantic HTML5, CSS Grid/Flexbox, WCAG AA contrast, and GitHub Pages.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 84,
+        "isCapstone": true,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "html-css-w12-q1",
+          "prompt": "Which topic is a primary focus of Week 12 (Capstone Project: Launch Your Live Multi-Page Site)?",
+          "options": [
+            "Git & GitHub Pages deploy",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Git & GitHub Pages deploy is a foundational concept introduced in Week 12."
+        },
+        {
+          "id": "html-css-w12-q2",
+          "prompt": "What is the recommended practice approach for Cross-browser QA?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "html-css-w12-q3",
+          "prompt": "Why is Capstone rubric review important in real-world HTML & CSS projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Capstone rubric review directly improves real-world output quality."
+        },
+        {
+          "id": "html-css-w12-q4",
+          "prompt": "Before submitting your Week 12 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "html-css-w12-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces (Free Browser IDE)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces (Free Browser IDE)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Git & GitHub Pages deploy",
+          "definition": "Core Week 12 concept in HTML & CSS applied during Capstone Project: Launch Your Live Multi-Page Site."
+        },
+        {
+          "term": "Cross-browser QA",
+          "definition": "Core Week 12 concept in HTML & CSS applied during Capstone Project: Launch Your Live Multi-Page Site."
+        },
+        {
+          "term": "Capstone rubric review",
+          "definition": "Core Week 12 concept in HTML & CSS applied during Capstone Project: Launch Your Live Multi-Page Site."
+        },
+        {
+          "term": "Portfolio presentation",
+          "definition": "Core Week 12 concept in HTML & CSS applied during Capstone Project: Launch Your Live Multi-Page Site."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "GitHub Pages Docs",
+          "url": "https://docs.github.com/en/pages"
+        }
+      ],
+      "isCapstone": true
+    }
+  ]
+}

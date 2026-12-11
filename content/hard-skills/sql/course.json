@@ -1,0 +1,2041 @@
+{
+  "slug": "sql",
+  "categorySlug": "data-and-databases",
+  "title": "SQL",
+  "subtitle": "Query, join, aggregate, and design relational databases.",
+  "overview": "Master SQL from zero background using browser-based SQLite and PostgreSQL sandboxes. Learn to answer business questions, clean data, optimize queries, and design clean database schemas.",
+  "prerequisites": "Zero prior experience required. All exercises run in free browser-based tools on laptops or tablets.",
+  "targetOutcomes": [
+    "Write accurate SELECT, WHERE, ORDER BY, GROUP BY, and HAVING queries.",
+    "Combine multi-table business datasets using INNER, LEFT, RIGHT, and SELF JOINs.",
+    "Use CTEs, subqueries, and window functions (ROW_NUMBER, RANK, running totals).",
+    "Design normalized relational schemas with primary/foreign keys and indexes."
+  ],
+  "toolsRequired": [
+    "SQLite Online (Browser)",
+    "DB Fiddle (PostgreSQL)",
+    "dbdiagram.io"
+  ],
+  "type": "HARD",
+  "durationWeeks": 12,
+  "beginnerPriceKobo": 3000000,
+  "intermediatePriceKobo": 4000000,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Relational Databases & Basic SELECT Queries",
+      "summary": "Week 1 of SQL focuses on Tables, rows & columns, SELECT & aliases, DISTINCT & LIMIT, Sorting with ORDER BY, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Tables, rows & columns and SELECT & aliases.",
+        "Apply DISTINCT & LIMIT in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Tables, rows & columns",
+        "SELECT & aliases",
+        "DISTINCT & LIMIT",
+        "Sorting with ORDER BY"
+      ],
+      "lessons": [
+        {
+          "title": "Tables, rows & columns — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Tables, rows & columns within Relational Databases & Basic SELECT Queries. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": true
+        },
+        {
+          "title": "SELECT & aliases — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn SELECT & aliases within Relational Databases & Basic SELECT Queries. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "DISTINCT & LIMIT — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn DISTINCT & LIMIT within Relational Databases & Basic SELECT Queries. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Sorting with ORDER BY — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Sorting with ORDER BY within Relational Databases & Basic SELECT Queries. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 1 Hands-On Lab",
+        "instructions": "Run your first 10 queries on a retail orders dataset in SQLite Online.",
+        "tool": "SQLite Online (Browser)"
+      },
+      "assignment": {
+        "title": "Week 1 Assignment: Relational Databases & Basic SELECT Queries",
+        "instructions": "Write 8 business lookup queries for a Lagos retail store.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 7,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "sql-w1-q1",
+          "prompt": "Which topic is a primary focus of Week 1 (Relational Databases & Basic SELECT Queries)?",
+          "options": [
+            "Tables, rows & columns",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Tables, rows & columns is a foundational concept introduced in Week 1."
+        },
+        {
+          "id": "sql-w1-q2",
+          "prompt": "What is the recommended practice approach for SELECT & aliases?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "sql-w1-q3",
+          "prompt": "Why is DISTINCT & LIMIT important in real-world SQL projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "DISTINCT & LIMIT directly improves real-world output quality."
+        },
+        {
+          "id": "sql-w1-q4",
+          "prompt": "Before submitting your Week 1 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "sql-w1-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "SQLite Online (Browser)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like SQLite Online (Browser)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Tables, rows & columns",
+          "definition": "Core Week 1 concept in SQL applied during Relational Databases & Basic SELECT Queries."
+        },
+        {
+          "term": "SELECT & aliases",
+          "definition": "Core Week 1 concept in SQL applied during Relational Databases & Basic SELECT Queries."
+        },
+        {
+          "term": "DISTINCT & LIMIT",
+          "definition": "Core Week 1 concept in SQL applied during Relational Databases & Basic SELECT Queries."
+        },
+        {
+          "term": "Sorting with ORDER BY",
+          "definition": "Core Week 1 concept in SQL applied during Relational Databases & Basic SELECT Queries."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "SQLBolt Lesson 1",
+          "url": "https://sqlbolt.com/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Filtering Data with WHERE & Pattern Matching",
+      "summary": "Week 2 of SQL focuses on Comparison operators, AND/OR/NOT precedence, IN, BETWEEN, LIKE, Handling NULL values, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Comparison operators and AND/OR/NOT precedence.",
+        "Apply IN, BETWEEN, LIKE in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Comparison operators",
+        "AND/OR/NOT precedence",
+        "IN, BETWEEN, LIKE",
+        "Handling NULL values"
+      ],
+      "lessons": [
+        {
+          "title": "Comparison operators — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Comparison operators within Filtering Data with WHERE & Pattern Matching. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "AND/OR/NOT precedence — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn AND/OR/NOT precedence within Filtering Data with WHERE & Pattern Matching. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "IN, BETWEEN, LIKE — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn IN, BETWEEN, LIKE within Filtering Data with WHERE & Pattern Matching. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Handling NULL values — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Handling NULL values within Filtering Data with WHERE & Pattern Matching. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 2 Hands-On Lab",
+        "instructions": "Filter customer segments by city, date range, and spend.",
+        "tool": "SQLite Online (Browser)"
+      },
+      "assignment": {
+        "title": "Week 2 Assignment: Filtering Data with WHERE & Pattern Matching",
+        "instructions": "Produce a filtered marketing target list with NULL-safe logic.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 14,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "sql-w2-q1",
+          "prompt": "Which topic is a primary focus of Week 2 (Filtering Data with WHERE & Pattern Matching)?",
+          "options": [
+            "Comparison operators",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Comparison operators is a foundational concept introduced in Week 2."
+        },
+        {
+          "id": "sql-w2-q2",
+          "prompt": "What is the recommended practice approach for AND/OR/NOT precedence?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "sql-w2-q3",
+          "prompt": "Why is IN, BETWEEN, LIKE important in real-world SQL projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "IN, BETWEEN, LIKE directly improves real-world output quality."
+        },
+        {
+          "id": "sql-w2-q4",
+          "prompt": "Before submitting your Week 2 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "sql-w2-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "SQLite Online (Browser)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like SQLite Online (Browser)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Comparison operators",
+          "definition": "Core Week 2 concept in SQL applied during Filtering Data with WHERE & Pattern Matching."
+        },
+        {
+          "term": "AND/OR/NOT precedence",
+          "definition": "Core Week 2 concept in SQL applied during Filtering Data with WHERE & Pattern Matching."
+        },
+        {
+          "term": "IN, BETWEEN, LIKE",
+          "definition": "Core Week 2 concept in SQL applied during Filtering Data with WHERE & Pattern Matching."
+        },
+        {
+          "term": "Handling NULL values",
+          "definition": "Core Week 2 concept in SQL applied during Filtering Data with WHERE & Pattern Matching."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "PostgreSQL SELECT Docs",
+          "url": "https://www.postgresql.org/docs/current/queries.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 3,
+      "level": "BEGINNER",
+      "title": "Aggregations: COUNT, SUM, AVG & GROUP BY",
+      "summary": "Week 3 of SQL focuses on Aggregate functions, GROUP BY rules, HAVING vs WHERE, Rounding & formatting, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Aggregate functions and GROUP BY rules.",
+        "Apply HAVING vs WHERE in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Aggregate functions",
+        "GROUP BY rules",
+        "HAVING vs WHERE",
+        "Rounding & formatting"
+      ],
+      "lessons": [
+        {
+          "title": "Aggregate functions — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Aggregate functions within Aggregations: COUNT, SUM, AVG & GROUP BY. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "GROUP BY rules — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn GROUP BY rules within Aggregations: COUNT, SUM, AVG & GROUP BY. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "HAVING vs WHERE — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn HAVING vs WHERE within Aggregations: COUNT, SUM, AVG & GROUP BY. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Rounding & formatting — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Rounding & formatting within Aggregations: COUNT, SUM, AVG & GROUP BY. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 3 Hands-On Lab",
+        "instructions": "Calculate total revenue and average order value per category.",
+        "tool": "SQLite Online (Browser)"
+      },
+      "assignment": {
+        "title": "Week 3 Assignment: Aggregations: COUNT, SUM, AVG & GROUP BY",
+        "instructions": "Build a monthly sales summary report across 5 regions.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 21,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "sql-w3-q1",
+          "prompt": "Which topic is a primary focus of Week 3 (Aggregations: COUNT, SUM, AVG & GROUP BY)?",
+          "options": [
+            "Aggregate functions",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Aggregate functions is a foundational concept introduced in Week 3."
+        },
+        {
+          "id": "sql-w3-q2",
+          "prompt": "What is the recommended practice approach for GROUP BY rules?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "sql-w3-q3",
+          "prompt": "Why is HAVING vs WHERE important in real-world SQL projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "HAVING vs WHERE directly improves real-world output quality."
+        },
+        {
+          "id": "sql-w3-q4",
+          "prompt": "Before submitting your Week 3 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "sql-w3-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "SQLite Online (Browser)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like SQLite Online (Browser)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Aggregate functions",
+          "definition": "Core Week 3 concept in SQL applied during Aggregations: COUNT, SUM, AVG & GROUP BY."
+        },
+        {
+          "term": "GROUP BY rules",
+          "definition": "Core Week 3 concept in SQL applied during Aggregations: COUNT, SUM, AVG & GROUP BY."
+        },
+        {
+          "term": "HAVING vs WHERE",
+          "definition": "Core Week 3 concept in SQL applied during Aggregations: COUNT, SUM, AVG & GROUP BY."
+        },
+        {
+          "term": "Rounding & formatting",
+          "definition": "Core Week 3 concept in SQL applied during Aggregations: COUNT, SUM, AVG & GROUP BY."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "SQLite Aggregate Functions",
+          "url": "https://www.sqlite.org/lang_aggfunc.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 4,
+      "level": "BEGINNER",
+      "title": "Joining Tables: INNER & LEFT JOIN",
+      "summary": "Week 4 of SQL focuses on Primary & foreign keys, INNER JOIN, LEFT JOIN & finding missing rows, Multi-table joins, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Primary & foreign keys and INNER JOIN.",
+        "Apply LEFT JOIN & finding missing rows in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Primary & foreign keys",
+        "INNER JOIN",
+        "LEFT JOIN & finding missing rows",
+        "Multi-table joins"
+      ],
+      "lessons": [
+        {
+          "title": "Primary & foreign keys — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Primary & foreign keys within Joining Tables: INNER & LEFT JOIN. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "INNER JOIN — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn INNER JOIN within Joining Tables: INNER & LEFT JOIN. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "LEFT JOIN & finding missing rows — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn LEFT JOIN & finding missing rows within Joining Tables: INNER & LEFT JOIN. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Multi-table joins — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Multi-table joins within Joining Tables: INNER & LEFT JOIN. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 4 Hands-On Lab",
+        "instructions": "Join orders, customers, and products to list full receipts.",
+        "tool": "SQLite Online (Browser)"
+      },
+      "assignment": {
+        "title": "Week 4 Assignment: Joining Tables: INNER & LEFT JOIN",
+        "instructions": "Identify inactive customers who registered but never purchased.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 28,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "sql-w4-q1",
+          "prompt": "Which topic is a primary focus of Week 4 (Joining Tables: INNER & LEFT JOIN)?",
+          "options": [
+            "Primary & foreign keys",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Primary & foreign keys is a foundational concept introduced in Week 4."
+        },
+        {
+          "id": "sql-w4-q2",
+          "prompt": "What is the recommended practice approach for INNER JOIN?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "sql-w4-q3",
+          "prompt": "Why is LEFT JOIN & finding missing rows important in real-world SQL projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "LEFT JOIN & finding missing rows directly improves real-world output quality."
+        },
+        {
+          "id": "sql-w4-q4",
+          "prompt": "Before submitting your Week 4 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "sql-w4-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "SQLite Online (Browser)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like SQLite Online (Browser)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Primary & foreign keys",
+          "definition": "Core Week 4 concept in SQL applied during Joining Tables: INNER & LEFT JOIN."
+        },
+        {
+          "term": "INNER JOIN",
+          "definition": "Core Week 4 concept in SQL applied during Joining Tables: INNER & LEFT JOIN."
+        },
+        {
+          "term": "LEFT JOIN & finding missing rows",
+          "definition": "Core Week 4 concept in SQL applied during Joining Tables: INNER & LEFT JOIN."
+        },
+        {
+          "term": "Multi-table joins",
+          "definition": "Core Week 4 concept in SQL applied during Joining Tables: INNER & LEFT JOIN."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "PostgreSQL Joins",
+          "url": "https://www.postgresql.org/docs/current/tutorial-join.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 5,
+      "level": "BEGINNER",
+      "title": "Data Transformation: CASE, Dates & Strings",
+      "summary": "Week 5 of SQL focuses on CASE WHEN bucketing, String functions, Date extraction & intervals, COALESCE, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of CASE WHEN bucketing and String functions.",
+        "Apply Date extraction & intervals in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "CASE WHEN bucketing",
+        "String functions",
+        "Date extraction & intervals",
+        "COALESCE"
+      ],
+      "lessons": [
+        {
+          "title": "CASE WHEN bucketing — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn CASE WHEN bucketing within Data Transformation: CASE, Dates & Strings. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "String functions — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn String functions within Data Transformation: CASE, Dates & Strings. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Date extraction & intervals — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Date extraction & intervals within Data Transformation: CASE, Dates & Strings. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "COALESCE — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn COALESCE within Data Transformation: CASE, Dates & Strings. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 5 Hands-On Lab",
+        "instructions": "Bucket customers into Bronze, Silver, and Gold spend tiers.",
+        "tool": "SQLite Online (Browser)"
+      },
+      "assignment": {
+        "title": "Week 5 Assignment: Data Transformation: CASE, Dates & Strings",
+        "instructions": "Clean messy customer phone/city columns and segment orders.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 35,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "sql-w5-q1",
+          "prompt": "Which topic is a primary focus of Week 5 (Data Transformation: CASE, Dates & Strings)?",
+          "options": [
+            "CASE WHEN bucketing",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "CASE WHEN bucketing is a foundational concept introduced in Week 5."
+        },
+        {
+          "id": "sql-w5-q2",
+          "prompt": "What is the recommended practice approach for String functions?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "sql-w5-q3",
+          "prompt": "Why is Date extraction & intervals important in real-world SQL projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Date extraction & intervals directly improves real-world output quality."
+        },
+        {
+          "id": "sql-w5-q4",
+          "prompt": "Before submitting your Week 5 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "sql-w5-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "SQLite Online (Browser)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like SQLite Online (Browser)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "CASE WHEN bucketing",
+          "definition": "Core Week 5 concept in SQL applied during Data Transformation: CASE, Dates & Strings."
+        },
+        {
+          "term": "String functions",
+          "definition": "Core Week 5 concept in SQL applied during Data Transformation: CASE, Dates & Strings."
+        },
+        {
+          "term": "Date extraction & intervals",
+          "definition": "Core Week 5 concept in SQL applied during Data Transformation: CASE, Dates & Strings."
+        },
+        {
+          "term": "COALESCE",
+          "definition": "Core Week 5 concept in SQL applied during Data Transformation: CASE, Dates & Strings."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "PostgreSQL Conditional Expressions",
+          "url": "https://www.postgresql.org/docs/current/functions-conditional.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 6,
+      "level": "BEGINNER",
+      "title": "Beginner Milestone: Retail Operations Query Pack",
+      "summary": "Week 6 of SQL focuses on Query readability, Validating row counts, Avoiding join fan-out, Beginner review, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Query readability and Validating row counts.",
+        "Apply Avoiding join fan-out in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Query readability",
+        "Validating row counts",
+        "Avoiding join fan-out",
+        "Beginner review"
+      ],
+      "lessons": [
+        {
+          "title": "Query readability — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Query readability within Beginner Milestone: Retail Operations Query Pack. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Validating row counts — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Validating row counts within Beginner Milestone: Retail Operations Query Pack. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Avoiding join fan-out — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Avoiding join fan-out within Beginner Milestone: Retail Operations Query Pack. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Beginner review — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Beginner review within Beginner Milestone: Retail Operations Query Pack. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 6 Hands-On Lab",
+        "instructions": "Cross-check totals before and after joins.",
+        "tool": "SQLite Online (Browser)"
+      },
+      "assignment": {
+        "title": "Week 6 Assignment: Beginner Milestone: Retail Operations Query Pack",
+        "instructions": "Submit 10 verified SQL queries answering stakeholder KPIs.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 42,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "sql-w6-q1",
+          "prompt": "Which topic is a primary focus of Week 6 (Beginner Milestone: Retail Operations Query Pack)?",
+          "options": [
+            "Query readability",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Query readability is a foundational concept introduced in Week 6."
+        },
+        {
+          "id": "sql-w6-q2",
+          "prompt": "What is the recommended practice approach for Validating row counts?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "sql-w6-q3",
+          "prompt": "Why is Avoiding join fan-out important in real-world SQL projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Avoiding join fan-out directly improves real-world output quality."
+        },
+        {
+          "id": "sql-w6-q4",
+          "prompt": "Before submitting your Week 6 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "sql-w6-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "SQLite Online (Browser)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like SQLite Online (Browser)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Query readability",
+          "definition": "Core Week 6 concept in SQL applied during Beginner Milestone: Retail Operations Query Pack."
+        },
+        {
+          "term": "Validating row counts",
+          "definition": "Core Week 6 concept in SQL applied during Beginner Milestone: Retail Operations Query Pack."
+        },
+        {
+          "term": "Avoiding join fan-out",
+          "definition": "Core Week 6 concept in SQL applied during Beginner Milestone: Retail Operations Query Pack."
+        },
+        {
+          "term": "Beginner review",
+          "definition": "Core Week 6 concept in SQL applied during Beginner Milestone: Retail Operations Query Pack."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "SQL Style Guide",
+          "url": "https://www.sqlstyle.guide/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 7,
+      "level": "INTERMEDIATE",
+      "title": "Subqueries & Common Table Expressions (CTEs)",
+      "summary": "Week 7 of SQL focuses on Scalar & table subqueries, WITH clause CTEs, Chaining CTEs, Readability & debugging, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Scalar & table subqueries and WITH clause CTEs.",
+        "Apply Chaining CTEs in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Scalar & table subqueries",
+        "WITH clause CTEs",
+        "Chaining CTEs",
+        "Readability & debugging"
+      ],
+      "lessons": [
+        {
+          "title": "Scalar & table subqueries — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Scalar & table subqueries within Subqueries & Common Table Expressions (CTEs). Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "WITH clause CTEs — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn WITH clause CTEs within Subqueries & Common Table Expressions (CTEs). Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Chaining CTEs — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Chaining CTEs within Subqueries & Common Table Expressions (CTEs). Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Readability & debugging — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Readability & debugging within Subqueries & Common Table Expressions (CTEs). Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 7 Hands-On Lab",
+        "instructions": "Rewrite nested subqueries as clean multi-step CTEs.",
+        "tool": "SQLite Online (Browser)"
+      },
+      "assignment": {
+        "title": "Week 7 Assignment: Subqueries & Common Table Expressions (CTEs)",
+        "instructions": "Calculate above-average stores using CTE pipelines.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 49,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "sql-w7-q1",
+          "prompt": "Which topic is a primary focus of Week 7 (Subqueries & Common Table Expressions (CTEs))?",
+          "options": [
+            "Scalar & table subqueries",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Scalar & table subqueries is a foundational concept introduced in Week 7."
+        },
+        {
+          "id": "sql-w7-q2",
+          "prompt": "What is the recommended practice approach for WITH clause CTEs?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "sql-w7-q3",
+          "prompt": "Why is Chaining CTEs important in real-world SQL projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Chaining CTEs directly improves real-world output quality."
+        },
+        {
+          "id": "sql-w7-q4",
+          "prompt": "Before submitting your Week 7 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "sql-w7-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "SQLite Online (Browser)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like SQLite Online (Browser)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Scalar & table subqueries",
+          "definition": "Core Week 7 concept in SQL applied during Subqueries & Common Table Expressions (CTEs)."
+        },
+        {
+          "term": "WITH clause CTEs",
+          "definition": "Core Week 7 concept in SQL applied during Subqueries & Common Table Expressions (CTEs)."
+        },
+        {
+          "term": "Chaining CTEs",
+          "definition": "Core Week 7 concept in SQL applied during Subqueries & Common Table Expressions (CTEs)."
+        },
+        {
+          "term": "Readability & debugging",
+          "definition": "Core Week 7 concept in SQL applied during Subqueries & Common Table Expressions (CTEs)."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "PostgreSQL WITH Queries",
+          "url": "https://www.postgresql.org/docs/current/queries-with.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 8,
+      "level": "INTERMEDIATE",
+      "title": "Window Functions for Analytics",
+      "summary": "Week 8 of SQL focuses on OVER() & PARTITION BY, ROW_NUMBER, RANK, DENSE_RANK, LAG & LEAD, Running totals, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of OVER() & PARTITION BY and ROW_NUMBER, RANK, DENSE_RANK.",
+        "Apply LAG & LEAD in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "OVER() & PARTITION BY",
+        "ROW_NUMBER, RANK, DENSE_RANK",
+        "LAG & LEAD",
+        "Running totals"
+      ],
+      "lessons": [
+        {
+          "title": "OVER() & PARTITION BY — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn OVER() & PARTITION BY within Window Functions for Analytics. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "ROW_NUMBER, RANK, DENSE_RANK — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn ROW_NUMBER, RANK, DENSE_RANK within Window Functions for Analytics. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "LAG & LEAD — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn LAG & LEAD within Window Functions for Analytics. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Running totals — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Running totals within Window Functions for Analytics. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 8 Hands-On Lab",
+        "instructions": "Rank top 3 products per category without collapsing rows.",
+        "tool": "SQLite Online (Browser)"
+      },
+      "assignment": {
+        "title": "Week 8 Assignment: Window Functions for Analytics",
+        "instructions": "Compute month-over-month revenue growth and running totals.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 56,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "sql-w8-q1",
+          "prompt": "Which topic is a primary focus of Week 8 (Window Functions for Analytics)?",
+          "options": [
+            "OVER() & PARTITION BY",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "OVER() & PARTITION BY is a foundational concept introduced in Week 8."
+        },
+        {
+          "id": "sql-w8-q2",
+          "prompt": "What is the recommended practice approach for ROW_NUMBER, RANK, DENSE_RANK?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "sql-w8-q3",
+          "prompt": "Why is LAG & LEAD important in real-world SQL projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "LAG & LEAD directly improves real-world output quality."
+        },
+        {
+          "id": "sql-w8-q4",
+          "prompt": "Before submitting your Week 8 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "sql-w8-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "SQLite Online (Browser)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like SQLite Online (Browser)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "OVER() & PARTITION BY",
+          "definition": "Core Week 8 concept in SQL applied during Window Functions for Analytics."
+        },
+        {
+          "term": "ROW_NUMBER, RANK, DENSE_RANK",
+          "definition": "Core Week 8 concept in SQL applied during Window Functions for Analytics."
+        },
+        {
+          "term": "LAG & LEAD",
+          "definition": "Core Week 8 concept in SQL applied during Window Functions for Analytics."
+        },
+        {
+          "term": "Running totals",
+          "definition": "Core Week 8 concept in SQL applied during Window Functions for Analytics."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "PostgreSQL Window Functions",
+          "url": "https://www.postgresql.org/docs/current/tutorial-window.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 9,
+      "level": "INTERMEDIATE",
+      "title": "Set Operations & Cohort Analysis",
+      "summary": "Week 9 of SQL focuses on UNION vs UNION ALL, INTERSECT & EXCEPT, First-purchase cohorts, Retention tables, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of UNION vs UNION ALL and INTERSECT & EXCEPT.",
+        "Apply First-purchase cohorts in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "UNION vs UNION ALL",
+        "INTERSECT & EXCEPT",
+        "First-purchase cohorts",
+        "Retention tables"
+      ],
+      "lessons": [
+        {
+          "title": "UNION vs UNION ALL — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn UNION vs UNION ALL within Set Operations & Cohort Analysis. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "INTERSECT & EXCEPT — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn INTERSECT & EXCEPT within Set Operations & Cohort Analysis. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "First-purchase cohorts — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn First-purchase cohorts within Set Operations & Cohort Analysis. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Retention tables — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Retention tables within Set Operations & Cohort Analysis. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 9 Hands-On Lab",
+        "instructions": "Build a 3-month student retention table.",
+        "tool": "SQLite Online (Browser)"
+      },
+      "assignment": {
+        "title": "Week 9 Assignment: Set Operations & Cohort Analysis",
+        "instructions": "Deliver a cohort retention query for subscription renewals.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 63,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "sql-w9-q1",
+          "prompt": "Which topic is a primary focus of Week 9 (Set Operations & Cohort Analysis)?",
+          "options": [
+            "UNION vs UNION ALL",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "UNION vs UNION ALL is a foundational concept introduced in Week 9."
+        },
+        {
+          "id": "sql-w9-q2",
+          "prompt": "What is the recommended practice approach for INTERSECT & EXCEPT?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "sql-w9-q3",
+          "prompt": "Why is First-purchase cohorts important in real-world SQL projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "First-purchase cohorts directly improves real-world output quality."
+        },
+        {
+          "id": "sql-w9-q4",
+          "prompt": "Before submitting your Week 9 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "sql-w9-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "SQLite Online (Browser)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like SQLite Online (Browser)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "UNION vs UNION ALL",
+          "definition": "Core Week 9 concept in SQL applied during Set Operations & Cohort Analysis."
+        },
+        {
+          "term": "INTERSECT & EXCEPT",
+          "definition": "Core Week 9 concept in SQL applied during Set Operations & Cohort Analysis."
+        },
+        {
+          "term": "First-purchase cohorts",
+          "definition": "Core Week 9 concept in SQL applied during Set Operations & Cohort Analysis."
+        },
+        {
+          "term": "Retention tables",
+          "definition": "Core Week 9 concept in SQL applied during Set Operations & Cohort Analysis."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "PostgreSQL Combining Queries",
+          "url": "https://www.postgresql.org/docs/current/queries-union.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 10,
+      "level": "INTERMEDIATE",
+      "title": "Database Design, Normalization & Constraints",
+      "summary": "Week 10 of SQL focuses on 1NF, 2NF, 3NF, NOT NULL, UNIQUE, CHECK, Foreign key cascade rules, ER modeling, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of 1NF, 2NF, 3NF and NOT NULL, UNIQUE, CHECK.",
+        "Apply Foreign key cascade rules in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "1NF, 2NF, 3NF",
+        "NOT NULL, UNIQUE, CHECK",
+        "Foreign key cascade rules",
+        "ER modeling"
+      ],
+      "lessons": [
+        {
+          "title": "1NF, 2NF, 3NF — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn 1NF, 2NF, 3NF within Database Design, Normalization & Constraints. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "NOT NULL, UNIQUE, CHECK — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn NOT NULL, UNIQUE, CHECK within Database Design, Normalization & Constraints. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Foreign key cascade rules — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Foreign key cascade rules within Database Design, Normalization & Constraints. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "ER modeling — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn ER modeling within Database Design, Normalization & Constraints. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 10 Hands-On Lab",
+        "instructions": "Draw an ER diagram for a clinic booking system in dbdiagram.io.",
+        "tool": "SQLite Online (Browser)"
+      },
+      "assignment": {
+        "title": "Week 10 Assignment: Database Design, Normalization & Constraints",
+        "instructions": "Write DDL CREATE TABLE scripts for a normalized LMS module.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 70,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "sql-w10-q1",
+          "prompt": "Which topic is a primary focus of Week 10 (Database Design, Normalization & Constraints)?",
+          "options": [
+            "1NF, 2NF, 3NF",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "1NF, 2NF, 3NF is a foundational concept introduced in Week 10."
+        },
+        {
+          "id": "sql-w10-q2",
+          "prompt": "What is the recommended practice approach for NOT NULL, UNIQUE, CHECK?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "sql-w10-q3",
+          "prompt": "Why is Foreign key cascade rules important in real-world SQL projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Foreign key cascade rules directly improves real-world output quality."
+        },
+        {
+          "id": "sql-w10-q4",
+          "prompt": "Before submitting your Week 10 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "sql-w10-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "SQLite Online (Browser)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like SQLite Online (Browser)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "1NF, 2NF, 3NF",
+          "definition": "Core Week 10 concept in SQL applied during Database Design, Normalization & Constraints."
+        },
+        {
+          "term": "NOT NULL, UNIQUE, CHECK",
+          "definition": "Core Week 10 concept in SQL applied during Database Design, Normalization & Constraints."
+        },
+        {
+          "term": "Foreign key cascade rules",
+          "definition": "Core Week 10 concept in SQL applied during Database Design, Normalization & Constraints."
+        },
+        {
+          "term": "ER modeling",
+          "definition": "Core Week 10 concept in SQL applied during Database Design, Normalization & Constraints."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "PostgreSQL Constraints",
+          "url": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 11,
+      "level": "INTERMEDIATE",
+      "title": "Indexes, EXPLAIN & Query Optimization",
+      "summary": "Week 11 of SQL focuses on B-Tree indexes, Composite index order, Reading EXPLAIN ANALYZE, SARGable predicates, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of B-Tree indexes and Composite index order.",
+        "Apply Reading EXPLAIN ANALYZE in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "B-Tree indexes",
+        "Composite index order",
+        "Reading EXPLAIN ANALYZE",
+        "SARGable predicates"
+      ],
+      "lessons": [
+        {
+          "title": "B-Tree indexes — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn B-Tree indexes within Indexes, EXPLAIN & Query Optimization. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Composite index order — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Composite index order within Indexes, EXPLAIN & Query Optimization. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Reading EXPLAIN ANALYZE — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Reading EXPLAIN ANALYZE within Indexes, EXPLAIN & Query Optimization. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "SARGable predicates — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn SARGable predicates within Indexes, EXPLAIN & Query Optimization. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 11 Hands-On Lab",
+        "instructions": "Compare query plans before and after adding a composite index.",
+        "tool": "SQLite Online (Browser)"
+      },
+      "assignment": {
+        "title": "Week 11 Assignment: Indexes, EXPLAIN & Query Optimization",
+        "instructions": "Optimize 5 slow reporting queries and document plan speedups.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 77,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "sql-w11-q1",
+          "prompt": "Which topic is a primary focus of Week 11 (Indexes, EXPLAIN & Query Optimization)?",
+          "options": [
+            "B-Tree indexes",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "B-Tree indexes is a foundational concept introduced in Week 11."
+        },
+        {
+          "id": "sql-w11-q2",
+          "prompt": "What is the recommended practice approach for Composite index order?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "sql-w11-q3",
+          "prompt": "Why is Reading EXPLAIN ANALYZE important in real-world SQL projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Reading EXPLAIN ANALYZE directly improves real-world output quality."
+        },
+        {
+          "id": "sql-w11-q4",
+          "prompt": "Before submitting your Week 11 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "sql-w11-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "SQLite Online (Browser)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like SQLite Online (Browser)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "B-Tree indexes",
+          "definition": "Core Week 11 concept in SQL applied during Indexes, EXPLAIN & Query Optimization."
+        },
+        {
+          "term": "Composite index order",
+          "definition": "Core Week 11 concept in SQL applied during Indexes, EXPLAIN & Query Optimization."
+        },
+        {
+          "term": "Reading EXPLAIN ANALYZE",
+          "definition": "Core Week 11 concept in SQL applied during Indexes, EXPLAIN & Query Optimization."
+        },
+        {
+          "term": "SARGable predicates",
+          "definition": "Core Week 11 concept in SQL applied during Indexes, EXPLAIN & Query Optimization."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Use The Index, Luke",
+          "url": "https://use-the-index-luke.com/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 12,
+      "level": "INTERMEDIATE",
+      "title": "Capstone Project: Fintech & E-Commerce SQL Suite",
+      "summary": "Week 12 of SQL focuses on End-to-end schema, Executive SQL pack, Performance checklist, Documentation, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of End-to-end schema and Executive SQL pack.",
+        "Apply Performance checklist in a browser-based hands-on exercise.",
+        "Deliver a verified capstone project meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "End-to-end schema",
+        "Executive SQL pack",
+        "Performance checklist",
+        "Documentation"
+      ],
+      "lessons": [
+        {
+          "title": "End-to-end schema — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn End-to-end schema within Capstone Project: Fintech & E-Commerce SQL Suite. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Executive SQL pack — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Executive SQL pack within Capstone Project: Fintech & E-Commerce SQL Suite. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Performance checklist — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Performance checklist within Capstone Project: Fintech & E-Commerce SQL Suite. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Documentation — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Documentation within Capstone Project: Fintech & E-Commerce SQL Suite. Work through the step-by-step examples in SQLite Online (Browser), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 12 Hands-On Lab",
+        "instructions": "Run full script in DB Fiddle with zero errors.",
+        "tool": "SQLite Online (Browser)"
+      },
+      "assignment": {
+        "title": "Capstone: E-Commerce & Fintech Revenue Analytics SQL Suite",
+        "instructions": "Design a 6-table normalized schema, load realistic Nigerian e-commerce data, and author 12 executive SQL queries (cohort retention, top products, MoM growth, churn flags) with index recommendations.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 84,
+        "isCapstone": true,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "sql-w12-q1",
+          "prompt": "Which topic is a primary focus of Week 12 (Capstone Project: Fintech & E-Commerce SQL Suite)?",
+          "options": [
+            "End-to-end schema",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "End-to-end schema is a foundational concept introduced in Week 12."
+        },
+        {
+          "id": "sql-w12-q2",
+          "prompt": "What is the recommended practice approach for Executive SQL pack?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "sql-w12-q3",
+          "prompt": "Why is Performance checklist important in real-world SQL projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Performance checklist directly improves real-world output quality."
+        },
+        {
+          "id": "sql-w12-q4",
+          "prompt": "Before submitting your Week 12 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "sql-w12-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "SQLite Online (Browser)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like SQLite Online (Browser)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "End-to-end schema",
+          "definition": "Core Week 12 concept in SQL applied during Capstone Project: Fintech & E-Commerce SQL Suite."
+        },
+        {
+          "term": "Executive SQL pack",
+          "definition": "Core Week 12 concept in SQL applied during Capstone Project: Fintech & E-Commerce SQL Suite."
+        },
+        {
+          "term": "Performance checklist",
+          "definition": "Core Week 12 concept in SQL applied during Capstone Project: Fintech & E-Commerce SQL Suite."
+        },
+        {
+          "term": "Documentation",
+          "definition": "Core Week 12 concept in SQL applied during Capstone Project: Fintech & E-Commerce SQL Suite."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "DB Fiddle",
+          "url": "https://www.db-fiddle.com/"
+        }
+      ],
+      "isCapstone": true
+    }
+  ]
+}

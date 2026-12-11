@@ -1,0 +1,2041 @@
+{
+  "slug": "python-for-data",
+  "categorySlug": "data-and-databases",
+  "title": "Python for Data",
+  "subtitle": "Clean, analyze, and visualize datasets using Python and pandas.",
+  "overview": "Learn Python programming from scratch in free Google Colab notebooks—progressing through core Python, NumPy, pandas DataFrames, data cleaning, Matplotlib/Seaborn charts, and reproducible analysis.",
+  "prerequisites": "Zero prior experience required. All exercises run in free browser-based tools on laptops or tablets.",
+  "targetOutcomes": [
+    "Write clean Python scripts using lists, dicts, functions, loops, and comprehensions.",
+    "Load, inspect, filter, merge, and aggregate CSV/Excel/JSON data with pandas.",
+    "Handle missing values, duplicates, date parsing, and outliers systematically.",
+    "Create clear publication-ready charts and a reproducible capstone notebook."
+  ],
+  "toolsRequired": [
+    "Google Colab (Free Browser Notebooks)",
+    "Kaggle Datasets",
+    "GitHub"
+  ],
+  "type": "HARD",
+  "durationWeeks": 12,
+  "beginnerPriceKobo": 3500000,
+  "intermediatePriceKobo": 4500000,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Python Basics in Google Colab",
+      "summary": "Week 1 of Python for Data focuses on Colab notebooks & Markdown, Variables & types, Strings & f-strings, Basic math, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Colab notebooks & Markdown and Variables & types.",
+        "Apply Strings & f-strings in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Colab notebooks & Markdown",
+        "Variables & types",
+        "Strings & f-strings",
+        "Basic math"
+      ],
+      "lessons": [
+        {
+          "title": "Colab notebooks & Markdown — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Colab notebooks & Markdown within Python Basics in Google Colab. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": true
+        },
+        {
+          "title": "Variables & types — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Variables & types within Python Basics in Google Colab. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Strings & f-strings — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Strings & f-strings within Python Basics in Google Colab. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Basic math — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Basic math within Python Basics in Google Colab. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 1 Hands-On Lab",
+        "instructions": "Create your first Colab notebook computing business metrics.",
+        "tool": "Google Colab (Free Browser Notebooks)"
+      },
+      "assignment": {
+        "title": "Week 1 Assignment: Python Basics in Google Colab",
+        "instructions": "Submit a documented Colab notebook with 6 calculation cells.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 7,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "python-for-data-w1-q1",
+          "prompt": "Which topic is a primary focus of Week 1 (Python Basics in Google Colab)?",
+          "options": [
+            "Colab notebooks & Markdown",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Colab notebooks & Markdown is a foundational concept introduced in Week 1."
+        },
+        {
+          "id": "python-for-data-w1-q2",
+          "prompt": "What is the recommended practice approach for Variables & types?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "python-for-data-w1-q3",
+          "prompt": "Why is Strings & f-strings important in real-world Python for Data projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Strings & f-strings directly improves real-world output quality."
+        },
+        {
+          "id": "python-for-data-w1-q4",
+          "prompt": "Before submitting your Week 1 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "python-for-data-w1-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Colab (Free Browser Notebooks)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Colab (Free Browser Notebooks)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Colab notebooks & Markdown",
+          "definition": "Core Week 1 concept in Python for Data applied during Python Basics in Google Colab."
+        },
+        {
+          "term": "Variables & types",
+          "definition": "Core Week 1 concept in Python for Data applied during Python Basics in Google Colab."
+        },
+        {
+          "term": "Strings & f-strings",
+          "definition": "Core Week 1 concept in Python for Data applied during Python Basics in Google Colab."
+        },
+        {
+          "term": "Basic math",
+          "definition": "Core Week 1 concept in Python for Data applied during Python Basics in Google Colab."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Python Official Tutorial",
+          "url": "https://docs.python.org/3/tutorial/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Lists, Dictionaries & Control Flow",
+      "summary": "Week 2 of Python for Data focuses on Lists & slicing, Dictionaries, if/elif/else, for loops, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Lists & slicing and Dictionaries.",
+        "Apply if/elif/else in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Lists & slicing",
+        "Dictionaries",
+        "if/elif/else",
+        "for loops"
+      ],
+      "lessons": [
+        {
+          "title": "Lists & slicing — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Lists & slicing within Lists, Dictionaries & Control Flow. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Dictionaries — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Dictionaries within Lists, Dictionaries & Control Flow. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "if/elif/else — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn if/elif/else within Lists, Dictionaries & Control Flow. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "for loops — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn for loops within Lists, Dictionaries & Control Flow. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 2 Hands-On Lab",
+        "instructions": "Loop through a list of transaction dicts to sum categories.",
+        "tool": "Google Colab (Free Browser Notebooks)"
+      },
+      "assignment": {
+        "title": "Week 2 Assignment: Lists, Dictionaries & Control Flow",
+        "instructions": "Build a Python student gradebook analyzer.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 14,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "python-for-data-w2-q1",
+          "prompt": "Which topic is a primary focus of Week 2 (Lists, Dictionaries & Control Flow)?",
+          "options": [
+            "Lists & slicing",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Lists & slicing is a foundational concept introduced in Week 2."
+        },
+        {
+          "id": "python-for-data-w2-q2",
+          "prompt": "What is the recommended practice approach for Dictionaries?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "python-for-data-w2-q3",
+          "prompt": "Why is if/elif/else important in real-world Python for Data projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "if/elif/else directly improves real-world output quality."
+        },
+        {
+          "id": "python-for-data-w2-q4",
+          "prompt": "Before submitting your Week 2 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "python-for-data-w2-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Colab (Free Browser Notebooks)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Colab (Free Browser Notebooks)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Lists & slicing",
+          "definition": "Core Week 2 concept in Python for Data applied during Lists, Dictionaries & Control Flow."
+        },
+        {
+          "term": "Dictionaries",
+          "definition": "Core Week 2 concept in Python for Data applied during Lists, Dictionaries & Control Flow."
+        },
+        {
+          "term": "if/elif/else",
+          "definition": "Core Week 2 concept in Python for Data applied during Lists, Dictionaries & Control Flow."
+        },
+        {
+          "term": "for loops",
+          "definition": "Core Week 2 concept in Python for Data applied during Lists, Dictionaries & Control Flow."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Python Data Structures",
+          "url": "https://docs.python.org/3/tutorial/datastructures.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 3,
+      "level": "BEGINNER",
+      "title": "Functions, Comprehensions & File I/O",
+      "summary": "Week 3 of Python for Data focuses on def & type hints, List/dict comprehensions, Reading CSV/JSON, Error handling, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of def & type hints and List/dict comprehensions.",
+        "Apply Reading CSV/JSON in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "def & type hints",
+        "List/dict comprehensions",
+        "Reading CSV/JSON",
+        "Error handling"
+      ],
+      "lessons": [
+        {
+          "title": "def & type hints — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn def & type hints within Functions, Comprehensions & File I/O. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "List/dict comprehensions — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn List/dict comprehensions within Functions, Comprehensions & File I/O. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Reading CSV/JSON — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Reading CSV/JSON within Functions, Comprehensions & File I/O. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Error handling — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Error handling within Functions, Comprehensions & File I/O. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 3 Hands-On Lab",
+        "instructions": "Parse a raw CSV file using Python's csv module.",
+        "tool": "Google Colab (Free Browser Notebooks)"
+      },
+      "assignment": {
+        "title": "Week 3 Assignment: Functions, Comprehensions & File I/O",
+        "instructions": "Write reusable data-cleaning helper functions.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 21,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "python-for-data-w3-q1",
+          "prompt": "Which topic is a primary focus of Week 3 (Functions, Comprehensions & File I/O)?",
+          "options": [
+            "def & type hints",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "def & type hints is a foundational concept introduced in Week 3."
+        },
+        {
+          "id": "python-for-data-w3-q2",
+          "prompt": "What is the recommended practice approach for List/dict comprehensions?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "python-for-data-w3-q3",
+          "prompt": "Why is Reading CSV/JSON important in real-world Python for Data projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Reading CSV/JSON directly improves real-world output quality."
+        },
+        {
+          "id": "python-for-data-w3-q4",
+          "prompt": "Before submitting your Week 3 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "python-for-data-w3-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Colab (Free Browser Notebooks)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Colab (Free Browser Notebooks)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "def & type hints",
+          "definition": "Core Week 3 concept in Python for Data applied during Functions, Comprehensions & File I/O."
+        },
+        {
+          "term": "List/dict comprehensions",
+          "definition": "Core Week 3 concept in Python for Data applied during Functions, Comprehensions & File I/O."
+        },
+        {
+          "term": "Reading CSV/JSON",
+          "definition": "Core Week 3 concept in Python for Data applied during Functions, Comprehensions & File I/O."
+        },
+        {
+          "term": "Error handling",
+          "definition": "Core Week 3 concept in Python for Data applied during Functions, Comprehensions & File I/O."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Python Functions",
+          "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 4,
+      "level": "BEGINNER",
+      "title": "Introduction to NumPy & pandas Series/DataFrames",
+      "summary": "Week 4 of Python for Data focuses on NumPy arrays & vectorization, pd.read_csv(), head, info, describe, Selecting columns & rows (.loc/.iloc), with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of NumPy arrays & vectorization and pd.read_csv().",
+        "Apply head, info, describe in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "NumPy arrays & vectorization",
+        "pd.read_csv()",
+        "head, info, describe",
+        "Selecting columns & rows (.loc/.iloc)"
+      ],
+      "lessons": [
+        {
+          "title": "NumPy arrays & vectorization — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn NumPy arrays & vectorization within Introduction to NumPy & pandas Series/DataFrames. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "pd.read_csv() — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn pd.read_csv() within Introduction to NumPy & pandas Series/DataFrames. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "head, info, describe — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn head, info, describe within Introduction to NumPy & pandas Series/DataFrames. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Selecting columns & rows (.loc/.iloc) — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Selecting columns & rows (.loc/.iloc) within Introduction to NumPy & pandas Series/DataFrames. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 4 Hands-On Lab",
+        "instructions": "Inspect a 10,000-row retail dataset in Colab.",
+        "tool": "Google Colab (Free Browser Notebooks)"
+      },
+      "assignment": {
+        "title": "Week 4 Assignment: Introduction to NumPy & pandas Series/DataFrames",
+        "instructions": "Submit a dataset profiling notebook summarizing shape, types, and KPIs.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 28,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "python-for-data-w4-q1",
+          "prompt": "Which topic is a primary focus of Week 4 (Introduction to NumPy & pandas Series/DataFrames)?",
+          "options": [
+            "NumPy arrays & vectorization",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "NumPy arrays & vectorization is a foundational concept introduced in Week 4."
+        },
+        {
+          "id": "python-for-data-w4-q2",
+          "prompt": "What is the recommended practice approach for pd.read_csv()?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "python-for-data-w4-q3",
+          "prompt": "Why is head, info, describe important in real-world Python for Data projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "head, info, describe directly improves real-world output quality."
+        },
+        {
+          "id": "python-for-data-w4-q4",
+          "prompt": "Before submitting your Week 4 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "python-for-data-w4-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Colab (Free Browser Notebooks)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Colab (Free Browser Notebooks)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "NumPy arrays & vectorization",
+          "definition": "Core Week 4 concept in Python for Data applied during Introduction to NumPy & pandas Series/DataFrames."
+        },
+        {
+          "term": "pd.read_csv()",
+          "definition": "Core Week 4 concept in Python for Data applied during Introduction to NumPy & pandas Series/DataFrames."
+        },
+        {
+          "term": "head, info, describe",
+          "definition": "Core Week 4 concept in Python for Data applied during Introduction to NumPy & pandas Series/DataFrames."
+        },
+        {
+          "term": "Selecting columns & rows (.loc/.iloc)",
+          "definition": "Core Week 4 concept in Python for Data applied during Introduction to NumPy & pandas Series/DataFrames."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "pandas 10-Minute Guide",
+          "url": "https://pandas.pydata.org/docs/user_guide/10min.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 5,
+      "level": "BEGINNER",
+      "title": "Filtering, Sorting & Creating Derived Columns",
+      "summary": "Week 5 of Python for Data focuses on Boolean masks, query() syntax, assign() & vectorized ops, value_counts(), with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Boolean masks and query() syntax.",
+        "Apply assign() & vectorized ops in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Boolean masks",
+        "query() syntax",
+        "assign() & vectorized ops",
+        "value_counts()"
+      ],
+      "lessons": [
+        {
+          "title": "Boolean masks — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Boolean masks within Filtering, Sorting & Creating Derived Columns. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "query() syntax — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn query() syntax within Filtering, Sorting & Creating Derived Columns. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "assign() & vectorized ops — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn assign() & vectorized ops within Filtering, Sorting & Creating Derived Columns. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "value_counts() — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn value_counts() within Filtering, Sorting & Creating Derived Columns. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 5 Hands-On Lab",
+        "instructions": "Filter high-value orders and compute profit margins.",
+        "tool": "Google Colab (Free Browser Notebooks)"
+      },
+      "assignment": {
+        "title": "Week 5 Assignment: Filtering, Sorting & Creating Derived Columns",
+        "instructions": "Analyze top-performing products and regions in pandas.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 35,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "python-for-data-w5-q1",
+          "prompt": "Which topic is a primary focus of Week 5 (Filtering, Sorting & Creating Derived Columns)?",
+          "options": [
+            "Boolean masks",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Boolean masks is a foundational concept introduced in Week 5."
+        },
+        {
+          "id": "python-for-data-w5-q2",
+          "prompt": "What is the recommended practice approach for query() syntax?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "python-for-data-w5-q3",
+          "prompt": "Why is assign() & vectorized ops important in real-world Python for Data projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "assign() & vectorized ops directly improves real-world output quality."
+        },
+        {
+          "id": "python-for-data-w5-q4",
+          "prompt": "Before submitting your Week 5 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "python-for-data-w5-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Colab (Free Browser Notebooks)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Colab (Free Browser Notebooks)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Boolean masks",
+          "definition": "Core Week 5 concept in Python for Data applied during Filtering, Sorting & Creating Derived Columns."
+        },
+        {
+          "term": "query() syntax",
+          "definition": "Core Week 5 concept in Python for Data applied during Filtering, Sorting & Creating Derived Columns."
+        },
+        {
+          "term": "assign() & vectorized ops",
+          "definition": "Core Week 5 concept in Python for Data applied during Filtering, Sorting & Creating Derived Columns."
+        },
+        {
+          "term": "value_counts()",
+          "definition": "Core Week 5 concept in Python for Data applied during Filtering, Sorting & Creating Derived Columns."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "pandas Indexing & Selecting",
+          "url": "https://pandas.pydata.org/docs/user_guide/indexing.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 6,
+      "level": "BEGINNER",
+      "title": "Beginner Milestone: Clean Data Profiling Report",
+      "summary": "Week 6 of Python for Data focuses on Notebook structure, Reproducible runs, Markdown narration, Beginner review, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Notebook structure and Reproducible runs.",
+        "Apply Markdown narration in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Notebook structure",
+        "Reproducible runs",
+        "Markdown narration",
+        "Beginner review"
+      ],
+      "lessons": [
+        {
+          "title": "Notebook structure — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Notebook structure within Beginner Milestone: Clean Data Profiling Report. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Reproducible runs — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Reproducible runs within Beginner Milestone: Clean Data Profiling Report. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Markdown narration — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Markdown narration within Beginner Milestone: Clean Data Profiling Report. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Beginner review — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Beginner review within Beginner Milestone: Clean Data Profiling Report. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 6 Hands-On Lab",
+        "instructions": "Restart & Run All to verify zero errors.",
+        "tool": "Google Colab (Free Browser Notebooks)"
+      },
+      "assignment": {
+        "title": "Week 6 Assignment: Beginner Milestone: Clean Data Profiling Report",
+        "instructions": "Submit your Beginner Python Data Profiling Notebook.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 42,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "python-for-data-w6-q1",
+          "prompt": "Which topic is a primary focus of Week 6 (Beginner Milestone: Clean Data Profiling Report)?",
+          "options": [
+            "Notebook structure",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Notebook structure is a foundational concept introduced in Week 6."
+        },
+        {
+          "id": "python-for-data-w6-q2",
+          "prompt": "What is the recommended practice approach for Reproducible runs?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "python-for-data-w6-q3",
+          "prompt": "Why is Markdown narration important in real-world Python for Data projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Markdown narration directly improves real-world output quality."
+        },
+        {
+          "id": "python-for-data-w6-q4",
+          "prompt": "Before submitting your Week 6 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "python-for-data-w6-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Colab (Free Browser Notebooks)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Colab (Free Browser Notebooks)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Notebook structure",
+          "definition": "Core Week 6 concept in Python for Data applied during Beginner Milestone: Clean Data Profiling Report."
+        },
+        {
+          "term": "Reproducible runs",
+          "definition": "Core Week 6 concept in Python for Data applied during Beginner Milestone: Clean Data Profiling Report."
+        },
+        {
+          "term": "Markdown narration",
+          "definition": "Core Week 6 concept in Python for Data applied during Beginner Milestone: Clean Data Profiling Report."
+        },
+        {
+          "term": "Beginner review",
+          "definition": "Core Week 6 concept in Python for Data applied during Beginner Milestone: Clean Data Profiling Report."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Google Colab Guide",
+          "url": "https://colab.research.google.com/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 7,
+      "level": "INTERMEDIATE",
+      "title": "Data Cleaning at Scale with pandas",
+      "summary": "Week 7 of Python for Data focuses on Missing data strategies (dropna/fillna), Duplicates, String cleaning (.str), Type conversion, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Missing data strategies (dropna/fillna) and Duplicates.",
+        "Apply String cleaning (.str) in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Missing data strategies (dropna/fillna)",
+        "Duplicates",
+        "String cleaning (.str)",
+        "Type conversion"
+      ],
+      "lessons": [
+        {
+          "title": "Missing data strategies (dropna/fillna) — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Missing data strategies (dropna/fillna) within Data Cleaning at Scale with pandas. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Duplicates — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Duplicates within Data Cleaning at Scale with pandas. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "String cleaning (.str) — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn String cleaning (.str) within Data Cleaning at Scale with pandas. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Type conversion — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Type conversion within Data Cleaning at Scale with pandas. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 7 Hands-On Lab",
+        "instructions": "Clean a messy survey CSV with inconsistent casing and nulls.",
+        "tool": "Google Colab (Free Browser Notebooks)"
+      },
+      "assignment": {
+        "title": "Week 7 Assignment: Data Cleaning at Scale with pandas",
+        "instructions": "Deliver a repeatable cleaning pipeline with before/after checks.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 49,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "python-for-data-w7-q1",
+          "prompt": "Which topic is a primary focus of Week 7 (Data Cleaning at Scale with pandas)?",
+          "options": [
+            "Missing data strategies (dropna/fillna)",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Missing data strategies (dropna/fillna) is a foundational concept introduced in Week 7."
+        },
+        {
+          "id": "python-for-data-w7-q2",
+          "prompt": "What is the recommended practice approach for Duplicates?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "python-for-data-w7-q3",
+          "prompt": "Why is String cleaning (.str) important in real-world Python for Data projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "String cleaning (.str) directly improves real-world output quality."
+        },
+        {
+          "id": "python-for-data-w7-q4",
+          "prompt": "Before submitting your Week 7 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "python-for-data-w7-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Colab (Free Browser Notebooks)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Colab (Free Browser Notebooks)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Missing data strategies (dropna/fillna)",
+          "definition": "Core Week 7 concept in Python for Data applied during Data Cleaning at Scale with pandas."
+        },
+        {
+          "term": "Duplicates",
+          "definition": "Core Week 7 concept in Python for Data applied during Data Cleaning at Scale with pandas."
+        },
+        {
+          "term": "String cleaning (.str)",
+          "definition": "Core Week 7 concept in Python for Data applied during Data Cleaning at Scale with pandas."
+        },
+        {
+          "term": "Type conversion",
+          "definition": "Core Week 7 concept in Python for Data applied during Data Cleaning at Scale with pandas."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "pandas Missing Data",
+          "url": "https://pandas.pydata.org/docs/user_guide/missing_data.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 8,
+      "level": "INTERMEDIATE",
+      "title": "Grouping, Pivoting & Merging Datasets",
+      "summary": "Week 8 of Python for Data focuses on groupby() & agg(), pivot_table(), merge() (inner/left), concat(), with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of groupby() & agg() and pivot_table().",
+        "Apply merge() (inner/left) in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "groupby() & agg()",
+        "pivot_table()",
+        "merge() (inner/left)",
+        "concat()"
+      ],
+      "lessons": [
+        {
+          "title": "groupby() & agg() — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn groupby() & agg() within Grouping, Pivoting & Merging Datasets. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "pivot_table() — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn pivot_table() within Grouping, Pivoting & Merging Datasets. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "merge() (inner/left) — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn merge() (inner/left) within Grouping, Pivoting & Merging Datasets. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "concat() — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn concat() within Grouping, Pivoting & Merging Datasets. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 8 Hands-On Lab",
+        "instructions": "Join customer, order, and product CSVs into one analysis table.",
+        "tool": "Google Colab (Free Browser Notebooks)"
+      },
+      "assignment": {
+        "title": "Week 8 Assignment: Grouping, Pivoting & Merging Datasets",
+        "instructions": "Build a multi-table revenue and retention breakdown.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 56,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "python-for-data-w8-q1",
+          "prompt": "Which topic is a primary focus of Week 8 (Grouping, Pivoting & Merging Datasets)?",
+          "options": [
+            "groupby() & agg()",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "groupby() & agg() is a foundational concept introduced in Week 8."
+        },
+        {
+          "id": "python-for-data-w8-q2",
+          "prompt": "What is the recommended practice approach for pivot_table()?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "python-for-data-w8-q3",
+          "prompt": "Why is merge() (inner/left) important in real-world Python for Data projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "merge() (inner/left) directly improves real-world output quality."
+        },
+        {
+          "id": "python-for-data-w8-q4",
+          "prompt": "Before submitting your Week 8 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "python-for-data-w8-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Colab (Free Browser Notebooks)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Colab (Free Browser Notebooks)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "groupby() & agg()",
+          "definition": "Core Week 8 concept in Python for Data applied during Grouping, Pivoting & Merging Datasets."
+        },
+        {
+          "term": "pivot_table()",
+          "definition": "Core Week 8 concept in Python for Data applied during Grouping, Pivoting & Merging Datasets."
+        },
+        {
+          "term": "merge() (inner/left)",
+          "definition": "Core Week 8 concept in Python for Data applied during Grouping, Pivoting & Merging Datasets."
+        },
+        {
+          "term": "concat()",
+          "definition": "Core Week 8 concept in Python for Data applied during Grouping, Pivoting & Merging Datasets."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "pandas GroupBy",
+          "url": "https://pandas.pydata.org/docs/user_guide/groupby.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 9,
+      "level": "INTERMEDIATE",
+      "title": "Time-Series Analysis & Date Operations",
+      "summary": "Week 9 of Python for Data focuses on pd.to_datetime(), Resampling (D/W/M), Rolling averages, Period-over-period change, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of pd.to_datetime() and Resampling (D/W/M).",
+        "Apply Rolling averages in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "pd.to_datetime()",
+        "Resampling (D/W/M)",
+        "Rolling averages",
+        "Period-over-period change"
+      ],
+      "lessons": [
+        {
+          "title": "pd.to_datetime() — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn pd.to_datetime() within Time-Series Analysis & Date Operations. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Resampling (D/W/M) — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Resampling (D/W/M) within Time-Series Analysis & Date Operations. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Rolling averages — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Rolling averages within Time-Series Analysis & Date Operations. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Period-over-period change — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Period-over-period change within Time-Series Analysis & Date Operations. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 9 Hands-On Lab",
+        "instructions": "Plot 7-day rolling revenue trends.",
+        "tool": "Google Colab (Free Browser Notebooks)"
+      },
+      "assignment": {
+        "title": "Week 9 Assignment: Time-Series Analysis & Date Operations",
+        "instructions": "Analyze seasonal demand patterns across 24 months of sales.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 63,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "python-for-data-w9-q1",
+          "prompt": "Which topic is a primary focus of Week 9 (Time-Series Analysis & Date Operations)?",
+          "options": [
+            "pd.to_datetime()",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "pd.to_datetime() is a foundational concept introduced in Week 9."
+        },
+        {
+          "id": "python-for-data-w9-q2",
+          "prompt": "What is the recommended practice approach for Resampling (D/W/M)?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "python-for-data-w9-q3",
+          "prompt": "Why is Rolling averages important in real-world Python for Data projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Rolling averages directly improves real-world output quality."
+        },
+        {
+          "id": "python-for-data-w9-q4",
+          "prompt": "Before submitting your Week 9 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "python-for-data-w9-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Colab (Free Browser Notebooks)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Colab (Free Browser Notebooks)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "pd.to_datetime()",
+          "definition": "Core Week 9 concept in Python for Data applied during Time-Series Analysis & Date Operations."
+        },
+        {
+          "term": "Resampling (D/W/M)",
+          "definition": "Core Week 9 concept in Python for Data applied during Time-Series Analysis & Date Operations."
+        },
+        {
+          "term": "Rolling averages",
+          "definition": "Core Week 9 concept in Python for Data applied during Time-Series Analysis & Date Operations."
+        },
+        {
+          "term": "Period-over-period change",
+          "definition": "Core Week 9 concept in Python for Data applied during Time-Series Analysis & Date Operations."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "pandas Time Series",
+          "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 10,
+      "level": "INTERMEDIATE",
+      "title": "Data Visualization with Matplotlib & Seaborn",
+      "summary": "Week 10 of Python for Data focuses on Figure & axes basics, Bar, line, histogram & boxplot, Annotations & labels, Accessible palettes, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Figure & axes basics and Bar, line, histogram & boxplot.",
+        "Apply Annotations & labels in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Figure & axes basics",
+        "Bar, line, histogram & boxplot",
+        "Annotations & labels",
+        "Accessible palettes"
+      ],
+      "lessons": [
+        {
+          "title": "Figure & axes basics — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Figure & axes basics within Data Visualization with Matplotlib & Seaborn. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Bar, line, histogram & boxplot — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Bar, line, histogram & boxplot within Data Visualization with Matplotlib & Seaborn. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Annotations & labels — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Annotations & labels within Data Visualization with Matplotlib & Seaborn. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Accessible palettes — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Accessible palettes within Data Visualization with Matplotlib & Seaborn. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 10 Hands-On Lab",
+        "instructions": "Build 4 clean, labeled charts with Navy and Orange highlights.",
+        "tool": "Google Colab (Free Browser Notebooks)"
+      },
+      "assignment": {
+        "title": "Week 10 Assignment: Data Visualization with Matplotlib & Seaborn",
+        "instructions": "Create a visual exploratory report with 5 publication-ready charts.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 70,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "python-for-data-w10-q1",
+          "prompt": "Which topic is a primary focus of Week 10 (Data Visualization with Matplotlib & Seaborn)?",
+          "options": [
+            "Figure & axes basics",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Figure & axes basics is a foundational concept introduced in Week 10."
+        },
+        {
+          "id": "python-for-data-w10-q2",
+          "prompt": "What is the recommended practice approach for Bar, line, histogram & boxplot?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "python-for-data-w10-q3",
+          "prompt": "Why is Annotations & labels important in real-world Python for Data projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Annotations & labels directly improves real-world output quality."
+        },
+        {
+          "id": "python-for-data-w10-q4",
+          "prompt": "Before submitting your Week 10 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "python-for-data-w10-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Colab (Free Browser Notebooks)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Colab (Free Browser Notebooks)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Figure & axes basics",
+          "definition": "Core Week 10 concept in Python for Data applied during Data Visualization with Matplotlib & Seaborn."
+        },
+        {
+          "term": "Bar, line, histogram & boxplot",
+          "definition": "Core Week 10 concept in Python for Data applied during Data Visualization with Matplotlib & Seaborn."
+        },
+        {
+          "term": "Annotations & labels",
+          "definition": "Core Week 10 concept in Python for Data applied during Data Visualization with Matplotlib & Seaborn."
+        },
+        {
+          "term": "Accessible palettes",
+          "definition": "Core Week 10 concept in Python for Data applied during Data Visualization with Matplotlib & Seaborn."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Seaborn Tutorial",
+          "url": "https://seaborn.pydata.org/tutorial.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 11,
+      "level": "INTERMEDIATE",
+      "title": "Working with APIs & Automating Reports",
+      "summary": "Week 11 of Python for Data focuses on requests.get() JSON, Normalizing nested JSON, Exporting clean Excel/CSV, Basic statistical tests, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of requests.get() JSON and Normalizing nested JSON.",
+        "Apply Exporting clean Excel/CSV in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "requests.get() JSON",
+        "Normalizing nested JSON",
+        "Exporting clean Excel/CSV",
+        "Basic statistical tests"
+      ],
+      "lessons": [
+        {
+          "title": "requests.get() JSON — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn requests.get() JSON within Working with APIs & Automating Reports. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Normalizing nested JSON — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Normalizing nested JSON within Working with APIs & Automating Reports. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Exporting clean Excel/CSV — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Exporting clean Excel/CSV within Working with APIs & Automating Reports. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Basic statistical tests — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Basic statistical tests within Working with APIs & Automating Reports. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 11 Hands-On Lab",
+        "instructions": "Pull live public API data into a pandas DataFrame.",
+        "tool": "Google Colab (Free Browser Notebooks)"
+      },
+      "assignment": {
+        "title": "Week 11 Assignment: Working with APIs & Automating Reports",
+        "instructions": "Build an automated script that fetches API data and exports a summary CSV.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 77,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "python-for-data-w11-q1",
+          "prompt": "Which topic is a primary focus of Week 11 (Working with APIs & Automating Reports)?",
+          "options": [
+            "requests.get() JSON",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "requests.get() JSON is a foundational concept introduced in Week 11."
+        },
+        {
+          "id": "python-for-data-w11-q2",
+          "prompt": "What is the recommended practice approach for Normalizing nested JSON?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "python-for-data-w11-q3",
+          "prompt": "Why is Exporting clean Excel/CSV important in real-world Python for Data projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Exporting clean Excel/CSV directly improves real-world output quality."
+        },
+        {
+          "id": "python-for-data-w11-q4",
+          "prompt": "Before submitting your Week 11 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "python-for-data-w11-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Colab (Free Browser Notebooks)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Colab (Free Browser Notebooks)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "requests.get() JSON",
+          "definition": "Core Week 11 concept in Python for Data applied during Working with APIs & Automating Reports."
+        },
+        {
+          "term": "Normalizing nested JSON",
+          "definition": "Core Week 11 concept in Python for Data applied during Working with APIs & Automating Reports."
+        },
+        {
+          "term": "Exporting clean Excel/CSV",
+          "definition": "Core Week 11 concept in Python for Data applied during Working with APIs & Automating Reports."
+        },
+        {
+          "term": "Basic statistical tests",
+          "definition": "Core Week 11 concept in Python for Data applied during Working with APIs & Automating Reports."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Requests Library Docs",
+          "url": "https://requests.readthedocs.io/en/latest/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 12,
+      "level": "INTERMEDIATE",
+      "title": "Capstone Project: Full EDA & Insights Notebook",
+      "summary": "Week 12 of Python for Data focuses on End-to-end storytelling, Code quality, GitHub publishing, Executive summary, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of End-to-end storytelling and Code quality.",
+        "Apply GitHub publishing in a browser-based hands-on exercise.",
+        "Deliver a verified capstone project meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "End-to-end storytelling",
+        "Code quality",
+        "GitHub publishing",
+        "Executive summary"
+      ],
+      "lessons": [
+        {
+          "title": "End-to-end storytelling — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn End-to-end storytelling within Capstone Project: Full EDA & Insights Notebook. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Code quality — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Code quality within Capstone Project: Full EDA & Insights Notebook. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "GitHub publishing — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn GitHub publishing within Capstone Project: Full EDA & Insights Notebook. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Executive summary — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Executive summary within Capstone Project: Full EDA & Insights Notebook. Work through the step-by-step examples in Google Colab (Free Browser Notebooks), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 12 Hands-On Lab",
+        "instructions": "Publish your notebook cleanly to GitHub.",
+        "tool": "Google Colab (Free Browser Notebooks)"
+      },
+      "assignment": {
+        "title": "Capstone: End-to-End Exploratory Data Analysis Notebook on Real Dataset",
+        "instructions": "Select a public African/global economic, health, or retail dataset; clean it in pandas; run segmented analysis; produce 6 clean visuals; and write 5 actionable recommendations in Google Colab.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 84,
+        "isCapstone": true,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "python-for-data-w12-q1",
+          "prompt": "Which topic is a primary focus of Week 12 (Capstone Project: Full EDA & Insights Notebook)?",
+          "options": [
+            "End-to-end storytelling",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "End-to-end storytelling is a foundational concept introduced in Week 12."
+        },
+        {
+          "id": "python-for-data-w12-q2",
+          "prompt": "What is the recommended practice approach for Code quality?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "python-for-data-w12-q3",
+          "prompt": "Why is GitHub publishing important in real-world Python for Data projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "GitHub publishing directly improves real-world output quality."
+        },
+        {
+          "id": "python-for-data-w12-q4",
+          "prompt": "Before submitting your Week 12 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "python-for-data-w12-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Colab (Free Browser Notebooks)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Colab (Free Browser Notebooks)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "End-to-end storytelling",
+          "definition": "Core Week 12 concept in Python for Data applied during Capstone Project: Full EDA & Insights Notebook."
+        },
+        {
+          "term": "Code quality",
+          "definition": "Core Week 12 concept in Python for Data applied during Capstone Project: Full EDA & Insights Notebook."
+        },
+        {
+          "term": "GitHub publishing",
+          "definition": "Core Week 12 concept in Python for Data applied during Capstone Project: Full EDA & Insights Notebook."
+        },
+        {
+          "term": "Executive summary",
+          "definition": "Core Week 12 concept in Python for Data applied during Capstone Project: Full EDA & Insights Notebook."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Kaggle Datasets",
+          "url": "https://www.kaggle.com/datasets"
+        }
+      ],
+      "isCapstone": true
+    }
+  ]
+}

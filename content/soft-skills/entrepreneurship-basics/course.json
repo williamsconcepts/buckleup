@@ -1,0 +1,209 @@
+{
+  "slug": "entrepreneurship-basics",
+  "categorySlug": "soft-skills",
+  "title": "Entrepreneurship Basics",
+  "subtitle": "Validate a customer problem, price sustainably, and launch lean.",
+  "overview": "A free 2-week course covering customer discovery, Lean Canvas modeling, unit economics, pricing for profit, and launching a small venture without wasted capital.",
+  "prerequisites": "Open to anyone—free, self-paced, and requires no prior background.",
+  "targetOutcomes": [
+    "Understand practical frameworks for entrepreneurship basics.",
+    "Complete a structured personal reflection exercise you can reuse.",
+    "Apply curated free resources to sustain long-term growth."
+  ],
+  "toolsRequired": [
+    "Smartphone or Browser",
+    "Notebook / Google Docs"
+  ],
+  "type": "SOFT",
+  "durationWeeks": 2,
+  "beginnerPriceKobo": 0,
+  "intermediatePriceKobo": 0,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Entrepreneurship Basics — Part 1",
+      "summary": "A free 2-week course covering customer discovery, Lean Canvas modeling, unit economics, pricing for profit, and launching a small venture without wasted capital.",
+      "learningObjectives": [
+        "Apply start with a painful problem, not a product in your weekly routine.",
+        "Apply the 1-page lean canvas in your weekly routine."
+      ],
+      "topics": [
+        "Start with a Painful Problem, Not a Product",
+        "The 1-Page Lean Canvas"
+      ],
+      "lessons": [
+        {
+          "title": "Start with a Painful Problem, Not a Product",
+          "type": "TEXT",
+          "content": "Interview 5–10 potential customers before spending money on logos or inventory. Curated external resource: Y Combinator Startup Library (https://www.ycombinator.com/library).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "The 1-Page Lean Canvas",
+          "type": "TEXT",
+          "content": "Map problem, customer segment, unique value, channels, revenue, and costs on one sheet. Curated external resource: Leanstack — Lean Canvas (https://leanstack.com/lean-canvas).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Fill out a 1-page Lean Canvas for a local problem you have observed, including how you will test demand with 5 real customers this week.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "entrepreneurship-basics-w1-q1",
+          "prompt": "What is the core takeaway of \"Start with a Painful Problem, Not a Product\"?",
+          "options": [
+            "Interview 5–10 potential customers before spending money on logos or inventory.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "entrepreneurship-basics-w1-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "entrepreneurship-basics-w1-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Y Combinator Startup Library",
+          "url": "https://www.ycombinator.com/library"
+        },
+        {
+          "title": "Leanstack — Lean Canvas",
+          "url": "https://leanstack.com/lean-canvas"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Y Combinator Startup Library",
+          "type": "LINK",
+          "externalUrl": "https://www.ycombinator.com/library"
+        },
+        {
+          "title": "Leanstack — Lean Canvas",
+          "type": "LINK",
+          "externalUrl": "https://leanstack.com/lean-canvas"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Entrepreneurship Basics — Part 2",
+      "summary": "A free 2-week course covering customer discovery, Lean Canvas modeling, unit economics, pricing for profit, and launching a small venture without wasted capital.",
+      "learningObjectives": [
+        "Apply unit economics & profitable pricing in your weekly routine.",
+        "Apply launching lean & earning your first 10 customers in your weekly routine."
+      ],
+      "topics": [
+        "Unit Economics & Profitable Pricing",
+        "Launching Lean & Earning Your First 10 Customers"
+      ],
+      "lessons": [
+        {
+          "title": "Unit Economics & Profitable Pricing",
+          "type": "TEXT",
+          "content": "Calculate direct costs, delivery, data/power overhead, and gross margin per unit. Curated external resource: SBA — Business Guide (https://www.sba.gov/business-guide).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Launching Lean & Earning Your First 10 Customers",
+          "type": "TEXT",
+          "content": "Pre-sell or run a small pilot to prove willingness to pay before scaling. Curated external resource: YC — How to Get Your First Customers (https://www.ycombinator.com/library).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Fill out a 1-page Lean Canvas for a local problem you have observed, including how you will test demand with 5 real customers this week.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "entrepreneurship-basics-w2-q1",
+          "prompt": "What is the core takeaway of \"Unit Economics & Profitable Pricing\"?",
+          "options": [
+            "Calculate direct costs, delivery, data/power overhead, and gross margin per unit.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "entrepreneurship-basics-w2-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "entrepreneurship-basics-w2-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "SBA — Business Guide",
+          "url": "https://www.sba.gov/business-guide"
+        },
+        {
+          "title": "YC — How to Get Your First Customers",
+          "url": "https://www.ycombinator.com/library"
+        }
+      ],
+      "resources": [
+        {
+          "title": "SBA — Business Guide",
+          "type": "LINK",
+          "externalUrl": "https://www.sba.gov/business-guide"
+        },
+        {
+          "title": "YC — How to Get Your First Customers",
+          "type": "LINK",
+          "externalUrl": "https://www.ycombinator.com/library"
+        }
+      ],
+      "isCapstone": false
+    }
+  ]
+}

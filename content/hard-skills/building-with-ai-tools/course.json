@@ -1,0 +1,2042 @@
+{
+  "slug": "building-with-ai-tools",
+  "categorySlug": "ai",
+  "title": "Building with AI Tools",
+  "subtitle": "Plan, build, test, and ship real web apps with Lovable and AI builders.",
+  "overview": "Turn ideas into working software without years of prior coding. Over 12 weeks you will master product specification, prompting AI app builders (Lovable, v0, Bolt), Supabase/database wiring, testing, security hygiene, and live deployment.",
+  "prerequisites": "Zero prior experience required. All exercises run in free browser-based tools on laptops or tablets.",
+  "targetOutcomes": [
+    "Write clear PRDs, user flows, and data models that AI builders execute accurately.",
+    "Build responsive multi-page apps iteratively using Lovable and similar AI tools.",
+    "Connect authentication, PostgreSQL databases, and form validation cleanly.",
+    "Audit AI-generated apps for security bugs, broken UX, and deploy live."
+  ],
+  "toolsRequired": [
+    "Lovable (Free Tier)",
+    "Vercel v0 / Bolt.new",
+    "Supabase (Free Tier)",
+    "GitHub"
+  ],
+  "type": "HARD",
+  "durationWeeks": 12,
+  "beginnerPriceKobo": 3500000,
+  "intermediatePriceKobo": 4500000,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "The AI-Assisted Builder Mindset & Tool Landscape",
+      "summary": "Week 1 of Building with AI Tools focuses on Lovable, Bolt, v0 & Replit, What AI builds well vs poorly, Product thinking first, Scoping an MVP, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Lovable, Bolt, v0 & Replit and What AI builds well vs poorly.",
+        "Apply Product thinking first in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Lovable, Bolt, v0 & Replit",
+        "What AI builds well vs poorly",
+        "Product thinking first",
+        "Scoping an MVP"
+      ],
+      "lessons": [
+        {
+          "title": "Lovable, Bolt, v0 & Replit — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Lovable, Bolt, v0 & Replit within The AI-Assisted Builder Mindset & Tool Landscape. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": true
+        },
+        {
+          "title": "What AI builds well vs poorly — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn What AI builds well vs poorly within The AI-Assisted Builder Mindset & Tool Landscape. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Product thinking first — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Product thinking first within The AI-Assisted Builder Mindset & Tool Landscape. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Scoping an MVP — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Scoping an MVP within The AI-Assisted Builder Mindset & Tool Landscape. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 1 Hands-On Lab",
+        "instructions": "Generate your first single-page app in Lovable from a structured brief.",
+        "tool": "Lovable (Free Tier)"
+      },
+      "assignment": {
+        "title": "Week 1 Assignment: The AI-Assisted Builder Mindset & Tool Landscape",
+        "instructions": "Compare 2 AI builders on the same landing-page spec and document trade-offs.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 7,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "building-with-ai-tools-w1-q1",
+          "prompt": "Which topic is a primary focus of Week 1 (The AI-Assisted Builder Mindset & Tool Landscape)?",
+          "options": [
+            "Lovable, Bolt, v0 & Replit",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Lovable, Bolt, v0 & Replit is a foundational concept introduced in Week 1."
+        },
+        {
+          "id": "building-with-ai-tools-w1-q2",
+          "prompt": "What is the recommended practice approach for What AI builds well vs poorly?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "building-with-ai-tools-w1-q3",
+          "prompt": "Why is Product thinking first important in real-world Building with AI Tools projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Product thinking first directly improves real-world output quality."
+        },
+        {
+          "id": "building-with-ai-tools-w1-q4",
+          "prompt": "Before submitting your Week 1 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "building-with-ai-tools-w1-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Lovable (Free Tier)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Lovable (Free Tier)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Lovable, Bolt, v0 & Replit",
+          "definition": "Core Week 1 concept in Building with AI Tools applied during The AI-Assisted Builder Mindset & Tool Landscape."
+        },
+        {
+          "term": "What AI builds well vs poorly",
+          "definition": "Core Week 1 concept in Building with AI Tools applied during The AI-Assisted Builder Mindset & Tool Landscape."
+        },
+        {
+          "term": "Product thinking first",
+          "definition": "Core Week 1 concept in Building with AI Tools applied during The AI-Assisted Builder Mindset & Tool Landscape."
+        },
+        {
+          "term": "Scoping an MVP",
+          "definition": "Core Week 1 concept in Building with AI Tools applied during The AI-Assisted Builder Mindset & Tool Landscape."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Lovable Documentation",
+          "url": "https://docs.lovable.dev/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Writing Product Specs & User Flows for AI",
+      "summary": "Week 2 of Building with AI Tools focuses on One-page PRD, User stories & acceptance criteria, Screen-by-screen inventory, Avoiding scope creep, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of One-page PRD and User stories & acceptance criteria.",
+        "Apply Screen-by-screen inventory in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "One-page PRD",
+        "User stories & acceptance criteria",
+        "Screen-by-screen inventory",
+        "Avoiding scope creep"
+      ],
+      "lessons": [
+        {
+          "title": "One-page PRD — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn One-page PRD within Writing Product Specs & User Flows for AI. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "User stories & acceptance criteria — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn User stories & acceptance criteria within Writing Product Specs & User Flows for AI. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Screen-by-screen inventory — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Screen-by-screen inventory within Writing Product Specs & User Flows for AI. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Avoiding scope creep — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Avoiding scope creep within Writing Product Specs & User Flows for AI. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 2 Hands-On Lab",
+        "instructions": "Write a structured 1-page PRD for an appointment booking app.",
+        "tool": "Lovable (Free Tier)"
+      },
+      "assignment": {
+        "title": "Week 2 Assignment: Writing Product Specs & User Flows for AI",
+        "instructions": "Submit a complete PRD + wireframe sketch ready for AI generation.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 14,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "building-with-ai-tools-w2-q1",
+          "prompt": "Which topic is a primary focus of Week 2 (Writing Product Specs & User Flows for AI)?",
+          "options": [
+            "One-page PRD",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "One-page PRD is a foundational concept introduced in Week 2."
+        },
+        {
+          "id": "building-with-ai-tools-w2-q2",
+          "prompt": "What is the recommended practice approach for User stories & acceptance criteria?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "building-with-ai-tools-w2-q3",
+          "prompt": "Why is Screen-by-screen inventory important in real-world Building with AI Tools projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Screen-by-screen inventory directly improves real-world output quality."
+        },
+        {
+          "id": "building-with-ai-tools-w2-q4",
+          "prompt": "Before submitting your Week 2 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "building-with-ai-tools-w2-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Lovable (Free Tier)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Lovable (Free Tier)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "One-page PRD",
+          "definition": "Core Week 2 concept in Building with AI Tools applied during Writing Product Specs & User Flows for AI."
+        },
+        {
+          "term": "User stories & acceptance criteria",
+          "definition": "Core Week 2 concept in Building with AI Tools applied during Writing Product Specs & User Flows for AI."
+        },
+        {
+          "term": "Screen-by-screen inventory",
+          "definition": "Core Week 2 concept in Building with AI Tools applied during Writing Product Specs & User Flows for AI."
+        },
+        {
+          "term": "Avoiding scope creep",
+          "definition": "Core Week 2 concept in Building with AI Tools applied during Writing Product Specs & User Flows for AI."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Product Spec Guide",
+          "url": "https://docs.lovable.dev/tips-tricks/prompting"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 3,
+      "level": "BEGINNER",
+      "title": "Iterative UI Prompting & Brand Consistency",
+      "summary": "Week 3 of Building with AI Tools focuses on Setting color & typography rules, Avoiding generic AI templates, Responsive mobile checks, Targeted component edits, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Setting color & typography rules and Avoiding generic AI templates.",
+        "Apply Responsive mobile checks in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Setting color & typography rules",
+        "Avoiding generic AI templates",
+        "Responsive mobile checks",
+        "Targeted component edits"
+      ],
+      "lessons": [
+        {
+          "title": "Setting color & typography rules — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Setting color & typography rules within Iterative UI Prompting & Brand Consistency. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Avoiding generic AI templates — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Avoiding generic AI templates within Iterative UI Prompting & Brand Consistency. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Responsive mobile checks — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Responsive mobile checks within Iterative UI Prompting & Brand Consistency. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Targeted component edits — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Targeted component edits within Iterative UI Prompting & Brand Consistency. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 3 Hands-On Lab",
+        "instructions": "Apply a custom Navy/Orange design system to a generated app.",
+        "tool": "Lovable (Free Tier)"
+      },
+      "assignment": {
+        "title": "Week 3 Assignment: Iterative UI Prompting & Brand Consistency",
+        "instructions": "Build a polished 3-screen mobile-first UI with zero placeholder text.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 21,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "building-with-ai-tools-w3-q1",
+          "prompt": "Which topic is a primary focus of Week 3 (Iterative UI Prompting & Brand Consistency)?",
+          "options": [
+            "Setting color & typography rules",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Setting color & typography rules is a foundational concept introduced in Week 3."
+        },
+        {
+          "id": "building-with-ai-tools-w3-q2",
+          "prompt": "What is the recommended practice approach for Avoiding generic AI templates?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "building-with-ai-tools-w3-q3",
+          "prompt": "Why is Responsive mobile checks important in real-world Building with AI Tools projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Responsive mobile checks directly improves real-world output quality."
+        },
+        {
+          "id": "building-with-ai-tools-w3-q4",
+          "prompt": "Before submitting your Week 3 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "building-with-ai-tools-w3-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Lovable (Free Tier)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Lovable (Free Tier)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Setting color & typography rules",
+          "definition": "Core Week 3 concept in Building with AI Tools applied during Iterative UI Prompting & Brand Consistency."
+        },
+        {
+          "term": "Avoiding generic AI templates",
+          "definition": "Core Week 3 concept in Building with AI Tools applied during Iterative UI Prompting & Brand Consistency."
+        },
+        {
+          "term": "Responsive mobile checks",
+          "definition": "Core Week 3 concept in Building with AI Tools applied during Iterative UI Prompting & Brand Consistency."
+        },
+        {
+          "term": "Targeted component edits",
+          "definition": "Core Week 3 concept in Building with AI Tools applied during Iterative UI Prompting & Brand Consistency."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "web.dev Responsive Basics",
+          "url": "https://web.dev/articles/responsive-web-design-basics"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 4,
+      "level": "BEGINNER",
+      "title": "Interactive State, Forms & Validations",
+      "summary": "Week 4 of Building with AI Tools focuses on Client state & filtering, Form validation UX, Empty/loading/error states, Testing edge cases, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Client state & filtering and Form validation UX.",
+        "Apply Empty/loading/error states in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Client state & filtering",
+        "Form validation UX",
+        "Empty/loading/error states",
+        "Testing edge cases"
+      ],
+      "lessons": [
+        {
+          "title": "Client state & filtering — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Client state & filtering within Interactive State, Forms & Validations. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Form validation UX — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Form validation UX within Interactive State, Forms & Validations. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Empty/loading/error states — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Empty/loading/error states within Interactive State, Forms & Validations. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Testing edge cases — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Testing edge cases within Interactive State, Forms & Validations. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 4 Hands-On Lab",
+        "instructions": "Add search, filters, and form validation to your app.",
+        "tool": "Lovable (Free Tier)"
+      },
+      "assignment": {
+        "title": "Week 4 Assignment: Interactive State, Forms & Validations",
+        "instructions": "Deliver a working interactive prototype with clean error handling.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 28,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "building-with-ai-tools-w4-q1",
+          "prompt": "Which topic is a primary focus of Week 4 (Interactive State, Forms & Validations)?",
+          "options": [
+            "Client state & filtering",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Client state & filtering is a foundational concept introduced in Week 4."
+        },
+        {
+          "id": "building-with-ai-tools-w4-q2",
+          "prompt": "What is the recommended practice approach for Form validation UX?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "building-with-ai-tools-w4-q3",
+          "prompt": "Why is Empty/loading/error states important in real-world Building with AI Tools projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Empty/loading/error states directly improves real-world output quality."
+        },
+        {
+          "id": "building-with-ai-tools-w4-q4",
+          "prompt": "Before submitting your Week 4 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "building-with-ai-tools-w4-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Lovable (Free Tier)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Lovable (Free Tier)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Client state & filtering",
+          "definition": "Core Week 4 concept in Building with AI Tools applied during Interactive State, Forms & Validations."
+        },
+        {
+          "term": "Form validation UX",
+          "definition": "Core Week 4 concept in Building with AI Tools applied during Interactive State, Forms & Validations."
+        },
+        {
+          "term": "Empty/loading/error states",
+          "definition": "Core Week 4 concept in Building with AI Tools applied during Interactive State, Forms & Validations."
+        },
+        {
+          "term": "Testing edge cases",
+          "definition": "Core Week 4 concept in Building with AI Tools applied during Interactive State, Forms & Validations."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Form Validation",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 5,
+      "level": "BEGINNER",
+      "title": "Debugging AI-Generated Code Effectively",
+      "summary": "Week 5 of Building with AI Tools focuses on Reading console & network errors, Targeted bug-fix prompts, GitHub sync & rollback, Preventing prompt loops, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Reading console & network errors and Targeted bug-fix prompts.",
+        "Apply GitHub sync & rollback in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Reading console & network errors",
+        "Targeted bug-fix prompts",
+        "GitHub sync & rollback",
+        "Preventing prompt loops"
+      ],
+      "lessons": [
+        {
+          "title": "Reading console & network errors — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Reading console & network errors within Debugging AI-Generated Code Effectively. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Targeted bug-fix prompts — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Targeted bug-fix prompts within Debugging AI-Generated Code Effectively. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "GitHub sync & rollback — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn GitHub sync & rollback within Debugging AI-Generated Code Effectively. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Preventing prompt loops — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Preventing prompt loops within Debugging AI-Generated Code Effectively. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 5 Hands-On Lab",
+        "instructions": "Connect your Lovable project to GitHub and revert a broken change.",
+        "tool": "Lovable (Free Tier)"
+      },
+      "assignment": {
+        "title": "Week 5 Assignment: Debugging AI-Generated Code Effectively",
+        "instructions": "Document 5 real bugs you diagnosed and fixed using structured prompts.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 35,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "building-with-ai-tools-w5-q1",
+          "prompt": "Which topic is a primary focus of Week 5 (Debugging AI-Generated Code Effectively)?",
+          "options": [
+            "Reading console & network errors",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Reading console & network errors is a foundational concept introduced in Week 5."
+        },
+        {
+          "id": "building-with-ai-tools-w5-q2",
+          "prompt": "What is the recommended practice approach for Targeted bug-fix prompts?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "building-with-ai-tools-w5-q3",
+          "prompt": "Why is GitHub sync & rollback important in real-world Building with AI Tools projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "GitHub sync & rollback directly improves real-world output quality."
+        },
+        {
+          "id": "building-with-ai-tools-w5-q4",
+          "prompt": "Before submitting your Week 5 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "building-with-ai-tools-w5-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Lovable (Free Tier)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Lovable (Free Tier)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Reading console & network errors",
+          "definition": "Core Week 5 concept in Building with AI Tools applied during Debugging AI-Generated Code Effectively."
+        },
+        {
+          "term": "Targeted bug-fix prompts",
+          "definition": "Core Week 5 concept in Building with AI Tools applied during Debugging AI-Generated Code Effectively."
+        },
+        {
+          "term": "GitHub sync & rollback",
+          "definition": "Core Week 5 concept in Building with AI Tools applied during Debugging AI-Generated Code Effectively."
+        },
+        {
+          "term": "Preventing prompt loops",
+          "definition": "Core Week 5 concept in Building with AI Tools applied during Debugging AI-Generated Code Effectively."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "GitHub Docs Quickstart",
+          "url": "https://docs.github.com/en/get-started"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 6,
+      "level": "BEGINNER",
+      "title": "Beginner Milestone: Deployed Interactive MVP",
+      "summary": "Week 6 of Building with AI Tools focuses on Live preview link, Mobile testing, User feedback, Beginner review, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Live preview link and Mobile testing.",
+        "Apply User feedback in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Live preview link",
+        "Mobile testing",
+        "User feedback",
+        "Beginner review"
+      ],
+      "lessons": [
+        {
+          "title": "Live preview link — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Live preview link within Beginner Milestone: Deployed Interactive MVP. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Mobile testing — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Mobile testing within Beginner Milestone: Deployed Interactive MVP. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "User feedback — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn User feedback within Beginner Milestone: Deployed Interactive MVP. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Beginner review — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Beginner review within Beginner Milestone: Deployed Interactive MVP. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 6 Hands-On Lab",
+        "instructions": "Share your live URL with 2 testers and log feedback.",
+        "tool": "Lovable (Free Tier)"
+      },
+      "assignment": {
+        "title": "Week 6 Assignment: Beginner Milestone: Deployed Interactive MVP",
+        "instructions": "Submit your deployed Beginner Interactive MVP + feedback log.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 42,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "building-with-ai-tools-w6-q1",
+          "prompt": "Which topic is a primary focus of Week 6 (Beginner Milestone: Deployed Interactive MVP)?",
+          "options": [
+            "Live preview link",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Live preview link is a foundational concept introduced in Week 6."
+        },
+        {
+          "id": "building-with-ai-tools-w6-q2",
+          "prompt": "What is the recommended practice approach for Mobile testing?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "building-with-ai-tools-w6-q3",
+          "prompt": "Why is User feedback important in real-world Building with AI Tools projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "User feedback directly improves real-world output quality."
+        },
+        {
+          "id": "building-with-ai-tools-w6-q4",
+          "prompt": "Before submitting your Week 6 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "building-with-ai-tools-w6-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Lovable (Free Tier)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Lovable (Free Tier)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Live preview link",
+          "definition": "Core Week 6 concept in Building with AI Tools applied during Beginner Milestone: Deployed Interactive MVP."
+        },
+        {
+          "term": "Mobile testing",
+          "definition": "Core Week 6 concept in Building with AI Tools applied during Beginner Milestone: Deployed Interactive MVP."
+        },
+        {
+          "term": "User feedback",
+          "definition": "Core Week 6 concept in Building with AI Tools applied during Beginner Milestone: Deployed Interactive MVP."
+        },
+        {
+          "term": "Beginner review",
+          "definition": "Core Week 6 concept in Building with AI Tools applied during Beginner Milestone: Deployed Interactive MVP."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Vercel Quickstart",
+          "url": "https://vercel.com/docs"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 7,
+      "level": "INTERMEDIATE",
+      "title": "Connecting a Real Database (Supabase / Postgres)",
+      "summary": "Week 7 of Building with AI Tools focuses on Tables & relationships, CRUD operations, Environment variables, Persisting user data, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Tables & relationships and CRUD operations.",
+        "Apply Environment variables in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Tables & relationships",
+        "CRUD operations",
+        "Environment variables",
+        "Persisting user data"
+      ],
+      "lessons": [
+        {
+          "title": "Tables & relationships — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Tables & relationships within Connecting a Real Database (Supabase / Postgres). Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "CRUD operations — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn CRUD operations within Connecting a Real Database (Supabase / Postgres). Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Environment variables — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Environment variables within Connecting a Real Database (Supabase / Postgres). Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Persisting user data — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Persisting user data within Connecting a Real Database (Supabase / Postgres). Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 7 Hands-On Lab",
+        "instructions": "Wire a Supabase table to save and list booking records.",
+        "tool": "Lovable (Free Tier)"
+      },
+      "assignment": {
+        "title": "Week 7 Assignment: Connecting a Real Database (Supabase / Postgres)",
+        "instructions": "Upgrade your MVP from mock data to live database persistence.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 49,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "building-with-ai-tools-w7-q1",
+          "prompt": "Which topic is a primary focus of Week 7 (Connecting a Real Database (Supabase / Postgres))?",
+          "options": [
+            "Tables & relationships",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Tables & relationships is a foundational concept introduced in Week 7."
+        },
+        {
+          "id": "building-with-ai-tools-w7-q2",
+          "prompt": "What is the recommended practice approach for CRUD operations?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "building-with-ai-tools-w7-q3",
+          "prompt": "Why is Environment variables important in real-world Building with AI Tools projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Environment variables directly improves real-world output quality."
+        },
+        {
+          "id": "building-with-ai-tools-w7-q4",
+          "prompt": "Before submitting your Week 7 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "building-with-ai-tools-w7-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Lovable (Free Tier)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Lovable (Free Tier)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Tables & relationships",
+          "definition": "Core Week 7 concept in Building with AI Tools applied during Connecting a Real Database (Supabase / Postgres)."
+        },
+        {
+          "term": "CRUD operations",
+          "definition": "Core Week 7 concept in Building with AI Tools applied during Connecting a Real Database (Supabase / Postgres)."
+        },
+        {
+          "term": "Environment variables",
+          "definition": "Core Week 7 concept in Building with AI Tools applied during Connecting a Real Database (Supabase / Postgres)."
+        },
+        {
+          "term": "Persisting user data",
+          "definition": "Core Week 7 concept in Building with AI Tools applied during Connecting a Real Database (Supabase / Postgres)."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Supabase Quickstart",
+          "url": "https://supabase.com/docs"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 8,
+      "level": "INTERMEDIATE",
+      "title": "Authentication, Roles & Row-Level Security (RLS)",
+      "summary": "Week 8 of Building with AI Tools focuses on Email/password auth, Protected routes, Why RLS matters, Preventing data leaks, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Email/password auth and Protected routes.",
+        "Apply Why RLS matters in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Email/password auth",
+        "Protected routes",
+        "Why RLS matters",
+        "Preventing data leaks"
+      ],
+      "lessons": [
+        {
+          "title": "Email/password auth — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Email/password auth within Authentication, Roles & Row-Level Security (RLS). Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Protected routes — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Protected routes within Authentication, Roles & Row-Level Security (RLS). Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Why RLS matters — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Why RLS matters within Authentication, Roles & Row-Level Security (RLS). Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Preventing data leaks — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Preventing data leaks within Authentication, Roles & Row-Level Security (RLS). Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 8 Hands-On Lab",
+        "instructions": "Enable Row-Level Security so users only read their own rows.",
+        "tool": "Lovable (Free Tier)"
+      },
+      "assignment": {
+        "title": "Week 8 Assignment: Authentication, Roles & Row-Level Security (RLS)",
+        "instructions": "Audit and verify RLS policies across all tables in your app.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 56,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "building-with-ai-tools-w8-q1",
+          "prompt": "Which topic is a primary focus of Week 8 (Authentication, Roles & Row-Level Security (RLS))?",
+          "options": [
+            "Email/password auth",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Email/password auth is a foundational concept introduced in Week 8."
+        },
+        {
+          "id": "building-with-ai-tools-w8-q2",
+          "prompt": "What is the recommended practice approach for Protected routes?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "building-with-ai-tools-w8-q3",
+          "prompt": "Why is Why RLS matters important in real-world Building with AI Tools projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Why RLS matters directly improves real-world output quality."
+        },
+        {
+          "id": "building-with-ai-tools-w8-q4",
+          "prompt": "Before submitting your Week 8 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "building-with-ai-tools-w8-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Lovable (Free Tier)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Lovable (Free Tier)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Email/password auth",
+          "definition": "Core Week 8 concept in Building with AI Tools applied during Authentication, Roles & Row-Level Security (RLS)."
+        },
+        {
+          "term": "Protected routes",
+          "definition": "Core Week 8 concept in Building with AI Tools applied during Authentication, Roles & Row-Level Security (RLS)."
+        },
+        {
+          "term": "Why RLS matters",
+          "definition": "Core Week 8 concept in Building with AI Tools applied during Authentication, Roles & Row-Level Security (RLS)."
+        },
+        {
+          "term": "Preventing data leaks",
+          "definition": "Core Week 8 concept in Building with AI Tools applied during Authentication, Roles & Row-Level Security (RLS)."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Supabase Row Level Security",
+          "url": "https://supabase.com/docs/guides/database/postgres/row-level-security"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 9,
+      "level": "INTERMEDIATE",
+      "title": "Integrating External APIs, Email & Payments",
+      "summary": "Week 9 of Building with AI Tools focuses on Webhooks & server functions, Transactional emails, Paystack checkout overview, Keeping secrets server-side, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Webhooks & server functions and Transactional emails.",
+        "Apply Paystack checkout overview in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Webhooks & server functions",
+        "Transactional emails",
+        "Paystack checkout overview",
+        "Keeping secrets server-side"
+      ],
+      "lessons": [
+        {
+          "title": "Webhooks & server functions — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Webhooks & server functions within Integrating External APIs, Email & Payments. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Transactional emails — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Transactional emails within Integrating External APIs, Email & Payments. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Paystack checkout overview — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Paystack checkout overview within Integrating External APIs, Email & Payments. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Keeping secrets server-side — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Keeping secrets server-side within Integrating External APIs, Email & Payments. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 9 Hands-On Lab",
+        "instructions": "Add a server-side edge function calling an external API safely.",
+        "tool": "Lovable (Free Tier)"
+      },
+      "assignment": {
+        "title": "Week 9 Assignment: Integrating External APIs, Email & Payments",
+        "instructions": "Implement an automated email notification or webhook test flow.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 63,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "building-with-ai-tools-w9-q1",
+          "prompt": "Which topic is a primary focus of Week 9 (Integrating External APIs, Email & Payments)?",
+          "options": [
+            "Webhooks & server functions",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Webhooks & server functions is a foundational concept introduced in Week 9."
+        },
+        {
+          "id": "building-with-ai-tools-w9-q2",
+          "prompt": "What is the recommended practice approach for Transactional emails?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "building-with-ai-tools-w9-q3",
+          "prompt": "Why is Paystack checkout overview important in real-world Building with AI Tools projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Paystack checkout overview directly improves real-world output quality."
+        },
+        {
+          "id": "building-with-ai-tools-w9-q4",
+          "prompt": "Before submitting your Week 9 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "building-with-ai-tools-w9-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Lovable (Free Tier)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Lovable (Free Tier)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Webhooks & server functions",
+          "definition": "Core Week 9 concept in Building with AI Tools applied during Integrating External APIs, Email & Payments."
+        },
+        {
+          "term": "Transactional emails",
+          "definition": "Core Week 9 concept in Building with AI Tools applied during Integrating External APIs, Email & Payments."
+        },
+        {
+          "term": "Paystack checkout overview",
+          "definition": "Core Week 9 concept in Building with AI Tools applied during Integrating External APIs, Email & Payments."
+        },
+        {
+          "term": "Keeping secrets server-side",
+          "definition": "Core Week 9 concept in Building with AI Tools applied during Integrating External APIs, Email & Payments."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Paystack Developer Docs",
+          "url": "https://paystack.com/docs/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 10,
+      "level": "INTERMEDIATE",
+      "title": "Automations & AI Features Inside Your App",
+      "summary": "Week 10 of Building with AI Tools focuses on Adding AI summarize/classify endpoints, Rate limiting API calls, Cost caps, Fallback UX, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Adding AI summarize/classify endpoints and Rate limiting API calls.",
+        "Apply Cost caps in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Adding AI summarize/classify endpoints",
+        "Rate limiting API calls",
+        "Cost caps",
+        "Fallback UX"
+      ],
+      "lessons": [
+        {
+          "title": "Adding AI summarize/classify endpoints — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Adding AI summarize/classify endpoints within Automations & AI Features Inside Your App. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Rate limiting API calls — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Rate limiting API calls within Automations & AI Features Inside Your App. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Cost caps — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Cost caps within Automations & AI Features Inside Your App. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Fallback UX — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Fallback UX within Automations & AI Features Inside Your App. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 10 Hands-On Lab",
+        "instructions": "Add one useful, rate-limited AI helper feature to your app.",
+        "tool": "Lovable (Free Tier)"
+      },
+      "assignment": {
+        "title": "Week 10 Assignment: Automations & AI Features Inside Your App",
+        "instructions": "Ship an AI-assisted feature with clear error fallback and validation.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 70,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "building-with-ai-tools-w10-q1",
+          "prompt": "Which topic is a primary focus of Week 10 (Automations & AI Features Inside Your App)?",
+          "options": [
+            "Adding AI summarize/classify endpoints",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Adding AI summarize/classify endpoints is a foundational concept introduced in Week 10."
+        },
+        {
+          "id": "building-with-ai-tools-w10-q2",
+          "prompt": "What is the recommended practice approach for Rate limiting API calls?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "building-with-ai-tools-w10-q3",
+          "prompt": "Why is Cost caps important in real-world Building with AI Tools projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Cost caps directly improves real-world output quality."
+        },
+        {
+          "id": "building-with-ai-tools-w10-q4",
+          "prompt": "Before submitting your Week 10 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "building-with-ai-tools-w10-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Lovable (Free Tier)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Lovable (Free Tier)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Adding AI summarize/classify endpoints",
+          "definition": "Core Week 10 concept in Building with AI Tools applied during Automations & AI Features Inside Your App."
+        },
+        {
+          "term": "Rate limiting API calls",
+          "definition": "Core Week 10 concept in Building with AI Tools applied during Automations & AI Features Inside Your App."
+        },
+        {
+          "term": "Cost caps",
+          "definition": "Core Week 10 concept in Building with AI Tools applied during Automations & AI Features Inside Your App."
+        },
+        {
+          "term": "Fallback UX",
+          "definition": "Core Week 10 concept in Building with AI Tools applied during Automations & AI Features Inside Your App."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Gemini API Quickstart",
+          "url": "https://ai.google.dev/gemini-api/docs/quickstart"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 11,
+      "level": "INTERMEDIATE",
+      "title": "Security, Performance & QA Audit for AI Apps",
+      "summary": "Week 11 of Building with AI Tools focuses on Checking exposed API keys, Input sanitization, Mobile Lighthouse audit, Writing smoke tests, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Checking exposed API keys and Input sanitization.",
+        "Apply Mobile Lighthouse audit in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Checking exposed API keys",
+        "Input sanitization",
+        "Mobile Lighthouse audit",
+        "Writing smoke tests"
+      ],
+      "lessons": [
+        {
+          "title": "Checking exposed API keys — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Checking exposed API keys within Security, Performance & QA Audit for AI Apps. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Input sanitization — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Input sanitization within Security, Performance & QA Audit for AI Apps. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Mobile Lighthouse audit — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Mobile Lighthouse audit within Security, Performance & QA Audit for AI Apps. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Writing smoke tests — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Writing smoke tests within Security, Performance & QA Audit for AI Apps. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 11 Hands-On Lab",
+        "instructions": "Run a 10-point security & mobile QA checklist on your project.",
+        "tool": "Lovable (Free Tier)"
+      },
+      "assignment": {
+        "title": "Week 11 Assignment: Security, Performance & QA Audit for AI Apps",
+        "instructions": "Fix all security/UX defects found and submit your QA report.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 77,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "building-with-ai-tools-w11-q1",
+          "prompt": "Which topic is a primary focus of Week 11 (Security, Performance & QA Audit for AI Apps)?",
+          "options": [
+            "Checking exposed API keys",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Checking exposed API keys is a foundational concept introduced in Week 11."
+        },
+        {
+          "id": "building-with-ai-tools-w11-q2",
+          "prompt": "What is the recommended practice approach for Input sanitization?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "building-with-ai-tools-w11-q3",
+          "prompt": "Why is Mobile Lighthouse audit important in real-world Building with AI Tools projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Mobile Lighthouse audit directly improves real-world output quality."
+        },
+        {
+          "id": "building-with-ai-tools-w11-q4",
+          "prompt": "Before submitting your Week 11 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "building-with-ai-tools-w11-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Lovable (Free Tier)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Lovable (Free Tier)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Checking exposed API keys",
+          "definition": "Core Week 11 concept in Building with AI Tools applied during Security, Performance & QA Audit for AI Apps."
+        },
+        {
+          "term": "Input sanitization",
+          "definition": "Core Week 11 concept in Building with AI Tools applied during Security, Performance & QA Audit for AI Apps."
+        },
+        {
+          "term": "Mobile Lighthouse audit",
+          "definition": "Core Week 11 concept in Building with AI Tools applied during Security, Performance & QA Audit for AI Apps."
+        },
+        {
+          "term": "Writing smoke tests",
+          "definition": "Core Week 11 concept in Building with AI Tools applied during Security, Performance & QA Audit for AI Apps."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "OWASP Top 10",
+          "url": "https://owasp.org/www-project-top-ten/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 12,
+      "level": "INTERMEDIATE",
+      "title": "Capstone Project: Launch Your Live Full-Stack App",
+      "summary": "Week 12 of Building with AI Tools focuses on Custom domain / Vercel deploy, Demo video / walkthrough, Portfolio README, Launch checklist, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Custom domain / Vercel deploy and Demo video / walkthrough.",
+        "Apply Portfolio README in a browser-based hands-on exercise.",
+        "Deliver a verified capstone project meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Custom domain / Vercel deploy",
+        "Demo video / walkthrough",
+        "Portfolio README",
+        "Launch checklist"
+      ],
+      "lessons": [
+        {
+          "title": "Custom domain / Vercel deploy — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Custom domain / Vercel deploy within Capstone Project: Launch Your Live Full-Stack App. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Demo video / walkthrough — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Demo video / walkthrough within Capstone Project: Launch Your Live Full-Stack App. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Portfolio README — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Portfolio README within Capstone Project: Launch Your Live Full-Stack App. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Launch checklist — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Launch checklist within Capstone Project: Launch Your Live Full-Stack App. Work through the step-by-step examples in Lovable (Free Tier), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 12 Hands-On Lab",
+        "instructions": "Verify end-to-end signup -> create -> read -> update -> delete live.",
+        "tool": "Lovable (Free Tier)"
+      },
+      "assignment": {
+        "title": "Capstone: Live Deployed Full-Stack Micro-SaaS / Business Web App",
+        "instructions": "Spec, build with Lovable/AI tools, connect to Supabase auth + database, run a security & mobile QA pass, and deploy a real working web app solving a local business or community problem.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 84,
+        "isCapstone": true,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "building-with-ai-tools-w12-q1",
+          "prompt": "Which topic is a primary focus of Week 12 (Capstone Project: Launch Your Live Full-Stack App)?",
+          "options": [
+            "Custom domain / Vercel deploy",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Custom domain / Vercel deploy is a foundational concept introduced in Week 12."
+        },
+        {
+          "id": "building-with-ai-tools-w12-q2",
+          "prompt": "What is the recommended practice approach for Demo video / walkthrough?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "building-with-ai-tools-w12-q3",
+          "prompt": "Why is Portfolio README important in real-world Building with AI Tools projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Portfolio README directly improves real-world output quality."
+        },
+        {
+          "id": "building-with-ai-tools-w12-q4",
+          "prompt": "Before submitting your Week 12 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "building-with-ai-tools-w12-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Lovable (Free Tier)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Lovable (Free Tier)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Custom domain / Vercel deploy",
+          "definition": "Core Week 12 concept in Building with AI Tools applied during Capstone Project: Launch Your Live Full-Stack App."
+        },
+        {
+          "term": "Demo video / walkthrough",
+          "definition": "Core Week 12 concept in Building with AI Tools applied during Capstone Project: Launch Your Live Full-Stack App."
+        },
+        {
+          "term": "Portfolio README",
+          "definition": "Core Week 12 concept in Building with AI Tools applied during Capstone Project: Launch Your Live Full-Stack App."
+        },
+        {
+          "term": "Launch checklist",
+          "definition": "Core Week 12 concept in Building with AI Tools applied during Capstone Project: Launch Your Live Full-Stack App."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Lovable Launch Guide",
+          "url": "https://docs.lovable.dev/"
+        }
+      ],
+      "isCapstone": true
+    }
+  ]
+}

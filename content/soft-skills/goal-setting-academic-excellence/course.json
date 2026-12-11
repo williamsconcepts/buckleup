@@ -1,0 +1,152 @@
+{
+  "slug": "goal-setting-academic-excellence",
+  "categorySlug": "soft-skills",
+  "title": "Goal Setting & Academic Excellence",
+  "subtitle": "Turn long-term ambitions into weekly study and execution plans.",
+  "overview": "A free 1-week course covering SMART goal decomposition, active recall, spaced repetition, and exam/project execution.",
+  "prerequisites": "Open to anyone—free, self-paced, and requires no prior background.",
+  "targetOutcomes": [
+    "Understand practical frameworks for goal setting & academic excellence.",
+    "Complete a structured personal reflection exercise you can reuse.",
+    "Apply curated free resources to sustain long-term growth."
+  ],
+  "toolsRequired": [
+    "Smartphone or Browser",
+    "Notebook / Google Docs"
+  ],
+  "type": "SOFT",
+  "durationWeeks": 1,
+  "beginnerPriceKobo": 0,
+  "intermediatePriceKobo": 0,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Goal Setting & Academic Excellence",
+      "summary": "A free 1-week course covering SMART goal decomposition, active recall, spaced repetition, and exam/project execution.",
+      "learningObjectives": [
+        "Apply outcome goals vs process goals in your weekly routine.",
+        "Apply active recall & spaced repetition in your weekly routine.",
+        "Apply deep study sessions & note synthesis in your weekly routine.",
+        "Apply overcoming exam & deadline anxiety in your weekly routine."
+      ],
+      "topics": [
+        "Outcome Goals vs Process Goals",
+        "Active Recall & Spaced Repetition",
+        "Deep Study Sessions & Note Synthesis",
+        "Overcoming Exam & Deadline Anxiety"
+      ],
+      "lessons": [
+        {
+          "title": "Outcome Goals vs Process Goals",
+          "type": "TEXT",
+          "content": "Pair ambitious targets with controllable daily actions you can execute every week. Curated external resource: MindTools — SMART Goals (https://www.mindtools.com/a4wo118/smart-goals).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Active Recall & Spaced Repetition",
+          "type": "TEXT",
+          "content": "Replace passive re-reading with self-testing and spaced review for 2x better retention. Curated external resource: Learning Scientists — Six Strategies (https://www.learningscientists.org/downloadable-materials).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Deep Study Sessions & Note Synthesis",
+          "type": "TEXT",
+          "content": "Use the Cornell method and Feynman technique to explain concepts in your own words. Curated external resource: Cornell Note-Taking System (https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Overcoming Exam & Deadline Anxiety",
+          "type": "TEXT",
+          "content": "Start projects early with 20-minute rough drafts and structured mock-test practice. Curated external resource: Coursera — Learning How to Learn (https://www.coursera.org/learn/learning-how-to-learn).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Write one 90-day academic or skill goal and break it down into 3 weekly milestones and a daily 45-minute study block.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "goal-setting-academic-excellence-w1-q1",
+          "prompt": "What is the core takeaway of \"Outcome Goals vs Process Goals\"?",
+          "options": [
+            "Pair ambitious targets with controllable daily actions you can execute every week.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "goal-setting-academic-excellence-w1-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "goal-setting-academic-excellence-w1-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MindTools — SMART Goals",
+          "url": "https://www.mindtools.com/a4wo118/smart-goals"
+        },
+        {
+          "title": "Learning Scientists — Six Strategies",
+          "url": "https://www.learningscientists.org/downloadable-materials"
+        },
+        {
+          "title": "Cornell Note-Taking System",
+          "url": "https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/"
+        },
+        {
+          "title": "Coursera — Learning How to Learn",
+          "url": "https://www.coursera.org/learn/learning-how-to-learn"
+        }
+      ],
+      "resources": [
+        {
+          "title": "MindTools — SMART Goals",
+          "type": "LINK",
+          "externalUrl": "https://www.mindtools.com/a4wo118/smart-goals"
+        },
+        {
+          "title": "Learning Scientists — Six Strategies",
+          "type": "LINK",
+          "externalUrl": "https://www.learningscientists.org/downloadable-materials"
+        },
+        {
+          "title": "Cornell Note-Taking System",
+          "type": "LINK",
+          "externalUrl": "https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/"
+        },
+        {
+          "title": "Coursera — Learning How to Learn",
+          "type": "LINK",
+          "externalUrl": "https://www.coursera.org/learn/learning-how-to-learn"
+        }
+      ],
+      "isCapstone": false
+    }
+  ]
+}

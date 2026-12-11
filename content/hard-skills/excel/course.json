@@ -1,0 +1,2040 @@
+{
+  "slug": "excel",
+  "categorySlug": "data-and-databases",
+  "title": "Excel",
+  "subtitle": "From core formulas and data cleaning to executive dashboards.",
+  "overview": "Build workplace-ready spreadsheet mastery using Excel for the Web or Google Sheets—covering formulas, lookups, PivotTables, data cleaning, financial modeling, and dashboards.",
+  "prerequisites": "Zero prior experience required. All exercises run in free browser-based tools on laptops or tablets.",
+  "targetOutcomes": [
+    "Build error-free formulas using IF, SUMIFS, COUNTIFS, XLOOKUP, and INDEX/MATCH.",
+    "Clean messy real-world datasets using text functions, deduplication, and data validation.",
+    "Summarize thousands of rows instantly with PivotTables, slicers, and charts.",
+    "Design an interactive executive KPI dashboard for business decision-making."
+  ],
+  "toolsRequired": [
+    "Microsoft Excel for the Web (Free)",
+    "Google Sheets (Browser/Tablet)"
+  ],
+  "type": "HARD",
+  "durationWeeks": 12,
+  "beginnerPriceKobo": 2500000,
+  "intermediatePriceKobo": 3500000,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Spreadsheet Foundations & Clean Formatting",
+      "summary": "Week 1 of Excel focuses on Workbooks & tables, Relative vs absolute ($A$1), Number & NGN currency formatting, Keyboard shortcuts, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Workbooks & tables and Relative vs absolute ($A$1).",
+        "Apply Number & NGN currency formatting in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Workbooks & tables",
+        "Relative vs absolute ($A$1)",
+        "Number & NGN currency formatting",
+        "Keyboard shortcuts"
+      ],
+      "lessons": [
+        {
+          "title": "Workbooks & tables — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Workbooks & tables within Spreadsheet Foundations & Clean Formatting. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": true
+        },
+        {
+          "title": "Relative vs absolute ($A$1) — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Relative vs absolute ($A$1) within Spreadsheet Foundations & Clean Formatting. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Number & NGN currency formatting — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Number & NGN currency formatting within Spreadsheet Foundations & Clean Formatting. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Keyboard shortcuts — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Keyboard shortcuts within Spreadsheet Foundations & Clean Formatting. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 1 Hands-On Lab",
+        "instructions": "Format a monthly household & SME budget cleanly.",
+        "tool": "Microsoft Excel for the Web (Free)"
+      },
+      "assignment": {
+        "title": "Week 1 Assignment: Spreadsheet Foundations & Clean Formatting",
+        "instructions": "Build a structured personal expense sheet with auto-totals.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 7,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "excel-w1-q1",
+          "prompt": "Which topic is a primary focus of Week 1 (Spreadsheet Foundations & Clean Formatting)?",
+          "options": [
+            "Workbooks & tables",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Workbooks & tables is a foundational concept introduced in Week 1."
+        },
+        {
+          "id": "excel-w1-q2",
+          "prompt": "What is the recommended practice approach for Relative vs absolute ($A$1)?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "excel-w1-q3",
+          "prompt": "Why is Number & NGN currency formatting important in real-world Excel projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Number & NGN currency formatting directly improves real-world output quality."
+        },
+        {
+          "id": "excel-w1-q4",
+          "prompt": "Before submitting your Week 1 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "excel-w1-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Microsoft Excel for the Web (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Microsoft Excel for the Web (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Workbooks & tables",
+          "definition": "Core Week 1 concept in Excel applied during Spreadsheet Foundations & Clean Formatting."
+        },
+        {
+          "term": "Relative vs absolute ($A$1)",
+          "definition": "Core Week 1 concept in Excel applied during Spreadsheet Foundations & Clean Formatting."
+        },
+        {
+          "term": "Number & NGN currency formatting",
+          "definition": "Core Week 1 concept in Excel applied during Spreadsheet Foundations & Clean Formatting."
+        },
+        {
+          "term": "Keyboard shortcuts",
+          "definition": "Core Week 1 concept in Excel applied during Spreadsheet Foundations & Clean Formatting."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Microsoft Excel Basics",
+          "url": "https://support.microsoft.com/en-us/excel"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Core Math, Stats & Logical Formulas",
+      "summary": "Week 2 of Excel focuses on SUM, AVERAGE, MIN, MAX, IF, AND, OR, Nested IF & IFS, IFERROR hygiene, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of SUM, AVERAGE, MIN, MAX and IF, AND, OR.",
+        "Apply Nested IF & IFS in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "SUM, AVERAGE, MIN, MAX",
+        "IF, AND, OR",
+        "Nested IF & IFS",
+        "IFERROR hygiene"
+      ],
+      "lessons": [
+        {
+          "title": "SUM, AVERAGE, MIN, MAX — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn SUM, AVERAGE, MIN, MAX within Core Math, Stats & Logical Formulas. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "IF, AND, OR — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn IF, AND, OR within Core Math, Stats & Logical Formulas. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Nested IF & IFS — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Nested IF & IFS within Core Math, Stats & Logical Formulas. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "IFERROR hygiene — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn IFERROR hygiene within Core Math, Stats & Logical Formulas. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 2 Hands-On Lab",
+        "instructions": "Build an automated student pass/fail & honours grader.",
+        "tool": "Microsoft Excel for the Web (Free)"
+      },
+      "assignment": {
+        "title": "Week 2 Assignment: Core Math, Stats & Logical Formulas",
+        "instructions": "Create a sales commission calculator with tiered bonuses.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 14,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "excel-w2-q1",
+          "prompt": "Which topic is a primary focus of Week 2 (Core Math, Stats & Logical Formulas)?",
+          "options": [
+            "SUM, AVERAGE, MIN, MAX",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "SUM, AVERAGE, MIN, MAX is a foundational concept introduced in Week 2."
+        },
+        {
+          "id": "excel-w2-q2",
+          "prompt": "What is the recommended practice approach for IF, AND, OR?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "excel-w2-q3",
+          "prompt": "Why is Nested IF & IFS important in real-world Excel projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Nested IF & IFS directly improves real-world output quality."
+        },
+        {
+          "id": "excel-w2-q4",
+          "prompt": "Before submitting your Week 2 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "excel-w2-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Microsoft Excel for the Web (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Microsoft Excel for the Web (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "SUM, AVERAGE, MIN, MAX",
+          "definition": "Core Week 2 concept in Excel applied during Core Math, Stats & Logical Formulas."
+        },
+        {
+          "term": "IF, AND, OR",
+          "definition": "Core Week 2 concept in Excel applied during Core Math, Stats & Logical Formulas."
+        },
+        {
+          "term": "Nested IF & IFS",
+          "definition": "Core Week 2 concept in Excel applied during Core Math, Stats & Logical Formulas."
+        },
+        {
+          "term": "IFERROR hygiene",
+          "definition": "Core Week 2 concept in Excel applied during Core Math, Stats & Logical Formulas."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Excel Functions Guide",
+          "url": "https://support.microsoft.com/en-us/office/excel-functions-by-category-5f91f4e9-7b42-46d2-9bd1-63f26486c0eb"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 3,
+      "level": "BEGINNER",
+      "title": "Conditional Aggregation: SUMIFS & COUNTIFS",
+      "summary": "Week 3 of Excel focuses on SUMIF vs SUMIFS, COUNTIFS & AVERAGEIFS, Wildcards, Date-range criteria, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of SUMIF vs SUMIFS and COUNTIFS & AVERAGEIFS.",
+        "Apply Wildcards in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "SUMIF vs SUMIFS",
+        "COUNTIFS & AVERAGEIFS",
+        "Wildcards",
+        "Date-range criteria"
+      ],
+      "lessons": [
+        {
+          "title": "SUMIF vs SUMIFS — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn SUMIF vs SUMIFS within Conditional Aggregation: SUMIFS & COUNTIFS. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "COUNTIFS & AVERAGEIFS — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn COUNTIFS & AVERAGEIFS within Conditional Aggregation: SUMIFS & COUNTIFS. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Wildcards — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Wildcards within Conditional Aggregation: SUMIFS & COUNTIFS. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Date-range criteria — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Date-range criteria within Conditional Aggregation: SUMIFS & COUNTIFS. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 3 Hands-On Lab",
+        "instructions": "Summarize sales by branch, product, and month.",
+        "tool": "Microsoft Excel for the Web (Free)"
+      },
+      "assignment": {
+        "title": "Week 3 Assignment: Conditional Aggregation: SUMIFS & COUNTIFS",
+        "instructions": "Build a regional revenue summary matrix without PivotTables.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 21,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "excel-w3-q1",
+          "prompt": "Which topic is a primary focus of Week 3 (Conditional Aggregation: SUMIFS & COUNTIFS)?",
+          "options": [
+            "SUMIF vs SUMIFS",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "SUMIF vs SUMIFS is a foundational concept introduced in Week 3."
+        },
+        {
+          "id": "excel-w3-q2",
+          "prompt": "What is the recommended practice approach for COUNTIFS & AVERAGEIFS?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "excel-w3-q3",
+          "prompt": "Why is Wildcards important in real-world Excel projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Wildcards directly improves real-world output quality."
+        },
+        {
+          "id": "excel-w3-q4",
+          "prompt": "Before submitting your Week 3 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "excel-w3-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Microsoft Excel for the Web (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Microsoft Excel for the Web (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "SUMIF vs SUMIFS",
+          "definition": "Core Week 3 concept in Excel applied during Conditional Aggregation: SUMIFS & COUNTIFS."
+        },
+        {
+          "term": "COUNTIFS & AVERAGEIFS",
+          "definition": "Core Week 3 concept in Excel applied during Conditional Aggregation: SUMIFS & COUNTIFS."
+        },
+        {
+          "term": "Wildcards",
+          "definition": "Core Week 3 concept in Excel applied during Conditional Aggregation: SUMIFS & COUNTIFS."
+        },
+        {
+          "term": "Date-range criteria",
+          "definition": "Core Week 3 concept in Excel applied during Conditional Aggregation: SUMIFS & COUNTIFS."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "SUMIFS Documentation",
+          "url": "https://support.microsoft.com/en-us/office/sumifs-function-c9e748f5-7ea7-455d-9406-611cebce642b"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 4,
+      "level": "BEGINNER",
+      "title": "Data Cleaning & Text/Date Functions",
+      "summary": "Week 4 of Excel focuses on TRIM, CLEAN, PROPER, TEXTSPLIT & LEFT/MID/RIGHT, DATE, EOMONTH, DATEDIF, Remove duplicates, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of TRIM, CLEAN, PROPER and TEXTSPLIT & LEFT/MID/RIGHT.",
+        "Apply DATE, EOMONTH, DATEDIF in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "TRIM, CLEAN, PROPER",
+        "TEXTSPLIT & LEFT/MID/RIGHT",
+        "DATE, EOMONTH, DATEDIF",
+        "Remove duplicates"
+      ],
+      "lessons": [
+        {
+          "title": "TRIM, CLEAN, PROPER — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn TRIM, CLEAN, PROPER within Data Cleaning & Text/Date Functions. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "TEXTSPLIT & LEFT/MID/RIGHT — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn TEXTSPLIT & LEFT/MID/RIGHT within Data Cleaning & Text/Date Functions. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "DATE, EOMONTH, DATEDIF — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn DATE, EOMONTH, DATEDIF within Data Cleaning & Text/Date Functions. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Remove duplicates — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Remove duplicates within Data Cleaning & Text/Date Functions. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 4 Hands-On Lab",
+        "instructions": "Standardize 200 messy customer names, dates, and phone numbers.",
+        "tool": "Microsoft Excel for the Web (Free)"
+      },
+      "assignment": {
+        "title": "Week 4 Assignment: Data Cleaning & Text/Date Functions",
+        "instructions": "Deliver a cleaned, audit-ready customer contact dataset.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 28,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "excel-w4-q1",
+          "prompt": "Which topic is a primary focus of Week 4 (Data Cleaning & Text/Date Functions)?",
+          "options": [
+            "TRIM, CLEAN, PROPER",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "TRIM, CLEAN, PROPER is a foundational concept introduced in Week 4."
+        },
+        {
+          "id": "excel-w4-q2",
+          "prompt": "What is the recommended practice approach for TEXTSPLIT & LEFT/MID/RIGHT?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "excel-w4-q3",
+          "prompt": "Why is DATE, EOMONTH, DATEDIF important in real-world Excel projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "DATE, EOMONTH, DATEDIF directly improves real-world output quality."
+        },
+        {
+          "id": "excel-w4-q4",
+          "prompt": "Before submitting your Week 4 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "excel-w4-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Microsoft Excel for the Web (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Microsoft Excel for the Web (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "TRIM, CLEAN, PROPER",
+          "definition": "Core Week 4 concept in Excel applied during Data Cleaning & Text/Date Functions."
+        },
+        {
+          "term": "TEXTSPLIT & LEFT/MID/RIGHT",
+          "definition": "Core Week 4 concept in Excel applied during Data Cleaning & Text/Date Functions."
+        },
+        {
+          "term": "DATE, EOMONTH, DATEDIF",
+          "definition": "Core Week 4 concept in Excel applied during Data Cleaning & Text/Date Functions."
+        },
+        {
+          "term": "Remove duplicates",
+          "definition": "Core Week 4 concept in Excel applied during Data Cleaning & Text/Date Functions."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Top Ten Ways to Clean Data",
+          "url": "https://support.microsoft.com/en-us/office/top-ten-ways-to-clean-your-data-2844b620-677c-47a7-ac3e-c2e157d1db19"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 5,
+      "level": "BEGINNER",
+      "title": "Lookup Mastery: XLOOKUP, VLOOKUP & INDEX/MATCH",
+      "summary": "Week 5 of Excel focuses on VLOOKUP limits, XLOOKUP exact & fallback, INDEX/MATCH, Two-way lookups, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of VLOOKUP limits and XLOOKUP exact & fallback.",
+        "Apply INDEX/MATCH in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "VLOOKUP limits",
+        "XLOOKUP exact & fallback",
+        "INDEX/MATCH",
+        "Two-way lookups"
+      ],
+      "lessons": [
+        {
+          "title": "VLOOKUP limits — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn VLOOKUP limits within Lookup Mastery: XLOOKUP, VLOOKUP & INDEX/MATCH. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "XLOOKUP exact & fallback — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn XLOOKUP exact & fallback within Lookup Mastery: XLOOKUP, VLOOKUP & INDEX/MATCH. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "INDEX/MATCH — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn INDEX/MATCH within Lookup Mastery: XLOOKUP, VLOOKUP & INDEX/MATCH. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Two-way lookups — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Two-way lookups within Lookup Mastery: XLOOKUP, VLOOKUP & INDEX/MATCH. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 5 Hands-On Lab",
+        "instructions": "Link an orders sheet to a product pricing master table.",
+        "tool": "Microsoft Excel for the Web (Free)"
+      },
+      "assignment": {
+        "title": "Week 5 Assignment: Lookup Mastery: XLOOKUP, VLOOKUP & INDEX/MATCH",
+        "instructions": "Build an automated invoice generator using XLOOKUP.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 35,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "excel-w5-q1",
+          "prompt": "Which topic is a primary focus of Week 5 (Lookup Mastery: XLOOKUP, VLOOKUP & INDEX/MATCH)?",
+          "options": [
+            "VLOOKUP limits",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "VLOOKUP limits is a foundational concept introduced in Week 5."
+        },
+        {
+          "id": "excel-w5-q2",
+          "prompt": "What is the recommended practice approach for XLOOKUP exact & fallback?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "excel-w5-q3",
+          "prompt": "Why is INDEX/MATCH important in real-world Excel projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "INDEX/MATCH directly improves real-world output quality."
+        },
+        {
+          "id": "excel-w5-q4",
+          "prompt": "Before submitting your Week 5 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "excel-w5-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Microsoft Excel for the Web (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Microsoft Excel for the Web (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "VLOOKUP limits",
+          "definition": "Core Week 5 concept in Excel applied during Lookup Mastery: XLOOKUP, VLOOKUP & INDEX/MATCH."
+        },
+        {
+          "term": "XLOOKUP exact & fallback",
+          "definition": "Core Week 5 concept in Excel applied during Lookup Mastery: XLOOKUP, VLOOKUP & INDEX/MATCH."
+        },
+        {
+          "term": "INDEX/MATCH",
+          "definition": "Core Week 5 concept in Excel applied during Lookup Mastery: XLOOKUP, VLOOKUP & INDEX/MATCH."
+        },
+        {
+          "term": "Two-way lookups",
+          "definition": "Core Week 5 concept in Excel applied during Lookup Mastery: XLOOKUP, VLOOKUP & INDEX/MATCH."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "XLOOKUP Guide",
+          "url": "https://support.microsoft.com/en-us/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 6,
+      "level": "BEGINNER",
+      "title": "Beginner Milestone: Clean Business Workbook",
+      "summary": "Week 6 of Excel focuses on Structured Excel Tables, Data Validation dropdowns, Conditional formatting, Beginner review, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Structured Excel Tables and Data Validation dropdowns.",
+        "Apply Conditional formatting in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Structured Excel Tables",
+        "Data Validation dropdowns",
+        "Conditional formatting",
+        "Beginner review"
+      ],
+      "lessons": [
+        {
+          "title": "Structured Excel Tables — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Structured Excel Tables within Beginner Milestone: Clean Business Workbook. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Data Validation dropdowns — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Data Validation dropdowns within Beginner Milestone: Clean Business Workbook. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Conditional formatting — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Conditional formatting within Beginner Milestone: Clean Business Workbook. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Beginner review — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Beginner review within Beginner Milestone: Clean Business Workbook. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 6 Hands-On Lab",
+        "instructions": "Add dropdown validation and overdue highlighting.",
+        "tool": "Microsoft Excel for the Web (Free)"
+      },
+      "assignment": {
+        "title": "Week 6 Assignment: Beginner Milestone: Clean Business Workbook",
+        "instructions": "Submit your Beginner Inventory & Invoice Workbook.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 42,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "excel-w6-q1",
+          "prompt": "Which topic is a primary focus of Week 6 (Beginner Milestone: Clean Business Workbook)?",
+          "options": [
+            "Structured Excel Tables",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Structured Excel Tables is a foundational concept introduced in Week 6."
+        },
+        {
+          "id": "excel-w6-q2",
+          "prompt": "What is the recommended practice approach for Data Validation dropdowns?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "excel-w6-q3",
+          "prompt": "Why is Conditional formatting important in real-world Excel projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Conditional formatting directly improves real-world output quality."
+        },
+        {
+          "id": "excel-w6-q4",
+          "prompt": "Before submitting your Week 6 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "excel-w6-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Microsoft Excel for the Web (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Microsoft Excel for the Web (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Structured Excel Tables",
+          "definition": "Core Week 6 concept in Excel applied during Beginner Milestone: Clean Business Workbook."
+        },
+        {
+          "term": "Data Validation dropdowns",
+          "definition": "Core Week 6 concept in Excel applied during Beginner Milestone: Clean Business Workbook."
+        },
+        {
+          "term": "Conditional formatting",
+          "definition": "Core Week 6 concept in Excel applied during Beginner Milestone: Clean Business Workbook."
+        },
+        {
+          "term": "Beginner review",
+          "definition": "Core Week 6 concept in Excel applied during Beginner Milestone: Clean Business Workbook."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Overview of Excel Tables",
+          "url": "https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 7,
+      "level": "INTERMEDIATE",
+      "title": "PivotTables & Slicers for Rapid Analysis",
+      "summary": "Week 7 of Excel focuses on Creating PivotTables, Grouping dates & numbers, % of Grand Total, Slicers & timelines, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Creating PivotTables and Grouping dates & numbers.",
+        "Apply % of Grand Total in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Creating PivotTables",
+        "Grouping dates & numbers",
+        "% of Grand Total",
+        "Slicers & timelines"
+      ],
+      "lessons": [
+        {
+          "title": "Creating PivotTables — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Creating PivotTables within PivotTables & Slicers for Rapid Analysis. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Grouping dates & numbers — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Grouping dates & numbers within PivotTables & Slicers for Rapid Analysis. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "% of Grand Total — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn % of Grand Total within PivotTables & Slicers for Rapid Analysis. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Slicers & timelines — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Slicers & timelines within PivotTables & Slicers for Rapid Analysis. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 7 Hands-On Lab",
+        "instructions": "Analyze 1,500 sales rows across 4 dimensions in 10 minutes.",
+        "tool": "Microsoft Excel for the Web (Free)"
+      },
+      "assignment": {
+        "title": "Week 7 Assignment: PivotTables & Slicers for Rapid Analysis",
+        "instructions": "Build a multi-pivot performance pack with interactive slicers.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 49,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "excel-w7-q1",
+          "prompt": "Which topic is a primary focus of Week 7 (PivotTables & Slicers for Rapid Analysis)?",
+          "options": [
+            "Creating PivotTables",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Creating PivotTables is a foundational concept introduced in Week 7."
+        },
+        {
+          "id": "excel-w7-q2",
+          "prompt": "What is the recommended practice approach for Grouping dates & numbers?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "excel-w7-q3",
+          "prompt": "Why is % of Grand Total important in real-world Excel projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "% of Grand Total directly improves real-world output quality."
+        },
+        {
+          "id": "excel-w7-q4",
+          "prompt": "Before submitting your Week 7 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "excel-w7-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Microsoft Excel for the Web (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Microsoft Excel for the Web (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Creating PivotTables",
+          "definition": "Core Week 7 concept in Excel applied during PivotTables & Slicers for Rapid Analysis."
+        },
+        {
+          "term": "Grouping dates & numbers",
+          "definition": "Core Week 7 concept in Excel applied during PivotTables & Slicers for Rapid Analysis."
+        },
+        {
+          "term": "% of Grand Total",
+          "definition": "Core Week 7 concept in Excel applied during PivotTables & Slicers for Rapid Analysis."
+        },
+        {
+          "term": "Slicers & timelines",
+          "definition": "Core Week 7 concept in Excel applied during PivotTables & Slicers for Rapid Analysis."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Create a PivotTable",
+          "url": "https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 8,
+      "level": "INTERMEDIATE",
+      "title": "Business Charts & Visual Storytelling",
+      "summary": "Week 8 of Excel focuses on Choosing the right chart, Bar, line & combo charts, Removing chart junk, Accessible color palettes, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Choosing the right chart and Bar, line & combo charts.",
+        "Apply Removing chart junk in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Choosing the right chart",
+        "Bar, line & combo charts",
+        "Removing chart junk",
+        "Accessible color palettes"
+      ],
+      "lessons": [
+        {
+          "title": "Choosing the right chart — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Choosing the right chart within Business Charts & Visual Storytelling. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Bar, line & combo charts — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Bar, line & combo charts within Business Charts & Visual Storytelling. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Removing chart junk — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Removing chart junk within Business Charts & Visual Storytelling. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Accessible color palettes — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Accessible color palettes within Business Charts & Visual Storytelling. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 8 Hands-On Lab",
+        "instructions": "Redesign a cluttered 3D pie chart into a clear sorted bar chart.",
+        "tool": "Microsoft Excel for the Web (Free)"
+      },
+      "assignment": {
+        "title": "Week 8 Assignment: Business Charts & Visual Storytelling",
+        "instructions": "Create a 4-chart monthly performance visual pack.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 56,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "excel-w8-q1",
+          "prompt": "Which topic is a primary focus of Week 8 (Business Charts & Visual Storytelling)?",
+          "options": [
+            "Choosing the right chart",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Choosing the right chart is a foundational concept introduced in Week 8."
+        },
+        {
+          "id": "excel-w8-q2",
+          "prompt": "What is the recommended practice approach for Bar, line & combo charts?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "excel-w8-q3",
+          "prompt": "Why is Removing chart junk important in real-world Excel projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Removing chart junk directly improves real-world output quality."
+        },
+        {
+          "id": "excel-w8-q4",
+          "prompt": "Before submitting your Week 8 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "excel-w8-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Microsoft Excel for the Web (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Microsoft Excel for the Web (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Choosing the right chart",
+          "definition": "Core Week 8 concept in Excel applied during Business Charts & Visual Storytelling."
+        },
+        {
+          "term": "Bar, line & combo charts",
+          "definition": "Core Week 8 concept in Excel applied during Business Charts & Visual Storytelling."
+        },
+        {
+          "term": "Removing chart junk",
+          "definition": "Core Week 8 concept in Excel applied during Business Charts & Visual Storytelling."
+        },
+        {
+          "term": "Accessible color palettes",
+          "definition": "Core Week 8 concept in Excel applied during Business Charts & Visual Storytelling."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Storytelling with Data",
+          "url": "https://www.storytellingwithdata.com/chart-guide"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 9,
+      "level": "INTERMEDIATE",
+      "title": "Dynamic Arrays & Modern Excel Formulas",
+      "summary": "Week 9 of Excel focuses on FILTER, SORT, UNIQUE, Dynamic dropdowns, Spill ranges, Combining FILTER + SORT, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of FILTER, SORT, UNIQUE and Dynamic dropdowns.",
+        "Apply Spill ranges in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "FILTER, SORT, UNIQUE",
+        "Dynamic dropdowns",
+        "Spill ranges",
+        "Combining FILTER + SORT"
+      ],
+      "lessons": [
+        {
+          "title": "FILTER, SORT, UNIQUE — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn FILTER, SORT, UNIQUE within Dynamic Arrays & Modern Excel Formulas. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Dynamic dropdowns — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Dynamic dropdowns within Dynamic Arrays & Modern Excel Formulas. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Spill ranges — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Spill ranges within Dynamic Arrays & Modern Excel Formulas. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Combining FILTER + SORT — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Combining FILTER + SORT within Dynamic Arrays & Modern Excel Formulas. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 9 Hands-On Lab",
+        "instructions": "Build a live search box inside a worksheet using FILTER.",
+        "tool": "Microsoft Excel for the Web (Free)"
+      },
+      "assignment": {
+        "title": "Week 9 Assignment: Dynamic Arrays & Modern Excel Formulas",
+        "instructions": "Create a self-updating Top-10 Products report.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 63,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "excel-w9-q1",
+          "prompt": "Which topic is a primary focus of Week 9 (Dynamic Arrays & Modern Excel Formulas)?",
+          "options": [
+            "FILTER, SORT, UNIQUE",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "FILTER, SORT, UNIQUE is a foundational concept introduced in Week 9."
+        },
+        {
+          "id": "excel-w9-q2",
+          "prompt": "What is the recommended practice approach for Dynamic dropdowns?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "excel-w9-q3",
+          "prompt": "Why is Spill ranges important in real-world Excel projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Spill ranges directly improves real-world output quality."
+        },
+        {
+          "id": "excel-w9-q4",
+          "prompt": "Before submitting your Week 9 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "excel-w9-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Microsoft Excel for the Web (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Microsoft Excel for the Web (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "FILTER, SORT, UNIQUE",
+          "definition": "Core Week 9 concept in Excel applied during Dynamic Arrays & Modern Excel Formulas."
+        },
+        {
+          "term": "Dynamic dropdowns",
+          "definition": "Core Week 9 concept in Excel applied during Dynamic Arrays & Modern Excel Formulas."
+        },
+        {
+          "term": "Spill ranges",
+          "definition": "Core Week 9 concept in Excel applied during Dynamic Arrays & Modern Excel Formulas."
+        },
+        {
+          "term": "Combining FILTER + SORT",
+          "definition": "Core Week 9 concept in Excel applied during Dynamic Arrays & Modern Excel Formulas."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Dynamic Array Formulas",
+          "url": "https://support.microsoft.com/en-us/office/dynamic-array-formulas-and-spilled-array-behavior-205c6b06-03ba-4151-89a1-87a7eb36e531"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 10,
+      "level": "INTERMEDIATE",
+      "title": "Financial & Operational Modeling Basics",
+      "summary": "Week 10 of Excel focuses on 3-tab model structure (Inputs/Calc/Output), Sensitivity tables, PMT & NPV basics, Scenario toggles, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of 3-tab model structure (Inputs/Calc/Output) and Sensitivity tables.",
+        "Apply PMT & NPV basics in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "3-tab model structure (Inputs/Calc/Output)",
+        "Sensitivity tables",
+        "PMT & NPV basics",
+        "Scenario toggles"
+      ],
+      "lessons": [
+        {
+          "title": "3-tab model structure (Inputs/Calc/Output) — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn 3-tab model structure (Inputs/Calc/Output) within Financial & Operational Modeling Basics. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Sensitivity tables — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Sensitivity tables within Financial & Operational Modeling Basics. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "PMT & NPV basics — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn PMT & NPV basics within Financial & Operational Modeling Basics. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Scenario toggles — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Scenario toggles within Financial & Operational Modeling Basics. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 10 Hands-On Lab",
+        "instructions": "Build a 12-month cash-flow forecast for a small shop.",
+        "tool": "Microsoft Excel for the Web (Free)"
+      },
+      "assignment": {
+        "title": "Week 10 Assignment: Financial & Operational Modeling Basics",
+        "instructions": "Submit a Best/Base/Worst-case business profitability model.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 70,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "excel-w10-q1",
+          "prompt": "Which topic is a primary focus of Week 10 (Financial & Operational Modeling Basics)?",
+          "options": [
+            "3-tab model structure (Inputs/Calc/Output)",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "3-tab model structure (Inputs/Calc/Output) is a foundational concept introduced in Week 10."
+        },
+        {
+          "id": "excel-w10-q2",
+          "prompt": "What is the recommended practice approach for Sensitivity tables?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "excel-w10-q3",
+          "prompt": "Why is PMT & NPV basics important in real-world Excel projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "PMT & NPV basics directly improves real-world output quality."
+        },
+        {
+          "id": "excel-w10-q4",
+          "prompt": "Before submitting your Week 10 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "excel-w10-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Microsoft Excel for the Web (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Microsoft Excel for the Web (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "3-tab model structure (Inputs/Calc/Output)",
+          "definition": "Core Week 10 concept in Excel applied during Financial & Operational Modeling Basics."
+        },
+        {
+          "term": "Sensitivity tables",
+          "definition": "Core Week 10 concept in Excel applied during Financial & Operational Modeling Basics."
+        },
+        {
+          "term": "PMT & NPV basics",
+          "definition": "Core Week 10 concept in Excel applied during Financial & Operational Modeling Basics."
+        },
+        {
+          "term": "Scenario toggles",
+          "definition": "Core Week 10 concept in Excel applied during Financial & Operational Modeling Basics."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Corporate Finance Institute Excel",
+          "url": "https://corporatefinanceinstitute.com/resources/excel/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 11,
+      "level": "INTERMEDIATE",
+      "title": "Power Query / Automated Data Workflows",
+      "summary": "Week 11 of Excel focuses on Importing CSVs cleanly, Repeatable cleaning steps, Appending monthly files, Refreshable pipelines, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Importing CSVs cleanly and Repeatable cleaning steps.",
+        "Apply Appending monthly files in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Importing CSVs cleanly",
+        "Repeatable cleaning steps",
+        "Appending monthly files",
+        "Refreshable pipelines"
+      ],
+      "lessons": [
+        {
+          "title": "Importing CSVs cleanly — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Importing CSVs cleanly within Power Query / Automated Data Workflows. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Repeatable cleaning steps — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Repeatable cleaning steps within Power Query / Automated Data Workflows. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Appending monthly files — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Appending monthly files within Power Query / Automated Data Workflows. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Refreshable pipelines — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Refreshable pipelines within Power Query / Automated Data Workflows. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 11 Hands-On Lab",
+        "instructions": "Automate cleaning of 3 monthly CSV exports.",
+        "tool": "Microsoft Excel for the Web (Free)"
+      },
+      "assignment": {
+        "title": "Week 11 Assignment: Power Query / Automated Data Workflows",
+        "instructions": "Document and deliver a repeatable data-cleaning workflow.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 77,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "excel-w11-q1",
+          "prompt": "Which topic is a primary focus of Week 11 (Power Query / Automated Data Workflows)?",
+          "options": [
+            "Importing CSVs cleanly",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Importing CSVs cleanly is a foundational concept introduced in Week 11."
+        },
+        {
+          "id": "excel-w11-q2",
+          "prompt": "What is the recommended practice approach for Repeatable cleaning steps?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "excel-w11-q3",
+          "prompt": "Why is Appending monthly files important in real-world Excel projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Appending monthly files directly improves real-world output quality."
+        },
+        {
+          "id": "excel-w11-q4",
+          "prompt": "Before submitting your Week 11 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "excel-w11-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Microsoft Excel for the Web (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Microsoft Excel for the Web (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Importing CSVs cleanly",
+          "definition": "Core Week 11 concept in Excel applied during Power Query / Automated Data Workflows."
+        },
+        {
+          "term": "Repeatable cleaning steps",
+          "definition": "Core Week 11 concept in Excel applied during Power Query / Automated Data Workflows."
+        },
+        {
+          "term": "Appending monthly files",
+          "definition": "Core Week 11 concept in Excel applied during Power Query / Automated Data Workflows."
+        },
+        {
+          "term": "Refreshable pipelines",
+          "definition": "Core Week 11 concept in Excel applied during Power Query / Automated Data Workflows."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "About Power Query",
+          "url": "https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 12,
+      "level": "INTERMEDIATE",
+      "title": "Capstone Project: Executive Business Dashboard",
+      "summary": "Week 12 of Excel focuses on Dashboard layout grid, KPI cards & sparklines, Executive memo, QA audit, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Dashboard layout grid and KPI cards & sparklines.",
+        "Apply Executive memo in a browser-based hands-on exercise.",
+        "Deliver a verified capstone project meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Dashboard layout grid",
+        "KPI cards & sparklines",
+        "Executive memo",
+        "QA audit"
+      ],
+      "lessons": [
+        {
+          "title": "Dashboard layout grid — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Dashboard layout grid within Capstone Project: Executive Business Dashboard. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "KPI cards & sparklines — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn KPI cards & sparklines within Capstone Project: Executive Business Dashboard. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Executive memo — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Executive memo within Capstone Project: Executive Business Dashboard. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "QA audit — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn QA audit within Capstone Project: Executive Business Dashboard. Work through the step-by-step examples in Microsoft Excel for the Web (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 12 Hands-On Lab",
+        "instructions": "Peer-audit every formula for zero #REF! or #N/A errors.",
+        "tool": "Microsoft Excel for the Web (Free)"
+      },
+      "assignment": {
+        "title": "Capstone: Interactive SME Sales, Inventory & Cash-Flow Dashboard",
+        "instructions": "Clean a 2,000-row messy sales export, build a normalized lookup model, construct 4 PivotTables with slicers, and present a 1-page executive dashboard with written insights.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 84,
+        "isCapstone": true,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "excel-w12-q1",
+          "prompt": "Which topic is a primary focus of Week 12 (Capstone Project: Executive Business Dashboard)?",
+          "options": [
+            "Dashboard layout grid",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Dashboard layout grid is a foundational concept introduced in Week 12."
+        },
+        {
+          "id": "excel-w12-q2",
+          "prompt": "What is the recommended practice approach for KPI cards & sparklines?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "excel-w12-q3",
+          "prompt": "Why is Executive memo important in real-world Excel projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Executive memo directly improves real-world output quality."
+        },
+        {
+          "id": "excel-w12-q4",
+          "prompt": "Before submitting your Week 12 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "excel-w12-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Microsoft Excel for the Web (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Microsoft Excel for the Web (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Dashboard layout grid",
+          "definition": "Core Week 12 concept in Excel applied during Capstone Project: Executive Business Dashboard."
+        },
+        {
+          "term": "KPI cards & sparklines",
+          "definition": "Core Week 12 concept in Excel applied during Capstone Project: Executive Business Dashboard."
+        },
+        {
+          "term": "Executive memo",
+          "definition": "Core Week 12 concept in Excel applied during Capstone Project: Executive Business Dashboard."
+        },
+        {
+          "term": "QA audit",
+          "definition": "Core Week 12 concept in Excel applied during Capstone Project: Executive Business Dashboard."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Excel Dashboard Design",
+          "url": "https://support.microsoft.com/en-us/excel"
+        }
+      ],
+      "isCapstone": true
+    }
+  ]
+}

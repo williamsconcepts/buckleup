@@ -1,0 +1,209 @@
+{
+  "slug": "career-planning",
+  "categorySlug": "soft-skills",
+  "title": "Career Planning",
+  "subtitle": "Map your target role, skill gaps, and 90-day job search strategy.",
+  "overview": "A free 2-week self-paced guide to researching career paths, auditing job descriptions, building proof of work, and preparing for interviews.",
+  "prerequisites": "Open to anyone—free, self-paced, and requires no prior background.",
+  "targetOutcomes": [
+    "Understand practical frameworks for career planning.",
+    "Complete a structured personal reflection exercise you can reuse.",
+    "Apply curated free resources to sustain long-term growth."
+  ],
+  "toolsRequired": [
+    "Smartphone or Browser",
+    "Notebook / Google Docs"
+  ],
+  "type": "SOFT",
+  "durationWeeks": 2,
+  "beginnerPriceKobo": 0,
+  "intermediatePriceKobo": 0,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Career Planning — Part 1",
+      "summary": "A free 2-week self-paced guide to researching career paths, auditing job descriptions, building proof of work, and preparing for interviews.",
+      "learningObjectives": [
+        "Apply researching roles & market demand in your weekly routine.",
+        "Apply skill-gap analysis & 90-day plan in your weekly routine."
+      ],
+      "topics": [
+        "Researching Roles & Market Demand",
+        "Skill-Gap Analysis & 90-Day Plan"
+      ],
+      "lessons": [
+        {
+          "title": "Researching Roles & Market Demand",
+          "type": "TEXT",
+          "content": "Use real job postings to identify what employers in Nigeria and remote teams actually pay for. Curated external resource: roadmap.sh — Tech Career Roadmaps (https://roadmap.sh/).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Skill-Gap Analysis & 90-Day Plan",
+          "type": "TEXT",
+          "content": "Prioritize high-leverage skills and pair each with a tangible portfolio project. Curated external resource: Indeed Career Guide — Career Planning (https://www.indeed.com/career-advice/career-development/career-planning).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Pick 3 real job descriptions for your target role, list the 5 most repeated skills, and map which Buckle Up courses close each gap.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "career-planning-w1-q1",
+          "prompt": "What is the core takeaway of \"Researching Roles & Market Demand\"?",
+          "options": [
+            "Use real job postings to identify what employers in Nigeria and remote teams actually pay for.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "career-planning-w1-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "career-planning-w1-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "roadmap.sh — Tech Career Roadmaps",
+          "url": "https://roadmap.sh/"
+        },
+        {
+          "title": "Indeed Career Guide — Career Planning",
+          "url": "https://www.indeed.com/career-advice/career-development/career-planning"
+        }
+      ],
+      "resources": [
+        {
+          "title": "roadmap.sh — Tech Career Roadmaps",
+          "type": "LINK",
+          "externalUrl": "https://roadmap.sh/"
+        },
+        {
+          "title": "Indeed Career Guide — Career Planning",
+          "type": "LINK",
+          "externalUrl": "https://www.indeed.com/career-advice/career-development/career-planning"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Career Planning — Part 2",
+      "summary": "A free 2-week self-paced guide to researching career paths, auditing job descriptions, building proof of work, and preparing for interviews.",
+      "learningObjectives": [
+        "Apply informational interviews & mentorship in your weekly routine.",
+        "Apply interview preparation with the star method in your weekly routine."
+      ],
+      "topics": [
+        "Informational Interviews & Mentorship",
+        "Interview Preparation with the STAR Method"
+      ],
+      "lessons": [
+        {
+          "title": "Informational Interviews & Mentorship",
+          "type": "TEXT",
+          "content": "Reach out respectfully to practitioners with specific, brief questions. Curated external resource: Harvard Business Review — Networking (https://hbr.org/topic/subject/networking).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Interview Preparation with the STAR Method",
+          "type": "TEXT",
+          "content": "Structure clear, concise stories covering Situation, Task, Action, and measurable Result. Curated external resource: MIT Career Services — STAR Method (https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Pick 3 real job descriptions for your target role, list the 5 most repeated skills, and map which Buckle Up courses close each gap.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "career-planning-w2-q1",
+          "prompt": "What is the core takeaway of \"Informational Interviews & Mentorship\"?",
+          "options": [
+            "Reach out respectfully to practitioners with specific, brief questions.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "career-planning-w2-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "career-planning-w2-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Harvard Business Review — Networking",
+          "url": "https://hbr.org/topic/subject/networking"
+        },
+        {
+          "title": "MIT Career Services — STAR Method",
+          "url": "https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Harvard Business Review — Networking",
+          "type": "LINK",
+          "externalUrl": "https://hbr.org/topic/subject/networking"
+        },
+        {
+          "title": "MIT Career Services — STAR Method",
+          "type": "LINK",
+          "externalUrl": "https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/"
+        }
+      ],
+      "isCapstone": false
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "slug": "personal-branding",
+  "categorySlug": "soft-skills",
+  "title": "Personal Branding",
+  "subtitle": "Build a clear LinkedIn profile, sharp CV, and proof-of-work portfolio.",
+  "overview": "A free 1-week course on positioning your skills credibly online—crafting an ATS-friendly CV, optimizing LinkedIn, and showcasing real projects.",
+  "prerequisites": "Open to anyone—free, self-paced, and requires no prior background.",
+  "targetOutcomes": [
+    "Understand practical frameworks for personal branding.",
+    "Complete a structured personal reflection exercise you can reuse.",
+    "Apply curated free resources to sustain long-term growth."
+  ],
+  "toolsRequired": [
+    "Smartphone or Browser",
+    "Notebook / Google Docs"
+  ],
+  "type": "SOFT",
+  "durationWeeks": 1,
+  "beginnerPriceKobo": 0,
+  "intermediatePriceKobo": 0,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Personal Branding",
+      "summary": "A free 1-week course on positioning your skills credibly online—crafting an ATS-friendly CV, optimizing LinkedIn, and showcasing real projects.",
+      "learningObjectives": [
+        "Apply proof of work over buzzwords in your weekly routine.",
+        "Apply writing a clean, ats-friendly 1-page cv in your weekly routine.",
+        "Apply optimizing your linkedin profile in your weekly routine."
+      ],
+      "topics": [
+        "Proof of Work Over Buzzwords",
+        "Writing a Clean, ATS-Friendly 1-Page CV",
+        "Optimizing Your LinkedIn Profile"
+      ],
+      "lessons": [
+        {
+          "title": "Proof of Work Over Buzzwords",
+          "type": "TEXT",
+          "content": "Replace vague claims ('hardworking team player') with concrete projects, metrics, and links. Curated external resource: GitHub — Building a Profile README (https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Writing a Clean, ATS-Friendly 1-Page CV",
+          "type": "TEXT",
+          "content": "Use action verbs, measurable outcomes, and clear hierarchy recruiters can scan in 15 seconds. Curated external resource: Harvard Career Services — Resume Guide (https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Optimizing Your LinkedIn Profile",
+          "type": "TEXT",
+          "content": "Write a searchable headline, clear summary, featured projects, and thoughtful weekly posts. Curated external resource: LinkedIn — Profile Best Practices (https://www.linkedin.com/help/linkedin).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Rewrite your LinkedIn headline and About section to clearly state who you help, what skills you apply, and link to 1 real project.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "personal-branding-w1-q1",
+          "prompt": "What is the core takeaway of \"Proof of Work Over Buzzwords\"?",
+          "options": [
+            "Replace vague claims ('hardworking team player') with concrete projects, metrics, and links.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "personal-branding-w1-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "personal-branding-w1-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "GitHub — Building a Profile README",
+          "url": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile"
+        },
+        {
+          "title": "Harvard Career Services — Resume Guide",
+          "url": "https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/"
+        },
+        {
+          "title": "LinkedIn — Profile Best Practices",
+          "url": "https://www.linkedin.com/help/linkedin"
+        }
+      ],
+      "resources": [
+        {
+          "title": "GitHub — Building a Profile README",
+          "type": "LINK",
+          "externalUrl": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile"
+        },
+        {
+          "title": "Harvard Career Services — Resume Guide",
+          "type": "LINK",
+          "externalUrl": "https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/"
+        },
+        {
+          "title": "LinkedIn — Profile Best Practices",
+          "type": "LINK",
+          "externalUrl": "https://www.linkedin.com/help/linkedin"
+        }
+      ],
+      "isCapstone": false
+    }
+  ]
+}

@@ -1,0 +1,2041 @@
+{
+  "slug": "cloud-computing",
+  "categorySlug": "cloud",
+  "title": "Cloud Computing (AWS & Azure Fundamentals)",
+  "subtitle": "Understand cloud architecture, compute, storage, networking, and security.",
+  "overview": "Build practical cloud fluency across AWS and Microsoft Azure from zero background—covering cloud economics, IAM security, virtual machines, object storage, serverless, and cost controls.",
+  "prerequisites": "Zero prior experience required. All exercises run in free browser-based tools on laptops or tablets.",
+  "targetOutcomes": [
+    "Explain IaaS, PaaS, SaaS, regions, availability zones, and the Shared Responsibility Model.",
+    "Design secure cloud identity policies using IAM least privilege, MFA, and roles.",
+    "Compare and select core AWS & Azure services for compute, storage, databases, and networking.",
+    "Architect a fault-tolerant, cost-estimated cloud web application diagram."
+  ],
+  "toolsRequired": [
+    "AWS Skill Builder / Free Tier",
+    "Microsoft Learn Azure Sandbox (Free)",
+    "Draw.io (Browser)"
+  ],
+  "type": "HARD",
+  "durationWeeks": 12,
+  "beginnerPriceKobo": 4000000,
+  "intermediatePriceKobo": 5000000,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Cloud Computing Fundamentals & Economics",
+      "summary": "Week 1 of Cloud Computing (AWS & Azure Fundamentals) focuses on On-prem vs Cloud, IaaS, PaaS, SaaS, CapEx vs OpEx, Regions & Availability Zones, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of On-prem vs Cloud and IaaS, PaaS, SaaS.",
+        "Apply CapEx vs OpEx in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "On-prem vs Cloud",
+        "IaaS, PaaS, SaaS",
+        "CapEx vs OpEx",
+        "Regions & Availability Zones"
+      ],
+      "lessons": [
+        {
+          "title": "On-prem vs Cloud — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn On-prem vs Cloud within Cloud Computing Fundamentals & Economics. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": true
+        },
+        {
+          "title": "IaaS, PaaS, SaaS — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn IaaS, PaaS, SaaS within Cloud Computing Fundamentals & Economics. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "CapEx vs OpEx — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn CapEx vs OpEx within Cloud Computing Fundamentals & Economics. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Regions & Availability Zones — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Regions & Availability Zones within Cloud Computing Fundamentals & Economics. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 1 Hands-On Lab",
+        "instructions": "Map 6 everyday apps to IaaS, PaaS, or SaaS.",
+        "tool": "AWS Skill Builder / Free Tier"
+      },
+      "assignment": {
+        "title": "Week 1 Assignment: Cloud Computing Fundamentals & Economics",
+        "instructions": "Write a 1-page cloud migration brief for a local SME.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 7,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "cloud-computing-w1-q1",
+          "prompt": "Which topic is a primary focus of Week 1 (Cloud Computing Fundamentals & Economics)?",
+          "options": [
+            "On-prem vs Cloud",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "On-prem vs Cloud is a foundational concept introduced in Week 1."
+        },
+        {
+          "id": "cloud-computing-w1-q2",
+          "prompt": "What is the recommended practice approach for IaaS, PaaS, SaaS?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "cloud-computing-w1-q3",
+          "prompt": "Why is CapEx vs OpEx important in real-world Cloud Computing (AWS & Azure Fundamentals) projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "CapEx vs OpEx directly improves real-world output quality."
+        },
+        {
+          "id": "cloud-computing-w1-q4",
+          "prompt": "Before submitting your Week 1 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "cloud-computing-w1-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "AWS Skill Builder / Free Tier",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like AWS Skill Builder / Free Tier."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "On-prem vs Cloud",
+          "definition": "Core Week 1 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Computing Fundamentals & Economics."
+        },
+        {
+          "term": "IaaS, PaaS, SaaS",
+          "definition": "Core Week 1 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Computing Fundamentals & Economics."
+        },
+        {
+          "term": "CapEx vs OpEx",
+          "definition": "Core Week 1 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Computing Fundamentals & Economics."
+        },
+        {
+          "term": "Regions & Availability Zones",
+          "definition": "Core Week 1 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Computing Fundamentals & Economics."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "AWS Cloud Concepts",
+          "url": "https://aws.amazon.com/what-is-cloud-computing/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Identity & Access Management (IAM & Entra ID)",
+      "summary": "Week 2 of Cloud Computing (AWS & Azure Fundamentals) focuses on Root account protection, Users, groups & roles, Least privilege policies, MFA enforcement, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Root account protection and Users, groups & roles.",
+        "Apply Least privilege policies in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Root account protection",
+        "Users, groups & roles",
+        "Least privilege policies",
+        "MFA enforcement"
+      ],
+      "lessons": [
+        {
+          "title": "Root account protection — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Root account protection within Identity & Access Management (IAM & Entra ID). Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Users, groups & roles — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Users, groups & roles within Identity & Access Management (IAM & Entra ID). Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Least privilege policies — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Least privilege policies within Identity & Access Management (IAM & Entra ID). Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "MFA enforcement — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn MFA enforcement within Identity & Access Management (IAM & Entra ID). Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 2 Hands-On Lab",
+        "instructions": "Draft a least-privilege JSON IAM policy for read-only S3 access.",
+        "tool": "AWS Skill Builder / Free Tier"
+      },
+      "assignment": {
+        "title": "Week 2 Assignment: Identity & Access Management (IAM & Entra ID)",
+        "instructions": "Design a role matrix for Student, Dev, and Admin cloud access.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 14,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "cloud-computing-w2-q1",
+          "prompt": "Which topic is a primary focus of Week 2 (Identity & Access Management (IAM & Entra ID))?",
+          "options": [
+            "Root account protection",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Root account protection is a foundational concept introduced in Week 2."
+        },
+        {
+          "id": "cloud-computing-w2-q2",
+          "prompt": "What is the recommended practice approach for Users, groups & roles?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "cloud-computing-w2-q3",
+          "prompt": "Why is Least privilege policies important in real-world Cloud Computing (AWS & Azure Fundamentals) projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Least privilege policies directly improves real-world output quality."
+        },
+        {
+          "id": "cloud-computing-w2-q4",
+          "prompt": "Before submitting your Week 2 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "cloud-computing-w2-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "AWS Skill Builder / Free Tier",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like AWS Skill Builder / Free Tier."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Root account protection",
+          "definition": "Core Week 2 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Identity & Access Management (IAM & Entra ID)."
+        },
+        {
+          "term": "Users, groups & roles",
+          "definition": "Core Week 2 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Identity & Access Management (IAM & Entra ID)."
+        },
+        {
+          "term": "Least privilege policies",
+          "definition": "Core Week 2 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Identity & Access Management (IAM & Entra ID)."
+        },
+        {
+          "term": "MFA enforcement",
+          "definition": "Core Week 2 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Identity & Access Management (IAM & Entra ID)."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "AWS IAM Best Practices",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 3,
+      "level": "BEGINNER",
+      "title": "Cloud Compute: VMs, Containers & Serverless",
+      "summary": "Week 3 of Cloud Computing (AWS & Azure Fundamentals) focuses on AWS EC2 & Azure VMs, Auto-scaling basics, Docker containers overview, Lambda & Azure Functions, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of AWS EC2 & Azure VMs and Auto-scaling basics.",
+        "Apply Docker containers overview in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "AWS EC2 & Azure VMs",
+        "Auto-scaling basics",
+        "Docker containers overview",
+        "Lambda & Azure Functions"
+      ],
+      "lessons": [
+        {
+          "title": "AWS EC2 & Azure VMs — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn AWS EC2 & Azure VMs within Cloud Compute: VMs, Containers & Serverless. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Auto-scaling basics — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Auto-scaling basics within Cloud Compute: VMs, Containers & Serverless. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Docker containers overview — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Docker containers overview within Cloud Compute: VMs, Containers & Serverless. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Lambda & Azure Functions — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Lambda & Azure Functions within Cloud Compute: VMs, Containers & Serverless. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 3 Hands-On Lab",
+        "instructions": "Compare cost and fit of VM vs Serverless for 3 workloads.",
+        "tool": "AWS Skill Builder / Free Tier"
+      },
+      "assignment": {
+        "title": "Week 3 Assignment: Cloud Compute: VMs, Containers & Serverless",
+        "instructions": "Recommend compute tiers for a startup LMS with traffic spikes.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 21,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "cloud-computing-w3-q1",
+          "prompt": "Which topic is a primary focus of Week 3 (Cloud Compute: VMs, Containers & Serverless)?",
+          "options": [
+            "AWS EC2 & Azure VMs",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "AWS EC2 & Azure VMs is a foundational concept introduced in Week 3."
+        },
+        {
+          "id": "cloud-computing-w3-q2",
+          "prompt": "What is the recommended practice approach for Auto-scaling basics?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "cloud-computing-w3-q3",
+          "prompt": "Why is Docker containers overview important in real-world Cloud Computing (AWS & Azure Fundamentals) projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Docker containers overview directly improves real-world output quality."
+        },
+        {
+          "id": "cloud-computing-w3-q4",
+          "prompt": "Before submitting your Week 3 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "cloud-computing-w3-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "AWS Skill Builder / Free Tier",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like AWS Skill Builder / Free Tier."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "AWS EC2 & Azure VMs",
+          "definition": "Core Week 3 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Compute: VMs, Containers & Serverless."
+        },
+        {
+          "term": "Auto-scaling basics",
+          "definition": "Core Week 3 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Compute: VMs, Containers & Serverless."
+        },
+        {
+          "term": "Docker containers overview",
+          "definition": "Core Week 3 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Compute: VMs, Containers & Serverless."
+        },
+        {
+          "term": "Lambda & Azure Functions",
+          "definition": "Core Week 3 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Compute: VMs, Containers & Serverless."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Microsoft Learn Azure Compute",
+          "url": "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 4,
+      "level": "BEGINNER",
+      "title": "Cloud Storage: Object, Block & File",
+      "summary": "Week 4 of Cloud Computing (AWS & Azure Fundamentals) focuses on S3 & Azure Blob Storage, Storage tiers & lifecycle rules, Private buckets & signed URLs, Encryption at rest, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of S3 & Azure Blob Storage and Storage tiers & lifecycle rules.",
+        "Apply Private buckets & signed URLs in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "S3 & Azure Blob Storage",
+        "Storage tiers & lifecycle rules",
+        "Private buckets & signed URLs",
+        "Encryption at rest"
+      ],
+      "lessons": [
+        {
+          "title": "S3 & Azure Blob Storage — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn S3 & Azure Blob Storage within Cloud Storage: Object, Block & File. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Storage tiers & lifecycle rules — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Storage tiers & lifecycle rules within Cloud Storage: Object, Block & File. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Private buckets & signed URLs — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Private buckets & signed URLs within Cloud Storage: Object, Block & File. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Encryption at rest — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Encryption at rest within Cloud Storage: Object, Block & File. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 4 Hands-On Lab",
+        "instructions": "Configure a private bucket lifecycle policy for archival PDFs.",
+        "tool": "AWS Skill Builder / Free Tier"
+      },
+      "assignment": {
+        "title": "Week 4 Assignment: Cloud Storage: Object, Block & File",
+        "instructions": "Design a secure media storage plan with cost tiers.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 28,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "cloud-computing-w4-q1",
+          "prompt": "Which topic is a primary focus of Week 4 (Cloud Storage: Object, Block & File)?",
+          "options": [
+            "S3 & Azure Blob Storage",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "S3 & Azure Blob Storage is a foundational concept introduced in Week 4."
+        },
+        {
+          "id": "cloud-computing-w4-q2",
+          "prompt": "What is the recommended practice approach for Storage tiers & lifecycle rules?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "cloud-computing-w4-q3",
+          "prompt": "Why is Private buckets & signed URLs important in real-world Cloud Computing (AWS & Azure Fundamentals) projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Private buckets & signed URLs directly improves real-world output quality."
+        },
+        {
+          "id": "cloud-computing-w4-q4",
+          "prompt": "Before submitting your Week 4 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "cloud-computing-w4-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "AWS Skill Builder / Free Tier",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like AWS Skill Builder / Free Tier."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "S3 & Azure Blob Storage",
+          "definition": "Core Week 4 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Storage: Object, Block & File."
+        },
+        {
+          "term": "Storage tiers & lifecycle rules",
+          "definition": "Core Week 4 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Storage: Object, Block & File."
+        },
+        {
+          "term": "Private buckets & signed URLs",
+          "definition": "Core Week 4 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Storage: Object, Block & File."
+        },
+        {
+          "term": "Encryption at rest",
+          "definition": "Core Week 4 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Storage: Object, Block & File."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "AWS S3 Documentation",
+          "url": "https://docs.aws.amazon.com/s3/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 5,
+      "level": "BEGINNER",
+      "title": "Cloud Networking Basics: VPC, Subnets & DNS",
+      "summary": "Week 5 of Cloud Computing (AWS & Azure Fundamentals) focuses on IP addresses & CIDR basics, Public vs private subnets, Security groups & firewalls, DNS & CDNs, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of IP addresses & CIDR basics and Public vs private subnets.",
+        "Apply Security groups & firewalls in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "IP addresses & CIDR basics",
+        "Public vs private subnets",
+        "Security groups & firewalls",
+        "DNS & CDNs"
+      ],
+      "lessons": [
+        {
+          "title": "IP addresses & CIDR basics — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn IP addresses & CIDR basics within Cloud Networking Basics: VPC, Subnets & DNS. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Public vs private subnets — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Public vs private subnets within Cloud Networking Basics: VPC, Subnets & DNS. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Security groups & firewalls — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Security groups & firewalls within Cloud Networking Basics: VPC, Subnets & DNS. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "DNS & CDNs — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn DNS & CDNs within Cloud Networking Basics: VPC, Subnets & DNS. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 5 Hands-On Lab",
+        "instructions": "Diagram a 2-subnet VPC separating web servers from databases.",
+        "tool": "AWS Skill Builder / Free Tier"
+      },
+      "assignment": {
+        "title": "Week 5 Assignment: Cloud Networking Basics: VPC, Subnets & DNS",
+        "instructions": "Submit a labeled VPC/VNet architecture diagram in Draw.io.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 35,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "cloud-computing-w5-q1",
+          "prompt": "Which topic is a primary focus of Week 5 (Cloud Networking Basics: VPC, Subnets & DNS)?",
+          "options": [
+            "IP addresses & CIDR basics",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "IP addresses & CIDR basics is a foundational concept introduced in Week 5."
+        },
+        {
+          "id": "cloud-computing-w5-q2",
+          "prompt": "What is the recommended practice approach for Public vs private subnets?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "cloud-computing-w5-q3",
+          "prompt": "Why is Security groups & firewalls important in real-world Cloud Computing (AWS & Azure Fundamentals) projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Security groups & firewalls directly improves real-world output quality."
+        },
+        {
+          "id": "cloud-computing-w5-q4",
+          "prompt": "Before submitting your Week 5 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "cloud-computing-w5-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "AWS Skill Builder / Free Tier",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like AWS Skill Builder / Free Tier."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "IP addresses & CIDR basics",
+          "definition": "Core Week 5 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Networking Basics: VPC, Subnets & DNS."
+        },
+        {
+          "term": "Public vs private subnets",
+          "definition": "Core Week 5 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Networking Basics: VPC, Subnets & DNS."
+        },
+        {
+          "term": "Security groups & firewalls",
+          "definition": "Core Week 5 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Networking Basics: VPC, Subnets & DNS."
+        },
+        {
+          "term": "DNS & CDNs",
+          "definition": "Core Week 5 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Networking Basics: VPC, Subnets & DNS."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "AWS VPC Overview",
+          "url": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 6,
+      "level": "BEGINNER",
+      "title": "Beginner Milestone: Cloud Service Mapping",
+      "summary": "Week 6 of Cloud Computing (AWS & Azure Fundamentals) focuses on AWS vs Azure service map, Shared Responsibility Model, Billing alerts, Beginner review, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of AWS vs Azure service map and Shared Responsibility Model.",
+        "Apply Billing alerts in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "AWS vs Azure service map",
+        "Shared Responsibility Model",
+        "Billing alerts",
+        "Beginner review"
+      ],
+      "lessons": [
+        {
+          "title": "AWS vs Azure service map — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn AWS vs Azure service map within Beginner Milestone: Cloud Service Mapping. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Shared Responsibility Model — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Shared Responsibility Model within Beginner Milestone: Cloud Service Mapping. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Billing alerts — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Billing alerts within Beginner Milestone: Cloud Service Mapping. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Beginner review — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Beginner review within Beginner Milestone: Cloud Service Mapping. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 6 Hands-On Lab",
+        "instructions": "Set up a zero-spend billing alert plan.",
+        "tool": "AWS Skill Builder / Free Tier"
+      },
+      "assignment": {
+        "title": "Week 6 Assignment: Beginner Milestone: Cloud Service Mapping",
+        "instructions": "Submit your AWS-to-Azure comparison & security checklist.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 42,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "cloud-computing-w6-q1",
+          "prompt": "Which topic is a primary focus of Week 6 (Beginner Milestone: Cloud Service Mapping)?",
+          "options": [
+            "AWS vs Azure service map",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "AWS vs Azure service map is a foundational concept introduced in Week 6."
+        },
+        {
+          "id": "cloud-computing-w6-q2",
+          "prompt": "What is the recommended practice approach for Shared Responsibility Model?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "cloud-computing-w6-q3",
+          "prompt": "Why is Billing alerts important in real-world Cloud Computing (AWS & Azure Fundamentals) projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Billing alerts directly improves real-world output quality."
+        },
+        {
+          "id": "cloud-computing-w6-q4",
+          "prompt": "Before submitting your Week 6 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "cloud-computing-w6-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "AWS Skill Builder / Free Tier",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like AWS Skill Builder / Free Tier."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "AWS vs Azure service map",
+          "definition": "Core Week 6 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Beginner Milestone: Cloud Service Mapping."
+        },
+        {
+          "term": "Shared Responsibility Model",
+          "definition": "Core Week 6 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Beginner Milestone: Cloud Service Mapping."
+        },
+        {
+          "term": "Billing alerts",
+          "definition": "Core Week 6 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Beginner Milestone: Cloud Service Mapping."
+        },
+        {
+          "term": "Beginner review",
+          "definition": "Core Week 6 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Beginner Milestone: Cloud Service Mapping."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Shared Responsibility Model",
+          "url": "https://aws.amazon.com/compliance/shared-responsibility-model/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 7,
+      "level": "INTERMEDIATE",
+      "title": "Managed Databases & Backups in the Cloud",
+      "summary": "Week 7 of Cloud Computing (AWS & Azure Fundamentals) focuses on RDS / Azure Database for PostgreSQL, Multi-AZ & read replicas, Automated backups & RPO/RTO, NoSQL vs Relational, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of RDS / Azure Database for PostgreSQL and Multi-AZ & read replicas.",
+        "Apply Automated backups & RPO/RTO in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "RDS / Azure Database for PostgreSQL",
+        "Multi-AZ & read replicas",
+        "Automated backups & RPO/RTO",
+        "NoSQL vs Relational"
+      ],
+      "lessons": [
+        {
+          "title": "RDS / Azure Database for PostgreSQL — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn RDS / Azure Database for PostgreSQL within Managed Databases & Backups in the Cloud. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Multi-AZ & read replicas — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Multi-AZ & read replicas within Managed Databases & Backups in the Cloud. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Automated backups & RPO/RTO — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Automated backups & RPO/RTO within Managed Databases & Backups in the Cloud. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "NoSQL vs Relational — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn NoSQL vs Relational within Managed Databases & Backups in the Cloud. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 7 Hands-On Lab",
+        "instructions": "Choose database tiers and backup windows for 3 apps.",
+        "tool": "AWS Skill Builder / Free Tier"
+      },
+      "assignment": {
+        "title": "Week 7 Assignment: Managed Databases & Backups in the Cloud",
+        "instructions": "Write a backup & disaster-recovery runbook (RPO/RTO).",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 49,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "cloud-computing-w7-q1",
+          "prompt": "Which topic is a primary focus of Week 7 (Managed Databases & Backups in the Cloud)?",
+          "options": [
+            "RDS / Azure Database for PostgreSQL",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "RDS / Azure Database for PostgreSQL is a foundational concept introduced in Week 7."
+        },
+        {
+          "id": "cloud-computing-w7-q2",
+          "prompt": "What is the recommended practice approach for Multi-AZ & read replicas?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "cloud-computing-w7-q3",
+          "prompt": "Why is Automated backups & RPO/RTO important in real-world Cloud Computing (AWS & Azure Fundamentals) projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Automated backups & RPO/RTO directly improves real-world output quality."
+        },
+        {
+          "id": "cloud-computing-w7-q4",
+          "prompt": "Before submitting your Week 7 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "cloud-computing-w7-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "AWS Skill Builder / Free Tier",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like AWS Skill Builder / Free Tier."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "RDS / Azure Database for PostgreSQL",
+          "definition": "Core Week 7 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Managed Databases & Backups in the Cloud."
+        },
+        {
+          "term": "Multi-AZ & read replicas",
+          "definition": "Core Week 7 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Managed Databases & Backups in the Cloud."
+        },
+        {
+          "term": "Automated backups & RPO/RTO",
+          "definition": "Core Week 7 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Managed Databases & Backups in the Cloud."
+        },
+        {
+          "term": "NoSQL vs Relational",
+          "definition": "Core Week 7 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Managed Databases & Backups in the Cloud."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "AWS RDS Docs",
+          "url": "https://docs.aws.amazon.com/rds/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 8,
+      "level": "INTERMEDIATE",
+      "title": "High Availability, Load Balancing & Caching",
+      "summary": "Week 8 of Cloud Computing (AWS & Azure Fundamentals) focuses on Application Load Balancers, Health checks, CDN edge caching (Cloudflare), Stateless app design, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Application Load Balancers and Health checks.",
+        "Apply CDN edge caching (Cloudflare) in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Application Load Balancers",
+        "Health checks",
+        "CDN edge caching (Cloudflare)",
+        "Stateless app design"
+      ],
+      "lessons": [
+        {
+          "title": "Application Load Balancers — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Application Load Balancers within High Availability, Load Balancing & Caching. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Health checks — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Health checks within High Availability, Load Balancing & Caching. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "CDN edge caching (Cloudflare) — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn CDN edge caching (Cloudflare) within High Availability, Load Balancing & Caching. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Stateless app design — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Stateless app design within High Availability, Load Balancing & Caching. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 8 Hands-On Lab",
+        "instructions": "Trace a user request from Lagos through CDN to origin.",
+        "tool": "AWS Skill Builder / Free Tier"
+      },
+      "assignment": {
+        "title": "Week 8 Assignment: High Availability, Load Balancing & Caching",
+        "instructions": "Add HA and CDN caching to your 3-tier architecture.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 56,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "cloud-computing-w8-q1",
+          "prompt": "Which topic is a primary focus of Week 8 (High Availability, Load Balancing & Caching)?",
+          "options": [
+            "Application Load Balancers",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Application Load Balancers is a foundational concept introduced in Week 8."
+        },
+        {
+          "id": "cloud-computing-w8-q2",
+          "prompt": "What is the recommended practice approach for Health checks?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "cloud-computing-w8-q3",
+          "prompt": "Why is CDN edge caching (Cloudflare) important in real-world Cloud Computing (AWS & Azure Fundamentals) projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "CDN edge caching (Cloudflare) directly improves real-world output quality."
+        },
+        {
+          "id": "cloud-computing-w8-q4",
+          "prompt": "Before submitting your Week 8 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "cloud-computing-w8-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "AWS Skill Builder / Free Tier",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like AWS Skill Builder / Free Tier."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Application Load Balancers",
+          "definition": "Core Week 8 concept in Cloud Computing (AWS & Azure Fundamentals) applied during High Availability, Load Balancing & Caching."
+        },
+        {
+          "term": "Health checks",
+          "definition": "Core Week 8 concept in Cloud Computing (AWS & Azure Fundamentals) applied during High Availability, Load Balancing & Caching."
+        },
+        {
+          "term": "CDN edge caching (Cloudflare)",
+          "definition": "Core Week 8 concept in Cloud Computing (AWS & Azure Fundamentals) applied during High Availability, Load Balancing & Caching."
+        },
+        {
+          "term": "Stateless app design",
+          "definition": "Core Week 8 concept in Cloud Computing (AWS & Azure Fundamentals) applied during High Availability, Load Balancing & Caching."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Cloudflare Learning Center",
+          "url": "https://www.cloudflare.com/learning/cdn/what-is-a-cdn/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 9,
+      "level": "INTERMEDIATE",
+      "title": "Cloud Security, Encryption & Compliance",
+      "summary": "Week 9 of Cloud Computing (AWS & Azure Fundamentals) focuses on TLS in transit & KMS at rest, Secrets Manager / Key Vault, WAF & DDoS protection, Audit trails (CloudTrail), with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of TLS in transit & KMS at rest and Secrets Manager / Key Vault.",
+        "Apply WAF & DDoS protection in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "TLS in transit & KMS at rest",
+        "Secrets Manager / Key Vault",
+        "WAF & DDoS protection",
+        "Audit trails (CloudTrail)"
+      ],
+      "lessons": [
+        {
+          "title": "TLS in transit & KMS at rest — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn TLS in transit & KMS at rest within Cloud Security, Encryption & Compliance. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Secrets Manager / Key Vault — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Secrets Manager / Key Vault within Cloud Security, Encryption & Compliance. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "WAF & DDoS protection — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn WAF & DDoS protection within Cloud Security, Encryption & Compliance. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Audit trails (CloudTrail) — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Audit trails (CloudTrail) within Cloud Security, Encryption & Compliance. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 9 Hands-On Lab",
+        "instructions": "Identify 5 misconfigurations in a sample cloud setup.",
+        "tool": "AWS Skill Builder / Free Tier"
+      },
+      "assignment": {
+        "title": "Week 9 Assignment: Cloud Security, Encryption & Compliance",
+        "instructions": "Produce a Cloud Security Hardening Checklist.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 63,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "cloud-computing-w9-q1",
+          "prompt": "Which topic is a primary focus of Week 9 (Cloud Security, Encryption & Compliance)?",
+          "options": [
+            "TLS in transit & KMS at rest",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "TLS in transit & KMS at rest is a foundational concept introduced in Week 9."
+        },
+        {
+          "id": "cloud-computing-w9-q2",
+          "prompt": "What is the recommended practice approach for Secrets Manager / Key Vault?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "cloud-computing-w9-q3",
+          "prompt": "Why is WAF & DDoS protection important in real-world Cloud Computing (AWS & Azure Fundamentals) projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "WAF & DDoS protection directly improves real-world output quality."
+        },
+        {
+          "id": "cloud-computing-w9-q4",
+          "prompt": "Before submitting your Week 9 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "cloud-computing-w9-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "AWS Skill Builder / Free Tier",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like AWS Skill Builder / Free Tier."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "TLS in transit & KMS at rest",
+          "definition": "Core Week 9 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Security, Encryption & Compliance."
+        },
+        {
+          "term": "Secrets Manager / Key Vault",
+          "definition": "Core Week 9 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Security, Encryption & Compliance."
+        },
+        {
+          "term": "WAF & DDoS protection",
+          "definition": "Core Week 9 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Security, Encryption & Compliance."
+        },
+        {
+          "term": "Audit trails (CloudTrail)",
+          "definition": "Core Week 9 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Cloud Security, Encryption & Compliance."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "AWS Well-Architected Security",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 10,
+      "level": "INTERMEDIATE",
+      "title": "Monitoring, Logging & Incident Response",
+      "summary": "Week 10 of Cloud Computing (AWS & Azure Fundamentals) focuses on CloudWatch / Azure Monitor, Metrics, logs & alarms, Uptime checks, Post-incident reviews, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of CloudWatch / Azure Monitor and Metrics, logs & alarms.",
+        "Apply Uptime checks in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "CloudWatch / Azure Monitor",
+        "Metrics, logs & alarms",
+        "Uptime checks",
+        "Post-incident reviews"
+      ],
+      "lessons": [
+        {
+          "title": "CloudWatch / Azure Monitor — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn CloudWatch / Azure Monitor within Monitoring, Logging & Incident Response. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Metrics, logs & alarms — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Metrics, logs & alarms within Monitoring, Logging & Incident Response. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Uptime checks — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Uptime checks within Monitoring, Logging & Incident Response. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Post-incident reviews — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Post-incident reviews within Monitoring, Logging & Incident Response. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 10 Hands-On Lab",
+        "instructions": "Define 5 actionable alerts (5xx rate, latency, CPU, disk, billing).",
+        "tool": "AWS Skill Builder / Free Tier"
+      },
+      "assignment": {
+        "title": "Week 10 Assignment: Monitoring, Logging & Incident Response",
+        "instructions": "Write a monitoring & alerting specification for a web LMS.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 70,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "cloud-computing-w10-q1",
+          "prompt": "Which topic is a primary focus of Week 10 (Monitoring, Logging & Incident Response)?",
+          "options": [
+            "CloudWatch / Azure Monitor",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "CloudWatch / Azure Monitor is a foundational concept introduced in Week 10."
+        },
+        {
+          "id": "cloud-computing-w10-q2",
+          "prompt": "What is the recommended practice approach for Metrics, logs & alarms?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "cloud-computing-w10-q3",
+          "prompt": "Why is Uptime checks important in real-world Cloud Computing (AWS & Azure Fundamentals) projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Uptime checks directly improves real-world output quality."
+        },
+        {
+          "id": "cloud-computing-w10-q4",
+          "prompt": "Before submitting your Week 10 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "cloud-computing-w10-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "AWS Skill Builder / Free Tier",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like AWS Skill Builder / Free Tier."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "CloudWatch / Azure Monitor",
+          "definition": "Core Week 10 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Monitoring, Logging & Incident Response."
+        },
+        {
+          "term": "Metrics, logs & alarms",
+          "definition": "Core Week 10 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Monitoring, Logging & Incident Response."
+        },
+        {
+          "term": "Uptime checks",
+          "definition": "Core Week 10 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Monitoring, Logging & Incident Response."
+        },
+        {
+          "term": "Post-incident reviews",
+          "definition": "Core Week 10 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Monitoring, Logging & Incident Response."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "AWS CloudWatch Docs",
+          "url": "https://docs.aws.amazon.com/cloudwatch/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 11,
+      "level": "INTERMEDIATE",
+      "title": "Infrastructure as Code & CI/CD Basics",
+      "summary": "Week 11 of Cloud Computing (AWS & Azure Fundamentals) focuses on Why manual clicks drift, Terraform / Bicep concepts, GitHub Actions pipelines, Staging vs Production, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Why manual clicks drift and Terraform / Bicep concepts.",
+        "Apply GitHub Actions pipelines in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Why manual clicks drift",
+        "Terraform / Bicep concepts",
+        "GitHub Actions pipelines",
+        "Staging vs Production"
+      ],
+      "lessons": [
+        {
+          "title": "Why manual clicks drift — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Why manual clicks drift within Infrastructure as Code & CI/CD Basics. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Terraform / Bicep concepts — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Terraform / Bicep concepts within Infrastructure as Code & CI/CD Basics. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "GitHub Actions pipelines — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn GitHub Actions pipelines within Infrastructure as Code & CI/CD Basics. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Staging vs Production — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Staging vs Production within Infrastructure as Code & CI/CD Basics. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 11 Hands-On Lab",
+        "instructions": "Read and annotate a sample Terraform S3 + Postgres config.",
+        "tool": "AWS Skill Builder / Free Tier"
+      },
+      "assignment": {
+        "title": "Week 11 Assignment: Infrastructure as Code & CI/CD Basics",
+        "instructions": "Design a CI/CD deployment pipeline diagram with rollback steps.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 77,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "cloud-computing-w11-q1",
+          "prompt": "Which topic is a primary focus of Week 11 (Infrastructure as Code & CI/CD Basics)?",
+          "options": [
+            "Why manual clicks drift",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Why manual clicks drift is a foundational concept introduced in Week 11."
+        },
+        {
+          "id": "cloud-computing-w11-q2",
+          "prompt": "What is the recommended practice approach for Terraform / Bicep concepts?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "cloud-computing-w11-q3",
+          "prompt": "Why is GitHub Actions pipelines important in real-world Cloud Computing (AWS & Azure Fundamentals) projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "GitHub Actions pipelines directly improves real-world output quality."
+        },
+        {
+          "id": "cloud-computing-w11-q4",
+          "prompt": "Before submitting your Week 11 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "cloud-computing-w11-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "AWS Skill Builder / Free Tier",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like AWS Skill Builder / Free Tier."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Why manual clicks drift",
+          "definition": "Core Week 11 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Infrastructure as Code & CI/CD Basics."
+        },
+        {
+          "term": "Terraform / Bicep concepts",
+          "definition": "Core Week 11 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Infrastructure as Code & CI/CD Basics."
+        },
+        {
+          "term": "GitHub Actions pipelines",
+          "definition": "Core Week 11 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Infrastructure as Code & CI/CD Basics."
+        },
+        {
+          "term": "Staging vs Production",
+          "definition": "Core Week 11 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Infrastructure as Code & CI/CD Basics."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Terraform Introduction",
+          "url": "https://developer.hashicorp.com/terraform/intro"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 12,
+      "level": "INTERMEDIATE",
+      "title": "Capstone Project: Production Architecture & Cost Plan",
+      "summary": "Week 12 of Cloud Computing (AWS & Azure Fundamentals) focuses on AWS/Azure Pricing Calculator, Architecture review, Security & HA sign-off, Presentation, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of AWS/Azure Pricing Calculator and Architecture review.",
+        "Apply Security & HA sign-off in a browser-based hands-on exercise.",
+        "Deliver a verified capstone project meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "AWS/Azure Pricing Calculator",
+        "Architecture review",
+        "Security & HA sign-off",
+        "Presentation"
+      ],
+      "lessons": [
+        {
+          "title": "AWS/Azure Pricing Calculator — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn AWS/Azure Pricing Calculator within Capstone Project: Production Architecture & Cost Plan. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Architecture review — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Architecture review within Capstone Project: Production Architecture & Cost Plan. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Security & HA sign-off — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Security & HA sign-off within Capstone Project: Production Architecture & Cost Plan. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Presentation — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Presentation within Capstone Project: Production Architecture & Cost Plan. Work through the step-by-step examples in AWS Skill Builder / Free Tier, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 12 Hands-On Lab",
+        "instructions": "Generate a monthly cost estimate in AWS Pricing Calculator.",
+        "tool": "AWS Skill Builder / Free Tier"
+      },
+      "assignment": {
+        "title": "Capstone: Production Cloud Architecture & Cost Blueprint (AWS / Azure)",
+        "instructions": "Design a highly available 3-tier web architecture for a Nigerian fintech/LMS app (networking, IAM, storage, managed Postgres, backups, monitoring) with a monthly pricing calculator estimate.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 84,
+        "isCapstone": true,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "cloud-computing-w12-q1",
+          "prompt": "Which topic is a primary focus of Week 12 (Capstone Project: Production Architecture & Cost Plan)?",
+          "options": [
+            "AWS/Azure Pricing Calculator",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "AWS/Azure Pricing Calculator is a foundational concept introduced in Week 12."
+        },
+        {
+          "id": "cloud-computing-w12-q2",
+          "prompt": "What is the recommended practice approach for Architecture review?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "cloud-computing-w12-q3",
+          "prompt": "Why is Security & HA sign-off important in real-world Cloud Computing (AWS & Azure Fundamentals) projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Security & HA sign-off directly improves real-world output quality."
+        },
+        {
+          "id": "cloud-computing-w12-q4",
+          "prompt": "Before submitting your Week 12 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "cloud-computing-w12-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "AWS Skill Builder / Free Tier",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like AWS Skill Builder / Free Tier."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "AWS/Azure Pricing Calculator",
+          "definition": "Core Week 12 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Capstone Project: Production Architecture & Cost Plan."
+        },
+        {
+          "term": "Architecture review",
+          "definition": "Core Week 12 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Capstone Project: Production Architecture & Cost Plan."
+        },
+        {
+          "term": "Security & HA sign-off",
+          "definition": "Core Week 12 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Capstone Project: Production Architecture & Cost Plan."
+        },
+        {
+          "term": "Presentation",
+          "definition": "Core Week 12 concept in Cloud Computing (AWS & Azure Fundamentals) applied during Capstone Project: Production Architecture & Cost Plan."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "AWS Pricing Calculator",
+          "url": "https://calculator.aws/"
+        }
+      ],
+      "isCapstone": true
+    }
+  ]
+}

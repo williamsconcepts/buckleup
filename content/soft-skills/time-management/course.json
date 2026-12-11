@@ -1,0 +1,134 @@
+{
+  "slug": "time-management",
+  "categorySlug": "soft-skills",
+  "title": "Time Management",
+  "subtitle": "Protect deep work and balance learning with work or school.",
+  "overview": "A free 1-week practical toolkit for prioritizing high-impact work, time-blocking, beating procrastination, and managing energy.",
+  "prerequisites": "Open to anyone—free, self-paced, and requires no prior background.",
+  "targetOutcomes": [
+    "Understand practical frameworks for time management.",
+    "Complete a structured personal reflection exercise you can reuse.",
+    "Apply curated free resources to sustain long-term growth."
+  ],
+  "toolsRequired": [
+    "Smartphone or Browser",
+    "Notebook / Google Docs"
+  ],
+  "type": "SOFT",
+  "durationWeeks": 1,
+  "beginnerPriceKobo": 0,
+  "intermediatePriceKobo": 0,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Time Management",
+      "summary": "A free 1-week practical toolkit for prioritizing high-impact work, time-blocking, beating procrastination, and managing energy.",
+      "learningObjectives": [
+        "Apply urgent vs important (eisenhower matrix) in your weekly routine.",
+        "Apply time-blocking & realistic weekly plans in your weekly routine.",
+        "Apply beating procrastination with the 5-minute start in your weekly routine."
+      ],
+      "topics": [
+        "Urgent vs Important (Eisenhower Matrix)",
+        "Time-Blocking & Realistic Weekly Plans",
+        "Beating Procrastination with the 5-Minute Start"
+      ],
+      "lessons": [
+        {
+          "title": "Urgent vs Important (Eisenhower Matrix)",
+          "type": "TEXT",
+          "content": "Stop confusing busywork with progress by separating urgent noise from important work. Curated external resource: Todoist — Eisenhower Matrix (https://todoist.com/productivity-methods/eisenhower-matrix).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Time-Blocking & Realistic Weekly Plans",
+          "type": "TEXT",
+          "content": "Assign fixed calendar blocks for study, work, and rest—leaving buffer time for Nigeria's power/commute realities. Curated external resource: Cal Newport — Time-Block Planning (https://calnewport.com/blog/).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Beating Procrastination with the 5-Minute Start",
+          "type": "TEXT",
+          "content": "Shrink intimidating tasks into a tiny 5-minute first action to build momentum. Curated external resource: Todoist — Pomodoro Technique (https://todoist.com/productivity-methods/pomodoro-technique).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Audit how you spent the last 3 days, identify 2 major time leaks, and draft a realistic weekly time-block schedule.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "time-management-w1-q1",
+          "prompt": "What is the core takeaway of \"Urgent vs Important (Eisenhower Matrix)\"?",
+          "options": [
+            "Stop confusing busywork with progress by separating urgent noise from important work.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "time-management-w1-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "time-management-w1-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Todoist — Eisenhower Matrix",
+          "url": "https://todoist.com/productivity-methods/eisenhower-matrix"
+        },
+        {
+          "title": "Cal Newport — Time-Block Planning",
+          "url": "https://calnewport.com/blog/"
+        },
+        {
+          "title": "Todoist — Pomodoro Technique",
+          "url": "https://todoist.com/productivity-methods/pomodoro-technique"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Todoist — Eisenhower Matrix",
+          "type": "LINK",
+          "externalUrl": "https://todoist.com/productivity-methods/eisenhower-matrix"
+        },
+        {
+          "title": "Cal Newport — Time-Block Planning",
+          "type": "LINK",
+          "externalUrl": "https://calnewport.com/blog/"
+        },
+        {
+          "title": "Todoist — Pomodoro Technique",
+          "type": "LINK",
+          "externalUrl": "https://todoist.com/productivity-methods/pomodoro-technique"
+        }
+      ],
+      "isCapstone": false
+    }
+  ]
+}

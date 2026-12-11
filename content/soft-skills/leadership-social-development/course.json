@@ -1,0 +1,209 @@
+{
+  "slug": "leadership-social-development",
+  "categorySlug": "soft-skills",
+  "title": "Leadership & Social Development",
+  "subtitle": "Communicate clearly, collaborate well, and lead with accountability.",
+  "overview": "A free 2-week course on everyday leadership, active listening, constructive feedback, and working effectively in diverse teams.",
+  "prerequisites": "Open to anyone—free, self-paced, and requires no prior background.",
+  "targetOutcomes": [
+    "Understand practical frameworks for leadership & social development.",
+    "Complete a structured personal reflection exercise you can reuse.",
+    "Apply curated free resources to sustain long-term growth."
+  ],
+  "toolsRequired": [
+    "Smartphone or Browser",
+    "Notebook / Google Docs"
+  ],
+  "type": "SOFT",
+  "durationWeeks": 2,
+  "beginnerPriceKobo": 0,
+  "intermediatePriceKobo": 0,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Leadership & Social Development — Part 1",
+      "summary": "A free 2-week course on everyday leadership, active listening, constructive feedback, and working effectively in diverse teams.",
+      "learningObjectives": [
+        "Apply leadership without a formal title in your weekly routine.",
+        "Apply active listening & clear written communication in your weekly routine."
+      ],
+      "topics": [
+        "Leadership Without a Formal Title",
+        "Active Listening & Clear Written Communication"
+      ],
+      "lessons": [
+        {
+          "title": "Leadership Without a Formal Title",
+          "type": "TEXT",
+          "content": "Lead through reliability, clarity, and taking ownership of problems before being asked. Curated external resource: MindTools — Leadership Skills (https://www.mindtools.com/pages/main/newMN_LDR.htm).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Active Listening & Clear Written Communication",
+          "type": "TEXT",
+          "content": "Summarize what others say before responding and write concise, action-oriented messages. Curated external resource: Center for Creative Leadership — Active Listening (https://www.ccl.org/articles/leading-effectively-articles/coaching-others-use-active-listening-skills/).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Recall a recent team misunderstanding. Write how you would reframe the conversation using active listening and clear ownership.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "leadership-social-development-w1-q1",
+          "prompt": "What is the core takeaway of \"Leadership Without a Formal Title\"?",
+          "options": [
+            "Lead through reliability, clarity, and taking ownership of problems before being asked.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "leadership-social-development-w1-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "leadership-social-development-w1-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MindTools — Leadership Skills",
+          "url": "https://www.mindtools.com/pages/main/newMN_LDR.htm"
+        },
+        {
+          "title": "Center for Creative Leadership — Active Listening",
+          "url": "https://www.ccl.org/articles/leading-effectively-articles/coaching-others-use-active-listening-skills/"
+        }
+      ],
+      "resources": [
+        {
+          "title": "MindTools — Leadership Skills",
+          "type": "LINK",
+          "externalUrl": "https://www.mindtools.com/pages/main/newMN_LDR.htm"
+        },
+        {
+          "title": "Center for Creative Leadership — Active Listening",
+          "type": "LINK",
+          "externalUrl": "https://www.ccl.org/articles/leading-effectively-articles/coaching-others-use-active-listening-skills/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Leadership & Social Development — Part 2",
+      "summary": "A free 2-week course on everyday leadership, active listening, constructive feedback, and working effectively in diverse teams.",
+      "learningObjectives": [
+        "Apply giving & receiving constructive feedback in your weekly routine.",
+        "Apply conflict resolution & accountability in your weekly routine."
+      ],
+      "topics": [
+        "Giving & Receiving Constructive Feedback",
+        "Conflict Resolution & Accountability"
+      ],
+      "lessons": [
+        {
+          "title": "Giving & Receiving Constructive Feedback",
+          "type": "TEXT",
+          "content": "Focus on observable behavior and impact rather than personality. Curated external resource: CCL — SBI Feedback Model (https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-and-impact-sbii/).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Conflict Resolution & Accountability",
+          "type": "TEXT",
+          "content": "De-escalate disagreements by aligning on shared goals and concrete next steps. Curated external resource: Harvard PON — Conflict Resolution (https://www.pon.harvard.edu/category/daily/conflict-resolution/).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Recall a recent team misunderstanding. Write how you would reframe the conversation using active listening and clear ownership.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "leadership-social-development-w2-q1",
+          "prompt": "What is the core takeaway of \"Giving & Receiving Constructive Feedback\"?",
+          "options": [
+            "Focus on observable behavior and impact rather than personality.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "leadership-social-development-w2-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "leadership-social-development-w2-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "CCL — SBI Feedback Model",
+          "url": "https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-and-impact-sbii/"
+        },
+        {
+          "title": "Harvard PON — Conflict Resolution",
+          "url": "https://www.pon.harvard.edu/category/daily/conflict-resolution/"
+        }
+      ],
+      "resources": [
+        {
+          "title": "CCL — SBI Feedback Model",
+          "type": "LINK",
+          "externalUrl": "https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-and-impact-sbii/"
+        },
+        {
+          "title": "Harvard PON — Conflict Resolution",
+          "type": "LINK",
+          "externalUrl": "https://www.pon.harvard.edu/category/daily/conflict-resolution/"
+        }
+      ],
+      "isCapstone": false
+    }
+  ]
+}

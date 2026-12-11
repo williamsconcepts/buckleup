@@ -1,0 +1,2042 @@
+{
+  "slug": "data-analysis",
+  "categorySlug": "data-and-databases",
+  "title": "Data Analysis",
+  "subtitle": "Turn raw business data into clear decisions and visual dashboards.",
+  "overview": "Learn the complete data analyst workflow—problem framing, KPI design, descriptive statistics, SQL/spreadsheet exploration, Tableau Public dashboards, and executive storytelling.",
+  "prerequisites": "Zero prior experience required. All exercises run in free browser-based tools on laptops or tablets.",
+  "targetOutcomes": [
+    "Translate vague stakeholder questions into measurable KPIs and analysis plans.",
+    "Apply descriptive statistics, segmentation, and funnel/cohort analysis accurately.",
+    "Build interactive public dashboards in Tableau Public and Looker Studio.",
+    "Present data-backed business recommendations concisely to non-technical leaders."
+  ],
+  "toolsRequired": [
+    "Google Sheets / Excel Web",
+    "SQLite Online",
+    "Tableau Public (Free)",
+    "Looker Studio"
+  ],
+  "type": "HARD",
+  "durationWeeks": 12,
+  "beginnerPriceKobo": 3500000,
+  "intermediatePriceKobo": 4500000,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "The Data Analysis Lifecycle & Problem Framing",
+      "summary": "Week 1 of Data Analysis focuses on Ask, Prepare, Process, Analyze, Share, Defining KPIs & metrics, Stakeholder briefs, Avoiding vanity metrics, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Ask, Prepare, Process, Analyze, Share and Defining KPIs & metrics.",
+        "Apply Stakeholder briefs in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Ask, Prepare, Process, Analyze, Share",
+        "Defining KPIs & metrics",
+        "Stakeholder briefs",
+        "Avoiding vanity metrics"
+      ],
+      "lessons": [
+        {
+          "title": "Ask, Prepare, Process, Analyze, Share — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Ask, Prepare, Process, Analyze, Share within The Data Analysis Lifecycle & Problem Framing. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": true
+        },
+        {
+          "title": "Defining KPIs & metrics — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Defining KPIs & metrics within The Data Analysis Lifecycle & Problem Framing. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Stakeholder briefs — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Stakeholder briefs within The Data Analysis Lifecycle & Problem Framing. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Avoiding vanity metrics — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Avoiding vanity metrics within The Data Analysis Lifecycle & Problem Framing. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 1 Hands-On Lab",
+        "instructions": "Convert 3 vague business questions into measurable KPIs.",
+        "tool": "Google Sheets / Excel Web"
+      },
+      "assignment": {
+        "title": "Week 1 Assignment: The Data Analysis Lifecycle & Problem Framing",
+        "instructions": "Write a 1-page Analysis Plan for a retail churn scenario.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 7,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "data-analysis-w1-q1",
+          "prompt": "Which topic is a primary focus of Week 1 (The Data Analysis Lifecycle & Problem Framing)?",
+          "options": [
+            "Ask, Prepare, Process, Analyze, Share",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Ask, Prepare, Process, Analyze, Share is a foundational concept introduced in Week 1."
+        },
+        {
+          "id": "data-analysis-w1-q2",
+          "prompt": "What is the recommended practice approach for Defining KPIs & metrics?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "data-analysis-w1-q3",
+          "prompt": "Why is Stakeholder briefs important in real-world Data Analysis projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Stakeholder briefs directly improves real-world output quality."
+        },
+        {
+          "id": "data-analysis-w1-q4",
+          "prompt": "Before submitting your Week 1 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "data-analysis-w1-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Sheets / Excel Web",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Sheets / Excel Web."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Ask, Prepare, Process, Analyze, Share",
+          "definition": "Core Week 1 concept in Data Analysis applied during The Data Analysis Lifecycle & Problem Framing."
+        },
+        {
+          "term": "Defining KPIs & metrics",
+          "definition": "Core Week 1 concept in Data Analysis applied during The Data Analysis Lifecycle & Problem Framing."
+        },
+        {
+          "term": "Stakeholder briefs",
+          "definition": "Core Week 1 concept in Data Analysis applied during The Data Analysis Lifecycle & Problem Framing."
+        },
+        {
+          "term": "Avoiding vanity metrics",
+          "definition": "Core Week 1 concept in Data Analysis applied during The Data Analysis Lifecycle & Problem Framing."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Google Data Analytics Overview",
+          "url": "https://grow.google/certificates/data-analytics/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Data Quality, Bias & Cleaning Checklists",
+      "summary": "Week 2 of Data Analysis focuses on Completeness & validity, Sampling & selection bias, Data dictionaries, Audit logs, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Completeness & validity and Sampling & selection bias.",
+        "Apply Data dictionaries in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Completeness & validity",
+        "Sampling & selection bias",
+        "Data dictionaries",
+        "Audit logs"
+      ],
+      "lessons": [
+        {
+          "title": "Completeness & validity — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Completeness & validity within Data Quality, Bias & Cleaning Checklists. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Sampling & selection bias — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Sampling & selection bias within Data Quality, Bias & Cleaning Checklists. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Data dictionaries — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Data dictionaries within Data Quality, Bias & Cleaning Checklists. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Audit logs — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Audit logs within Data Quality, Bias & Cleaning Checklists. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 2 Hands-On Lab",
+        "instructions": "Audit a sample dataset and list 8 data quality defects.",
+        "tool": "Google Sheets / Excel Web"
+      },
+      "assignment": {
+        "title": "Week 2 Assignment: Data Quality, Bias & Cleaning Checklists",
+        "instructions": "Submit a cleaned dataset with a documented data dictionary.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 14,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "data-analysis-w2-q1",
+          "prompt": "Which topic is a primary focus of Week 2 (Data Quality, Bias & Cleaning Checklists)?",
+          "options": [
+            "Completeness & validity",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Completeness & validity is a foundational concept introduced in Week 2."
+        },
+        {
+          "id": "data-analysis-w2-q2",
+          "prompt": "What is the recommended practice approach for Sampling & selection bias?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "data-analysis-w2-q3",
+          "prompt": "Why is Data dictionaries important in real-world Data Analysis projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Data dictionaries directly improves real-world output quality."
+        },
+        {
+          "id": "data-analysis-w2-q4",
+          "prompt": "Before submitting your Week 2 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "data-analysis-w2-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Sheets / Excel Web",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Sheets / Excel Web."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Completeness & validity",
+          "definition": "Core Week 2 concept in Data Analysis applied during Data Quality, Bias & Cleaning Checklists."
+        },
+        {
+          "term": "Sampling & selection bias",
+          "definition": "Core Week 2 concept in Data Analysis applied during Data Quality, Bias & Cleaning Checklists."
+        },
+        {
+          "term": "Data dictionaries",
+          "definition": "Core Week 2 concept in Data Analysis applied during Data Quality, Bias & Cleaning Checklists."
+        },
+        {
+          "term": "Audit logs",
+          "definition": "Core Week 2 concept in Data Analysis applied during Data Quality, Bias & Cleaning Checklists."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Data Quality Dimensions",
+          "url": "https://www.tableau.com/learn/articles/what-is-data-cleaning"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 3,
+      "level": "BEGINNER",
+      "title": "Descriptive Statistics for Analysts",
+      "summary": "Week 3 of Data Analysis focuses on Mean vs median vs mode, Standard deviation & IQR, Percentiles & outliers, Distributions, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Mean vs median vs mode and Standard deviation & IQR.",
+        "Apply Percentiles & outliers in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Mean vs median vs mode",
+        "Standard deviation & IQR",
+        "Percentiles & outliers",
+        "Distributions"
+      ],
+      "lessons": [
+        {
+          "title": "Mean vs median vs mode — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Mean vs median vs mode within Descriptive Statistics for Analysts. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Standard deviation & IQR — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Standard deviation & IQR within Descriptive Statistics for Analysts. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Percentiles & outliers — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Percentiles & outliers within Descriptive Statistics for Analysts. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Distributions — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Distributions within Descriptive Statistics for Analysts. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 3 Hands-On Lab",
+        "instructions": "Compare mean vs median salaries/order values and explain skew.",
+        "tool": "Google Sheets / Excel Web"
+      },
+      "assignment": {
+        "title": "Week 3 Assignment: Descriptive Statistics for Analysts",
+        "instructions": "Produce a statistical profile of regional store performance.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 21,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "data-analysis-w3-q1",
+          "prompt": "Which topic is a primary focus of Week 3 (Descriptive Statistics for Analysts)?",
+          "options": [
+            "Mean vs median vs mode",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Mean vs median vs mode is a foundational concept introduced in Week 3."
+        },
+        {
+          "id": "data-analysis-w3-q2",
+          "prompt": "What is the recommended practice approach for Standard deviation & IQR?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "data-analysis-w3-q3",
+          "prompt": "Why is Percentiles & outliers important in real-world Data Analysis projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Percentiles & outliers directly improves real-world output quality."
+        },
+        {
+          "id": "data-analysis-w3-q4",
+          "prompt": "Before submitting your Week 3 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "data-analysis-w3-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Sheets / Excel Web",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Sheets / Excel Web."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Mean vs median vs mode",
+          "definition": "Core Week 3 concept in Data Analysis applied during Descriptive Statistics for Analysts."
+        },
+        {
+          "term": "Standard deviation & IQR",
+          "definition": "Core Week 3 concept in Data Analysis applied during Descriptive Statistics for Analysts."
+        },
+        {
+          "term": "Percentiles & outliers",
+          "definition": "Core Week 3 concept in Data Analysis applied during Descriptive Statistics for Analysts."
+        },
+        {
+          "term": "Distributions",
+          "definition": "Core Week 3 concept in Data Analysis applied during Descriptive Statistics for Analysts."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Khan Academy Statistics",
+          "url": "https://www.khanacademy.org/math/statistics-probability"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 4,
+      "level": "BEGINNER",
+      "title": "Exploratory Analysis with Spreadsheets",
+      "summary": "Week 4 of Data Analysis focuses on Segmentation, PivotTables, Cross-tabulation, Spotting anomalies, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Segmentation and PivotTables.",
+        "Apply Cross-tabulation in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Segmentation",
+        "PivotTables",
+        "Cross-tabulation",
+        "Spotting anomalies"
+      ],
+      "lessons": [
+        {
+          "title": "Segmentation — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Segmentation within Exploratory Analysis with Spreadsheets. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "PivotTables — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn PivotTables within Exploratory Analysis with Spreadsheets. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Cross-tabulation — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Cross-tabulation within Exploratory Analysis with Spreadsheets. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Spotting anomalies — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Spotting anomalies within Exploratory Analysis with Spreadsheets. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 4 Hands-On Lab",
+        "instructions": "Segment customer orders by channel and payment method.",
+        "tool": "Google Sheets / Excel Web"
+      },
+      "assignment": {
+        "title": "Week 4 Assignment: Exploratory Analysis with Spreadsheets",
+        "instructions": "Deliver a 3-segment exploratory findings workbook.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 28,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "data-analysis-w4-q1",
+          "prompt": "Which topic is a primary focus of Week 4 (Exploratory Analysis with Spreadsheets)?",
+          "options": [
+            "Segmentation",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Segmentation is a foundational concept introduced in Week 4."
+        },
+        {
+          "id": "data-analysis-w4-q2",
+          "prompt": "What is the recommended practice approach for PivotTables?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "data-analysis-w4-q3",
+          "prompt": "Why is Cross-tabulation important in real-world Data Analysis projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Cross-tabulation directly improves real-world output quality."
+        },
+        {
+          "id": "data-analysis-w4-q4",
+          "prompt": "Before submitting your Week 4 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "data-analysis-w4-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Sheets / Excel Web",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Sheets / Excel Web."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Segmentation",
+          "definition": "Core Week 4 concept in Data Analysis applied during Exploratory Analysis with Spreadsheets."
+        },
+        {
+          "term": "PivotTables",
+          "definition": "Core Week 4 concept in Data Analysis applied during Exploratory Analysis with Spreadsheets."
+        },
+        {
+          "term": "Cross-tabulation",
+          "definition": "Core Week 4 concept in Data Analysis applied during Exploratory Analysis with Spreadsheets."
+        },
+        {
+          "term": "Spotting anomalies",
+          "definition": "Core Week 4 concept in Data Analysis applied during Exploratory Analysis with Spreadsheets."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Google Sheets Pivot Tables",
+          "url": "https://support.google.com/docs/answer/1272900"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 5,
+      "level": "BEGINNER",
+      "title": "Querying Analysis Datasets with SQL",
+      "summary": "Week 5 of Data Analysis focuses on Filtering & aggregations, Joining lookup tables, Date cohorts, Exporting clean views, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Filtering & aggregations and Joining lookup tables.",
+        "Apply Date cohorts in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Filtering & aggregations",
+        "Joining lookup tables",
+        "Date cohorts",
+        "Exporting clean views"
+      ],
+      "lessons": [
+        {
+          "title": "Filtering & aggregations — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Filtering & aggregations within Querying Analysis Datasets with SQL. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Joining lookup tables — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Joining lookup tables within Querying Analysis Datasets with SQL. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Date cohorts — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Date cohorts within Querying Analysis Datasets with SQL. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Exporting clean views — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Exporting clean views within Querying Analysis Datasets with SQL. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 5 Hands-On Lab",
+        "instructions": "Write 5 SQL queries to power a weekly KPI sheet.",
+        "tool": "Google Sheets / Excel Web"
+      },
+      "assignment": {
+        "title": "Week 5 Assignment: Querying Analysis Datasets with SQL",
+        "instructions": "Submit a SQL + spreadsheet analysis of product returns.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 35,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "data-analysis-w5-q1",
+          "prompt": "Which topic is a primary focus of Week 5 (Querying Analysis Datasets with SQL)?",
+          "options": [
+            "Filtering & aggregations",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Filtering & aggregations is a foundational concept introduced in Week 5."
+        },
+        {
+          "id": "data-analysis-w5-q2",
+          "prompt": "What is the recommended practice approach for Joining lookup tables?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "data-analysis-w5-q3",
+          "prompt": "Why is Date cohorts important in real-world Data Analysis projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Date cohorts directly improves real-world output quality."
+        },
+        {
+          "id": "data-analysis-w5-q4",
+          "prompt": "Before submitting your Week 5 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "data-analysis-w5-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Sheets / Excel Web",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Sheets / Excel Web."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Filtering & aggregations",
+          "definition": "Core Week 5 concept in Data Analysis applied during Querying Analysis Datasets with SQL."
+        },
+        {
+          "term": "Joining lookup tables",
+          "definition": "Core Week 5 concept in Data Analysis applied during Querying Analysis Datasets with SQL."
+        },
+        {
+          "term": "Date cohorts",
+          "definition": "Core Week 5 concept in Data Analysis applied during Querying Analysis Datasets with SQL."
+        },
+        {
+          "term": "Exporting clean views",
+          "definition": "Core Week 5 concept in Data Analysis applied during Querying Analysis Datasets with SQL."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Mode SQL Tutorial",
+          "url": "https://mode.com/sql-tutorial/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 6,
+      "level": "BEGINNER",
+      "title": "Beginner Milestone: Written Insight Brief",
+      "summary": "Week 6 of Data Analysis focuses on Structuring findings, Pyramid principle, Evidence vs opinion, Beginner review, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Structuring findings and Pyramid principle.",
+        "Apply Evidence vs opinion in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Structuring findings",
+        "Pyramid principle",
+        "Evidence vs opinion",
+        "Beginner review"
+      ],
+      "lessons": [
+        {
+          "title": "Structuring findings — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Structuring findings within Beginner Milestone: Written Insight Brief. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Pyramid principle — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Pyramid principle within Beginner Milestone: Written Insight Brief. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Evidence vs opinion — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Evidence vs opinion within Beginner Milestone: Written Insight Brief. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Beginner review — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Beginner review within Beginner Milestone: Written Insight Brief. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 6 Hands-On Lab",
+        "instructions": "Summarize 3 tables into 3 bullet recommendations.",
+        "tool": "Google Sheets / Excel Web"
+      },
+      "assignment": {
+        "title": "Week 6 Assignment: Beginner Milestone: Written Insight Brief",
+        "instructions": "Submit your Beginner Exploratory Analysis Brief.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 42,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "data-analysis-w6-q1",
+          "prompt": "Which topic is a primary focus of Week 6 (Beginner Milestone: Written Insight Brief)?",
+          "options": [
+            "Structuring findings",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Structuring findings is a foundational concept introduced in Week 6."
+        },
+        {
+          "id": "data-analysis-w6-q2",
+          "prompt": "What is the recommended practice approach for Pyramid principle?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "data-analysis-w6-q3",
+          "prompt": "Why is Evidence vs opinion important in real-world Data Analysis projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Evidence vs opinion directly improves real-world output quality."
+        },
+        {
+          "id": "data-analysis-w6-q4",
+          "prompt": "Before submitting your Week 6 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "data-analysis-w6-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Sheets / Excel Web",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Sheets / Excel Web."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Structuring findings",
+          "definition": "Core Week 6 concept in Data Analysis applied during Beginner Milestone: Written Insight Brief."
+        },
+        {
+          "term": "Pyramid principle",
+          "definition": "Core Week 6 concept in Data Analysis applied during Beginner Milestone: Written Insight Brief."
+        },
+        {
+          "term": "Evidence vs opinion",
+          "definition": "Core Week 6 concept in Data Analysis applied during Beginner Milestone: Written Insight Brief."
+        },
+        {
+          "term": "Beginner review",
+          "definition": "Core Week 6 concept in Data Analysis applied during Beginner Milestone: Written Insight Brief."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Storytelling with Data Blog",
+          "url": "https://www.storytellingwithdata.com/blog"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 7,
+      "level": "INTERMEDIATE",
+      "title": "Introduction to Tableau Public & Looker Studio",
+      "summary": "Week 7 of Data Analysis focuses on Dimensions vs measures, Connecting clean sources, Marks card & filters, Publishing online, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Dimensions vs measures and Connecting clean sources.",
+        "Apply Marks card & filters in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Dimensions vs measures",
+        "Connecting clean sources",
+        "Marks card & filters",
+        "Publishing online"
+      ],
+      "lessons": [
+        {
+          "title": "Dimensions vs measures — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Dimensions vs measures within Introduction to Tableau Public & Looker Studio. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Connecting clean sources — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Connecting clean sources within Introduction to Tableau Public & Looker Studio. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Marks card & filters — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Marks card & filters within Introduction to Tableau Public & Looker Studio. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Publishing online — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Publishing online within Introduction to Tableau Public & Looker Studio. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 7 Hands-On Lab",
+        "instructions": "Build and publish your first 2-chart Tableau Public workbook.",
+        "tool": "Google Sheets / Excel Web"
+      },
+      "assignment": {
+        "title": "Week 7 Assignment: Introduction to Tableau Public & Looker Studio",
+        "instructions": "Publish a regional sales explorer on Tableau Public.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 49,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "data-analysis-w7-q1",
+          "prompt": "Which topic is a primary focus of Week 7 (Introduction to Tableau Public & Looker Studio)?",
+          "options": [
+            "Dimensions vs measures",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Dimensions vs measures is a foundational concept introduced in Week 7."
+        },
+        {
+          "id": "data-analysis-w7-q2",
+          "prompt": "What is the recommended practice approach for Connecting clean sources?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "data-analysis-w7-q3",
+          "prompt": "Why is Marks card & filters important in real-world Data Analysis projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Marks card & filters directly improves real-world output quality."
+        },
+        {
+          "id": "data-analysis-w7-q4",
+          "prompt": "Before submitting your Week 7 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "data-analysis-w7-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Sheets / Excel Web",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Sheets / Excel Web."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Dimensions vs measures",
+          "definition": "Core Week 7 concept in Data Analysis applied during Introduction to Tableau Public & Looker Studio."
+        },
+        {
+          "term": "Connecting clean sources",
+          "definition": "Core Week 7 concept in Data Analysis applied during Introduction to Tableau Public & Looker Studio."
+        },
+        {
+          "term": "Marks card & filters",
+          "definition": "Core Week 7 concept in Data Analysis applied during Introduction to Tableau Public & Looker Studio."
+        },
+        {
+          "term": "Publishing online",
+          "definition": "Core Week 7 concept in Data Analysis applied during Introduction to Tableau Public & Looker Studio."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Tableau Public Resources",
+          "url": "https://public.tableau.com/app/learn/how-to-videos"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 8,
+      "level": "INTERMEDIATE",
+      "title": "Calculated Fields, Parameters & KPI Cards",
+      "summary": "Week 8 of Data Analysis focuses on Calculated fields, YoY & MoM growth, Interactive parameters, Dynamic KPI banners, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Calculated fields and YoY & MoM growth.",
+        "Apply Interactive parameters in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Calculated fields",
+        "YoY & MoM growth",
+        "Interactive parameters",
+        "Dynamic KPI banners"
+      ],
+      "lessons": [
+        {
+          "title": "Calculated fields — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Calculated fields within Calculated Fields, Parameters & KPI Cards. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "YoY & MoM growth — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn YoY & MoM growth within Calculated Fields, Parameters & KPI Cards. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Interactive parameters — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Interactive parameters within Calculated Fields, Parameters & KPI Cards. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Dynamic KPI banners — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Dynamic KPI banners within Calculated Fields, Parameters & KPI Cards. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 8 Hands-On Lab",
+        "instructions": "Add target-vs-actual KPI cards to your dashboard.",
+        "tool": "Google Sheets / Excel Web"
+      },
+      "assignment": {
+        "title": "Week 8 Assignment: Calculated Fields, Parameters & KPI Cards",
+        "instructions": "Build an interactive margin & target simulator dashboard.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 56,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "data-analysis-w8-q1",
+          "prompt": "Which topic is a primary focus of Week 8 (Calculated Fields, Parameters & KPI Cards)?",
+          "options": [
+            "Calculated fields",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Calculated fields is a foundational concept introduced in Week 8."
+        },
+        {
+          "id": "data-analysis-w8-q2",
+          "prompt": "What is the recommended practice approach for YoY & MoM growth?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "data-analysis-w8-q3",
+          "prompt": "Why is Interactive parameters important in real-world Data Analysis projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Interactive parameters directly improves real-world output quality."
+        },
+        {
+          "id": "data-analysis-w8-q4",
+          "prompt": "Before submitting your Week 8 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "data-analysis-w8-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Sheets / Excel Web",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Sheets / Excel Web."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Calculated fields",
+          "definition": "Core Week 8 concept in Data Analysis applied during Calculated Fields, Parameters & KPI Cards."
+        },
+        {
+          "term": "YoY & MoM growth",
+          "definition": "Core Week 8 concept in Data Analysis applied during Calculated Fields, Parameters & KPI Cards."
+        },
+        {
+          "term": "Interactive parameters",
+          "definition": "Core Week 8 concept in Data Analysis applied during Calculated Fields, Parameters & KPI Cards."
+        },
+        {
+          "term": "Dynamic KPI banners",
+          "definition": "Core Week 8 concept in Data Analysis applied during Calculated Fields, Parameters & KPI Cards."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Tableau Calculations",
+          "url": "https://help.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields.htm"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 9,
+      "level": "INTERMEDIATE",
+      "title": "Funnel, Retention & Cohort Analysis",
+      "summary": "Week 9 of Data Analysis focuses on Conversion funnels, Drop-off diagnosis, Retention heatmaps, LTV basics, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Conversion funnels and Drop-off diagnosis.",
+        "Apply Retention heatmaps in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Conversion funnels",
+        "Drop-off diagnosis",
+        "Retention heatmaps",
+        "LTV basics"
+      ],
+      "lessons": [
+        {
+          "title": "Conversion funnels — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Conversion funnels within Funnel, Retention & Cohort Analysis. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Drop-off diagnosis — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Drop-off diagnosis within Funnel, Retention & Cohort Analysis. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Retention heatmaps — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Retention heatmaps within Funnel, Retention & Cohort Analysis. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "LTV basics — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn LTV basics within Funnel, Retention & Cohort Analysis. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 9 Hands-On Lab",
+        "instructions": "Map an e-commerce signup-to-purchase conversion funnel.",
+        "tool": "Google Sheets / Excel Web"
+      },
+      "assignment": {
+        "title": "Week 9 Assignment: Funnel, Retention & Cohort Analysis",
+        "instructions": "Identify the biggest funnel bottleneck and quantify revenue upside.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 63,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "data-analysis-w9-q1",
+          "prompt": "Which topic is a primary focus of Week 9 (Funnel, Retention & Cohort Analysis)?",
+          "options": [
+            "Conversion funnels",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Conversion funnels is a foundational concept introduced in Week 9."
+        },
+        {
+          "id": "data-analysis-w9-q2",
+          "prompt": "What is the recommended practice approach for Drop-off diagnosis?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "data-analysis-w9-q3",
+          "prompt": "Why is Retention heatmaps important in real-world Data Analysis projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Retention heatmaps directly improves real-world output quality."
+        },
+        {
+          "id": "data-analysis-w9-q4",
+          "prompt": "Before submitting your Week 9 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "data-analysis-w9-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Sheets / Excel Web",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Sheets / Excel Web."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Conversion funnels",
+          "definition": "Core Week 9 concept in Data Analysis applied during Funnel, Retention & Cohort Analysis."
+        },
+        {
+          "term": "Drop-off diagnosis",
+          "definition": "Core Week 9 concept in Data Analysis applied during Funnel, Retention & Cohort Analysis."
+        },
+        {
+          "term": "Retention heatmaps",
+          "definition": "Core Week 9 concept in Data Analysis applied during Funnel, Retention & Cohort Analysis."
+        },
+        {
+          "term": "LTV basics",
+          "definition": "Core Week 9 concept in Data Analysis applied during Funnel, Retention & Cohort Analysis."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Amplitude Funnel Guide",
+          "url": "https://amplitude.com/blog/funnel-analysis"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 10,
+      "level": "INTERMEDIATE",
+      "title": "Correlation, Causation & A/B Test Literacy",
+      "summary": "Week 10 of Data Analysis focuses on Correlation vs causation, Confounding variables, A/B test setup, Statistical significance basics, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Correlation vs causation and Confounding variables.",
+        "Apply A/B test setup in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Correlation vs causation",
+        "Confounding variables",
+        "A/B test setup",
+        "Statistical significance basics"
+      ],
+      "lessons": [
+        {
+          "title": "Correlation vs causation — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Correlation vs causation within Correlation, Causation & A/B Test Literacy. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Confounding variables — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Confounding variables within Correlation, Causation & A/B Test Literacy. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "A/B test setup — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn A/B test setup within Correlation, Causation & A/B Test Literacy. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Statistical significance basics — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Statistical significance basics within Correlation, Causation & A/B Test Literacy. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 10 Hands-On Lab",
+        "instructions": "Evaluate a simulated landing-page A/B test result.",
+        "tool": "Google Sheets / Excel Web"
+      },
+      "assignment": {
+        "title": "Week 10 Assignment: Correlation, Causation & A/B Test Literacy",
+        "instructions": "Write an experiment readout recommending ship or iterate.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 70,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "data-analysis-w10-q1",
+          "prompt": "Which topic is a primary focus of Week 10 (Correlation, Causation & A/B Test Literacy)?",
+          "options": [
+            "Correlation vs causation",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Correlation vs causation is a foundational concept introduced in Week 10."
+        },
+        {
+          "id": "data-analysis-w10-q2",
+          "prompt": "What is the recommended practice approach for Confounding variables?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "data-analysis-w10-q3",
+          "prompt": "Why is A/B test setup important in real-world Data Analysis projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "A/B test setup directly improves real-world output quality."
+        },
+        {
+          "id": "data-analysis-w10-q4",
+          "prompt": "Before submitting your Week 10 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "data-analysis-w10-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Sheets / Excel Web",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Sheets / Excel Web."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Correlation vs causation",
+          "definition": "Core Week 10 concept in Data Analysis applied during Correlation, Causation & A/B Test Literacy."
+        },
+        {
+          "term": "Confounding variables",
+          "definition": "Core Week 10 concept in Data Analysis applied during Correlation, Causation & A/B Test Literacy."
+        },
+        {
+          "term": "A/B test setup",
+          "definition": "Core Week 10 concept in Data Analysis applied during Correlation, Causation & A/B Test Literacy."
+        },
+        {
+          "term": "Statistical significance basics",
+          "definition": "Core Week 10 concept in Data Analysis applied during Correlation, Causation & A/B Test Literacy."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Evan Miller A/B Tools",
+          "url": "https://www.evanmiller.org/ab-testing/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 11,
+      "level": "INTERMEDIATE",
+      "title": "Dashboard UX & Executive Communication",
+      "summary": "Week 11 of Data Analysis focuses on Visual hierarchy, Mobile dashboard layout, Decluttering, Handling tough questions, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Visual hierarchy and Mobile dashboard layout.",
+        "Apply Decluttering in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Visual hierarchy",
+        "Mobile dashboard layout",
+        "Decluttering",
+        "Handling tough questions"
+      ],
+      "lessons": [
+        {
+          "title": "Visual hierarchy — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Visual hierarchy within Dashboard UX & Executive Communication. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Mobile dashboard layout — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Mobile dashboard layout within Dashboard UX & Executive Communication. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Decluttering — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Decluttering within Dashboard UX & Executive Communication. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Handling tough questions — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Handling tough questions within Dashboard UX & Executive Communication. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 11 Hands-On Lab",
+        "instructions": "Critique and redesign a noisy executive dashboard.",
+        "tool": "Google Sheets / Excel Web"
+      },
+      "assignment": {
+        "title": "Week 11 Assignment: Dashboard UX & Executive Communication",
+        "instructions": "Deliver a refined dashboard + 5-slide executive deck.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 77,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "data-analysis-w11-q1",
+          "prompt": "Which topic is a primary focus of Week 11 (Dashboard UX & Executive Communication)?",
+          "options": [
+            "Visual hierarchy",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Visual hierarchy is a foundational concept introduced in Week 11."
+        },
+        {
+          "id": "data-analysis-w11-q2",
+          "prompt": "What is the recommended practice approach for Mobile dashboard layout?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "data-analysis-w11-q3",
+          "prompt": "Why is Decluttering important in real-world Data Analysis projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Decluttering directly improves real-world output quality."
+        },
+        {
+          "id": "data-analysis-w11-q4",
+          "prompt": "Before submitting your Week 11 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "data-analysis-w11-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Sheets / Excel Web",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Sheets / Excel Web."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Visual hierarchy",
+          "definition": "Core Week 11 concept in Data Analysis applied during Dashboard UX & Executive Communication."
+        },
+        {
+          "term": "Mobile dashboard layout",
+          "definition": "Core Week 11 concept in Data Analysis applied during Dashboard UX & Executive Communication."
+        },
+        {
+          "term": "Decluttering",
+          "definition": "Core Week 11 concept in Data Analysis applied during Dashboard UX & Executive Communication."
+        },
+        {
+          "term": "Handling tough questions",
+          "definition": "Core Week 11 concept in Data Analysis applied during Dashboard UX & Executive Communication."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Tableau Dashboard Best Practices",
+          "url": "https://help.tableau.com/current/pro/desktop/en-us/dashboards_best_practices.htm"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 12,
+      "level": "INTERMEDIATE",
+      "title": "Capstone Project: Portfolio Case Study",
+      "summary": "Week 12 of Data Analysis focuses on Full case study writeup, Public portfolio link, Rubric QA, Presentation, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Full case study writeup and Public portfolio link.",
+        "Apply Rubric QA in a browser-based hands-on exercise.",
+        "Deliver a verified capstone project meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Full case study writeup",
+        "Public portfolio link",
+        "Rubric QA",
+        "Presentation"
+      ],
+      "lessons": [
+        {
+          "title": "Full case study writeup — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Full case study writeup within Capstone Project: Portfolio Case Study. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Public portfolio link — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Public portfolio link within Capstone Project: Portfolio Case Study. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Rubric QA — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Rubric QA within Capstone Project: Portfolio Case Study. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Presentation — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Presentation within Capstone Project: Portfolio Case Study. Work through the step-by-step examples in Google Sheets / Excel Web, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 12 Hands-On Lab",
+        "instructions": "Publish your dashboard and case study README.",
+        "tool": "Google Sheets / Excel Web"
+      },
+      "assignment": {
+        "title": "Capstone: End-to-End Business Case Study & Interactive Tableau Public Dashboard",
+        "instructions": "Solve a realistic business problem (e.g. logistics delivery delays or fintech churn): clean data, analyze root causes, publish an interactive Tableau Public dashboard, and record a 1-page executive memo.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 84,
+        "isCapstone": true,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "data-analysis-w12-q1",
+          "prompt": "Which topic is a primary focus of Week 12 (Capstone Project: Portfolio Case Study)?",
+          "options": [
+            "Full case study writeup",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Full case study writeup is a foundational concept introduced in Week 12."
+        },
+        {
+          "id": "data-analysis-w12-q2",
+          "prompt": "What is the recommended practice approach for Public portfolio link?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "data-analysis-w12-q3",
+          "prompt": "Why is Rubric QA important in real-world Data Analysis projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Rubric QA directly improves real-world output quality."
+        },
+        {
+          "id": "data-analysis-w12-q4",
+          "prompt": "Before submitting your Week 12 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "data-analysis-w12-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google Sheets / Excel Web",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google Sheets / Excel Web."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Full case study writeup",
+          "definition": "Core Week 12 concept in Data Analysis applied during Capstone Project: Portfolio Case Study."
+        },
+        {
+          "term": "Public portfolio link",
+          "definition": "Core Week 12 concept in Data Analysis applied during Capstone Project: Portfolio Case Study."
+        },
+        {
+          "term": "Rubric QA",
+          "definition": "Core Week 12 concept in Data Analysis applied during Capstone Project: Portfolio Case Study."
+        },
+        {
+          "term": "Presentation",
+          "definition": "Core Week 12 concept in Data Analysis applied during Capstone Project: Portfolio Case Study."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Tableau Public Gallery",
+          "url": "https://public.tableau.com/app/discover"
+        }
+      ],
+      "isCapstone": true
+    }
+  ]
+}

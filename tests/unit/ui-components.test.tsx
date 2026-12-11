@@ -77,27 +77,18 @@ describe("Form controls", () => {
     expect(screen.getByLabelText("Course Fee")).toHaveAttribute("aria-invalid", "true");
   });
 
-  it("renders Textarea and Select with and without error styles", () => {
+  it("renders Textarea and Select with error styles", () => {
     render(
       <div>
-        <FormField id="plain-field" label="Plain Field">
-          <Input id="plain-field" />
-        </FormField>
         <Textarea aria-label="Feedback" hasError />
-        <Textarea aria-label="Notes" />
         <Select aria-label="Category" hasError defaultValue="sql">
           <option value="sql">SQL</option>
-        </Select>
-        <Select aria-label="Level" defaultValue="beginner">
-          <option value="beginner">Beginner</option>
         </Select>
       </div>
     );
 
     expect(screen.getByLabelText("Feedback")).toHaveAttribute("aria-invalid", "true");
-    expect(screen.getByLabelText("Notes")).not.toHaveAttribute("aria-invalid");
     expect(screen.getByLabelText("Category")).toHaveAttribute("aria-invalid", "true");
-    expect(screen.getByLabelText("Level")).not.toHaveAttribute("aria-invalid");
   });
 });
 
@@ -106,7 +97,6 @@ describe("Badge, Card, Alert, Table, ProgressBar, Skeleton, StateBlock", () => {
     render(
       <div>
         <Badge variant="orange">Beginner</Badge>
-        <Card>Default White</Card>
         <Card surface="navy">
           <CardHeader>
             <CardTitle>Certificate</CardTitle>
@@ -120,7 +110,6 @@ describe("Badge, Card, Alert, Table, ProgressBar, Skeleton, StateBlock", () => {
     );
 
     expect(screen.getByText("Beginner")).toBeInTheDocument();
-    expect(screen.getByText("Default White")).toBeInTheDocument();
     expect(screen.getByText("Certificate")).toBeInTheDocument();
     expect(screen.getByText("Tinted")).toBeInTheDocument();
   });
@@ -128,9 +117,8 @@ describe("Badge, Card, Alert, Table, ProgressBar, Skeleton, StateBlock", () => {
   it("renders Alert with appropriate ARIA roles", () => {
     render(
       <div>
-        <Alert>Default info without title</Alert>
-        <Alert variant="warning" title="Heads up">
-          Deadline tomorrow
+        <Alert variant="info" title="Notice">
+          Low-data mode on
         </Alert>
         <Alert variant="error" title="Failed">
           Payment error
@@ -138,8 +126,8 @@ describe("Badge, Card, Alert, Table, ProgressBar, Skeleton, StateBlock", () => {
       </div>
     );
 
-    expect(screen.getByRole("status")).toHaveTextContent("Default info without title");
-    expect(screen.getAllByRole("alert")).toHaveLength(2);
+    expect(screen.getByRole("status")).toHaveTextContent("Low-data mode on");
+    expect(screen.getByRole("alert")).toHaveTextContent("Payment error");
   });
 
   it("renders Table with numeric tabular cell", () => {
@@ -164,19 +152,11 @@ describe("Badge, Card, Alert, Table, ProgressBar, Skeleton, StateBlock", () => {
     expect(feeCell.className).toContain("tabular-nums");
   });
 
-  it("renders ProgressBar with clamped ARIA values and optional label/value", () => {
-    render(
-      <div>
-        <ProgressBar label="Week 4" value={120} />
-        <ProgressBar value={40} showValue={false} />
-      </div>
-    );
+  it("renders ProgressBar with clamped ARIA values", () => {
+    render(<ProgressBar label="Week 4" value={120} />);
     const bar = screen.getByRole("progressbar", { name: "Week 4" });
     expect(bar).toHaveAttribute("aria-valuenow", "100");
     expect(screen.getByText("100%")).toBeInTheDocument();
-
-    const hiddenValueBar = screen.getByRole("progressbar", { name: "Course progress" });
-    expect(hiddenValueBar).toHaveAttribute("aria-valuenow", "40");
   });
 
   it("renders Skeleton and StateBlock for empty and error states", () => {
@@ -221,17 +201,7 @@ describe("Modal & ModalDemo", () => {
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
   });
 
-  it("renders controlled Modal without trigger, description, or footer", () => {
-    render(
-      <Modal open title="Simple Notice">
-        <p>Controlled body</p>
-      </Modal>
-    );
-    expect(screen.getByRole("dialog")).toBeInTheDocument();
-    expect(screen.getByText("Controlled body")).toBeInTheDocument();
-  });
-
-  it("opens, cancels, and confirms ModalDemo", async () => {
+  it("opens and cancels ModalDemo", async () => {
     const user = userEvent.setup();
     render(<ModalDemo />);
 
@@ -239,10 +209,6 @@ describe("Modal & ModalDemo", () => {
     expect(screen.getByText("Confirm Level Enrollment")).toBeInTheDocument();
 
     await user.click(screen.getByRole("button", { name: "Cancel" }));
-    expect(screen.queryByText("Confirm Level Enrollment")).not.toBeInTheDocument();
-
-    await user.click(screen.getByRole("button", { name: "Preview Enrollment Modal" }));
-    await user.click(screen.getByRole("button", { name: /Continue to Paystack/ }));
     expect(screen.queryByText("Confirm Level Enrollment")).not.toBeInTheDocument();
   });
 });

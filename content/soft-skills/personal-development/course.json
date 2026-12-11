@@ -1,0 +1,209 @@
+{
+  "slug": "personal-development",
+  "categorySlug": "soft-skills",
+  "title": "Personal Development",
+  "subtitle": "Build sustainable habits, self-awareness, and lifelong learning systems.",
+  "overview": "A free 2-week self-paced course helping you design daily habits, overcome limiting patterns, and track measurable personal growth.",
+  "prerequisites": "Open to anyone—free, self-paced, and requires no prior background.",
+  "targetOutcomes": [
+    "Understand practical frameworks for personal development.",
+    "Complete a structured personal reflection exercise you can reuse.",
+    "Apply curated free resources to sustain long-term growth."
+  ],
+  "toolsRequired": [
+    "Smartphone or Browser",
+    "Notebook / Google Docs"
+  ],
+  "type": "SOFT",
+  "durationWeeks": 2,
+  "beginnerPriceKobo": 0,
+  "intermediatePriceKobo": 0,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Personal Development — Part 1",
+      "summary": "A free 2-week self-paced course helping you design daily habits, overcome limiting patterns, and track measurable personal growth.",
+      "learningObjectives": [
+        "Apply self-awareness & values audit in your weekly routine.",
+        "Apply how habits form (cue, routine, reward) in your weekly routine."
+      ],
+      "topics": [
+        "Self-Awareness & Values Audit",
+        "How Habits Form (Cue, Routine, Reward)"
+      ],
+      "lessons": [
+        {
+          "title": "Self-Awareness & Values Audit",
+          "type": "TEXT",
+          "content": "Clarify your top 5 personal values and spot where your daily calendar disagrees with them. Curated external resource: James Clear — Core Values List (https://jamesclear.com/core-values).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "How Habits Form (Cue, Routine, Reward)",
+          "type": "TEXT",
+          "content": "Design small, friction-free habits instead of relying on short-lived motivation. Curated external resource: James Clear — Habits Guide (https://jamesclear.com/habits).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Identify one keystone habit you will practice for 14 days, the exact cue that triggers it, and how you will measure consistency.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "personal-development-w1-q1",
+          "prompt": "What is the core takeaway of \"Self-Awareness & Values Audit\"?",
+          "options": [
+            "Clarify your top 5 personal values and spot where your daily calendar disagrees with them.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "personal-development-w1-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "personal-development-w1-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "James Clear — Core Values List",
+          "url": "https://jamesclear.com/core-values"
+        },
+        {
+          "title": "James Clear — Habits Guide",
+          "url": "https://jamesclear.com/habits"
+        }
+      ],
+      "resources": [
+        {
+          "title": "James Clear — Core Values List",
+          "type": "LINK",
+          "externalUrl": "https://jamesclear.com/core-values"
+        },
+        {
+          "title": "James Clear — Habits Guide",
+          "type": "LINK",
+          "externalUrl": "https://jamesclear.com/habits"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Personal Development — Part 2",
+      "summary": "A free 2-week self-paced course helping you design daily habits, overcome limiting patterns, and track measurable personal growth.",
+      "learningObjectives": [
+        "Apply growth mindset & handling setbacks in your weekly routine.",
+        "Apply weekly personal review system in your weekly routine."
+      ],
+      "topics": [
+        "Growth Mindset & Handling Setbacks",
+        "Weekly Personal Review System"
+      ],
+      "lessons": [
+        {
+          "title": "Growth Mindset & Handling Setbacks",
+          "type": "TEXT",
+          "content": "Treat skill gaps and early mistakes as feedback loops rather than fixed traits. Curated external resource: Mindset Works — Growth Mindset (https://www.mindsetworks.com/science/).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Weekly Personal Review System",
+          "type": "TEXT",
+          "content": "Run a 15-minute Sunday review to celebrate wins, spot blockers, and reset priorities. Curated external resource: Todoist — Weekly Review Guide (https://todoist.com/productivity-methods/weekly-review).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Identify one keystone habit you will practice for 14 days, the exact cue that triggers it, and how you will measure consistency.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "personal-development-w2-q1",
+          "prompt": "What is the core takeaway of \"Growth Mindset & Handling Setbacks\"?",
+          "options": [
+            "Treat skill gaps and early mistakes as feedback loops rather than fixed traits.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "personal-development-w2-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "personal-development-w2-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Mindset Works — Growth Mindset",
+          "url": "https://www.mindsetworks.com/science/"
+        },
+        {
+          "title": "Todoist — Weekly Review Guide",
+          "url": "https://todoist.com/productivity-methods/weekly-review"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Mindset Works — Growth Mindset",
+          "type": "LINK",
+          "externalUrl": "https://www.mindsetworks.com/science/"
+        },
+        {
+          "title": "Todoist — Weekly Review Guide",
+          "type": "LINK",
+          "externalUrl": "https://todoist.com/productivity-methods/weekly-review"
+        }
+      ],
+      "isCapstone": false
+    }
+  ]
+}

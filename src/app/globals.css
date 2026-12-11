@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Brand Action: Buckle Up Orange */
+  --color-brand-orange: #ed7d31;
+  --color-brand-orange-hover: #dc6b1f;
+  --color-brand-orange-accessible: #b44e0c;
+  --color-brand-orange-light: #fea167;
+  --color-brand-orange-soft: #fdf2ea;
+
+  /* Structural Brand Navy */
+  --color-navy: #16213d;
+  --color-navy-light: #212c4d;
+  --color-navy-muted: #2f3c63;
+
+  /* Typography Slate */
+  --color-slate-heading: #44546a;
+  --color-slate-body: #2d3748;
+  --color-slate-muted: #55647a;
+
+  /* Supporting Blues */
+  --color-blue: #1f478f;
+  --color-blue-soft: #6c84bf;
+
+  /* Soft Blue Tints */
+  --color-tint-strong: #abb8e5;
+  --color-tint-mid: #dadeef;
+  --color-tint-soft: #f3f4f9;
+
+  /* Semantic Status */
+  --color-danger: #f23243;
+  --color-danger-text: #b81d2b;
+  --color-danger-soft: #fef2f3;
+
+  --color-success: #15803d;
+  --color-success-text: #166534;
+  --color-success-soft: #f0fdf4;
+
+  --color-warning: #b45309;
+  --color-warning-text: #92400e;
+  --color-warning-soft: #fffbeb;
+
+  /* Semantic Surfaces */
+  --color-background: #ffffff;
+  --color-foreground: #16213d;
+  --color-surface: #f3f4f9;
+  --color-border: #dadeef;
+  --color-input: #abb8e5;
+  --color-ring: #1f478f;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-slate-body);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--color-navy);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

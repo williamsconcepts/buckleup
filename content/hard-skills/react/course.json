@@ -1,0 +1,2042 @@
+{
+  "slug": "react",
+  "categorySlug": "web-development",
+  "title": "React",
+  "subtitle": "Build modern, component-driven front-end applications.",
+  "overview": "Learn React from first principles—JSX, components, props, hooks, forms, routing, API data fetching, and testing—building job-ready interfaces in browser-based workspaces.",
+  "prerequisites": "Zero prior experience required. All exercises run in free browser-based tools on laptops or tablets.",
+  "targetOutcomes": [
+    "Architect reusable, accessible React components with clean props and composition.",
+    "Manage local and shared state effectively using useState, useEffect, useReducer, and Context.",
+    "Build multi-page React apps with client routing, validated forms, and REST API integration.",
+    "Test components with React Testing Library and deploy live to Vercel."
+  ],
+  "toolsRequired": [
+    "StackBlitz / GitHub Codespaces",
+    "Vite + React",
+    "React Developer Tools",
+    "Vercel (Free Tier)"
+  ],
+  "type": "HARD",
+  "durationWeeks": 12,
+  "beginnerPriceKobo": 4000000,
+  "intermediatePriceKobo": 5000000,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "React Mental Model, JSX & Components",
+      "summary": "Week 1 of React focuses on Declarative UI, JSX rules, Functional components, Composing layouts, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Declarative UI and JSX rules.",
+        "Apply Functional components in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Declarative UI",
+        "JSX rules",
+        "Functional components",
+        "Composing layouts"
+      ],
+      "lessons": [
+        {
+          "title": "Declarative UI — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Declarative UI within React Mental Model, JSX & Components. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": true
+        },
+        {
+          "title": "JSX rules — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn JSX rules within React Mental Model, JSX & Components. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Functional components — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Functional components within React Mental Model, JSX & Components. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Composing layouts — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Composing layouts within React Mental Model, JSX & Components. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 1 Hands-On Lab",
+        "instructions": "Create a CourseCard component in StackBlitz.",
+        "tool": "StackBlitz / GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 1 Assignment: React Mental Model, JSX & Components",
+        "instructions": "Build a static multi-section landing page using 5 modular components.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 7,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "react-w1-q1",
+          "prompt": "Which topic is a primary focus of Week 1 (React Mental Model, JSX & Components)?",
+          "options": [
+            "Declarative UI",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Declarative UI is a foundational concept introduced in Week 1."
+        },
+        {
+          "id": "react-w1-q2",
+          "prompt": "What is the recommended practice approach for JSX rules?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "react-w1-q3",
+          "prompt": "Why is Functional components important in real-world React projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Functional components directly improves real-world output quality."
+        },
+        {
+          "id": "react-w1-q4",
+          "prompt": "Before submitting your Week 1 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "react-w1-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "StackBlitz / GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like StackBlitz / GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Declarative UI",
+          "definition": "Core Week 1 concept in React applied during React Mental Model, JSX & Components."
+        },
+        {
+          "term": "JSX rules",
+          "definition": "Core Week 1 concept in React applied during React Mental Model, JSX & Components."
+        },
+        {
+          "term": "Functional components",
+          "definition": "Core Week 1 concept in React applied during React Mental Model, JSX & Components."
+        },
+        {
+          "term": "Composing layouts",
+          "definition": "Core Week 1 concept in React applied during React Mental Model, JSX & Components."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "React Quick Start",
+          "url": "https://react.dev/learn"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Props, Conditional Rendering & Lists",
+      "summary": "Week 2 of React focuses on Passing & typing props, Keys in lists, Conditional UI, Children composition, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Passing & typing props and Keys in lists.",
+        "Apply Conditional UI in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Passing & typing props",
+        "Keys in lists",
+        "Conditional UI",
+        "Children composition"
+      ],
+      "lessons": [
+        {
+          "title": "Passing & typing props — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Passing & typing props within Props, Conditional Rendering & Lists. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Keys in lists — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Keys in lists within Props, Conditional Rendering & Lists. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Conditional UI — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Conditional UI within Props, Conditional Rendering & Lists. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Children composition — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Children composition within Props, Conditional Rendering & Lists. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 2 Hands-On Lab",
+        "instructions": "Render a dynamic list of courses with Free/Paid badges.",
+        "tool": "StackBlitz / GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 2 Assignment: Props, Conditional Rendering & Lists",
+        "instructions": "Build a reusable Card, Badge, and CourseGrid component set.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 14,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "react-w2-q1",
+          "prompt": "Which topic is a primary focus of Week 2 (Props, Conditional Rendering & Lists)?",
+          "options": [
+            "Passing & typing props",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Passing & typing props is a foundational concept introduced in Week 2."
+        },
+        {
+          "id": "react-w2-q2",
+          "prompt": "What is the recommended practice approach for Keys in lists?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "react-w2-q3",
+          "prompt": "Why is Conditional UI important in real-world React projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Conditional UI directly improves real-world output quality."
+        },
+        {
+          "id": "react-w2-q4",
+          "prompt": "Before submitting your Week 2 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "react-w2-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "StackBlitz / GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like StackBlitz / GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Passing & typing props",
+          "definition": "Core Week 2 concept in React applied during Props, Conditional Rendering & Lists."
+        },
+        {
+          "term": "Keys in lists",
+          "definition": "Core Week 2 concept in React applied during Props, Conditional Rendering & Lists."
+        },
+        {
+          "term": "Conditional UI",
+          "definition": "Core Week 2 concept in React applied during Props, Conditional Rendering & Lists."
+        },
+        {
+          "term": "Children composition",
+          "definition": "Core Week 2 concept in React applied during Props, Conditional Rendering & Lists."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "React Passing Props",
+          "url": "https://react.dev/learn/passing-props-to-a-component"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 3,
+      "level": "BEGINNER",
+      "title": "Interactive State with useState",
+      "summary": "Week 3 of React focuses on State snapshots, Updating arrays & objects immutably, Controlled inputs, Lifting state up, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of State snapshots and Updating arrays & objects immutably.",
+        "Apply Controlled inputs in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "State snapshots",
+        "Updating arrays & objects immutably",
+        "Controlled inputs",
+        "Lifting state up"
+      ],
+      "lessons": [
+        {
+          "title": "State snapshots — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn State snapshots within Interactive State with useState. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Updating arrays & objects immutably — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Updating arrays & objects immutably within Interactive State with useState. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Controlled inputs — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Controlled inputs within Interactive State with useState. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Lifting state up — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Lifting state up within Interactive State with useState. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 3 Hands-On Lab",
+        "instructions": "Add live search and category tabs to your CourseGrid.",
+        "tool": "StackBlitz / GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 3 Assignment: Interactive State with useState",
+        "instructions": "Build an interactive quiz component with live score feedback.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 21,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "react-w3-q1",
+          "prompt": "Which topic is a primary focus of Week 3 (Interactive State with useState)?",
+          "options": [
+            "State snapshots",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "State snapshots is a foundational concept introduced in Week 3."
+        },
+        {
+          "id": "react-w3-q2",
+          "prompt": "What is the recommended practice approach for Updating arrays & objects immutably?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "react-w3-q3",
+          "prompt": "Why is Controlled inputs important in real-world React projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Controlled inputs directly improves real-world output quality."
+        },
+        {
+          "id": "react-w3-q4",
+          "prompt": "Before submitting your Week 3 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "react-w3-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "StackBlitz / GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like StackBlitz / GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "State snapshots",
+          "definition": "Core Week 3 concept in React applied during Interactive State with useState."
+        },
+        {
+          "term": "Updating arrays & objects immutably",
+          "definition": "Core Week 3 concept in React applied during Interactive State with useState."
+        },
+        {
+          "term": "Controlled inputs",
+          "definition": "Core Week 3 concept in React applied during Interactive State with useState."
+        },
+        {
+          "term": "Lifting state up",
+          "definition": "Core Week 3 concept in React applied during Interactive State with useState."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "React Managing State",
+          "url": "https://react.dev/learn/managing-state"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 4,
+      "level": "BEGINNER",
+      "title": "Forms, Validation & Accessible UI",
+      "summary": "Week 4 of React focuses on Controlled forms, Field-level validation, Error banners & ARIA, Submit states, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Controlled forms and Field-level validation.",
+        "Apply Error banners & ARIA in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Controlled forms",
+        "Field-level validation",
+        "Error banners & ARIA",
+        "Submit states"
+      ],
+      "lessons": [
+        {
+          "title": "Controlled forms — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Controlled forms within Forms, Validation & Accessible UI. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Field-level validation — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Field-level validation within Forms, Validation & Accessible UI. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Error banners & ARIA — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Error banners & ARIA within Forms, Validation & Accessible UI. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Submit states — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Submit states within Forms, Validation & Accessible UI. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 4 Hands-On Lab",
+        "instructions": "Build a validated student registration form.",
+        "tool": "StackBlitz / GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 4 Assignment: Forms, Validation & Accessible UI",
+        "instructions": "Create a multi-field course enrollment form with clear error states.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 28,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "react-w4-q1",
+          "prompt": "Which topic is a primary focus of Week 4 (Forms, Validation & Accessible UI)?",
+          "options": [
+            "Controlled forms",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Controlled forms is a foundational concept introduced in Week 4."
+        },
+        {
+          "id": "react-w4-q2",
+          "prompt": "What is the recommended practice approach for Field-level validation?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "react-w4-q3",
+          "prompt": "Why is Error banners & ARIA important in real-world React projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Error banners & ARIA directly improves real-world output quality."
+        },
+        {
+          "id": "react-w4-q4",
+          "prompt": "Before submitting your Week 4 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "react-w4-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "StackBlitz / GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like StackBlitz / GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Controlled forms",
+          "definition": "Core Week 4 concept in React applied during Forms, Validation & Accessible UI."
+        },
+        {
+          "term": "Field-level validation",
+          "definition": "Core Week 4 concept in React applied during Forms, Validation & Accessible UI."
+        },
+        {
+          "term": "Error banners & ARIA",
+          "definition": "Core Week 4 concept in React applied during Forms, Validation & Accessible UI."
+        },
+        {
+          "term": "Submit states",
+          "definition": "Core Week 4 concept in React applied during Forms, Validation & Accessible UI."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "React Responding to Events",
+          "url": "https://react.dev/learn/responding-to-events"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 5,
+      "level": "BEGINNER",
+      "title": "Side Effects & Data Fetching with useEffect",
+      "summary": "Week 5 of React focuses on Effect lifecycle & cleanup, Fetching remote JSON, Loading skeletons, Error recovery, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Effect lifecycle & cleanup and Fetching remote JSON.",
+        "Apply Loading skeletons in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Effect lifecycle & cleanup",
+        "Fetching remote JSON",
+        "Loading skeletons",
+        "Error recovery"
+      ],
+      "lessons": [
+        {
+          "title": "Effect lifecycle & cleanup — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Effect lifecycle & cleanup within Side Effects & Data Fetching with useEffect. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Fetching remote JSON — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Fetching remote JSON within Side Effects & Data Fetching with useEffect. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Loading skeletons — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Loading skeletons within Side Effects & Data Fetching with useEffect. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Error recovery — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Error recovery within Side Effects & Data Fetching with useEffect. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 5 Hands-On Lab",
+        "instructions": "Fetch live articles and render loading skeletons.",
+        "tool": "StackBlitz / GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 5 Assignment: Side Effects & Data Fetching with useEffect",
+        "instructions": "Build a live API dashboard with refresh and error retry.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 35,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "react-w5-q1",
+          "prompt": "Which topic is a primary focus of Week 5 (Side Effects & Data Fetching with useEffect)?",
+          "options": [
+            "Effect lifecycle & cleanup",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Effect lifecycle & cleanup is a foundational concept introduced in Week 5."
+        },
+        {
+          "id": "react-w5-q2",
+          "prompt": "What is the recommended practice approach for Fetching remote JSON?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "react-w5-q3",
+          "prompt": "Why is Loading skeletons important in real-world React projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Loading skeletons directly improves real-world output quality."
+        },
+        {
+          "id": "react-w5-q4",
+          "prompt": "Before submitting your Week 5 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "react-w5-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "StackBlitz / GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like StackBlitz / GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Effect lifecycle & cleanup",
+          "definition": "Core Week 5 concept in React applied during Side Effects & Data Fetching with useEffect."
+        },
+        {
+          "term": "Fetching remote JSON",
+          "definition": "Core Week 5 concept in React applied during Side Effects & Data Fetching with useEffect."
+        },
+        {
+          "term": "Loading skeletons",
+          "definition": "Core Week 5 concept in React applied during Side Effects & Data Fetching with useEffect."
+        },
+        {
+          "term": "Error recovery",
+          "definition": "Core Week 5 concept in React applied during Side Effects & Data Fetching with useEffect."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "React Synchronizing with Effects",
+          "url": "https://react.dev/learn/synchronizing-with-effects"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 6,
+      "level": "BEGINNER",
+      "title": "Beginner Milestone: Interactive Catalog App",
+      "summary": "Week 6 of React focuses on Component organization, Responsive styling, State persistence, Beginner review, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Component organization and Responsive styling.",
+        "Apply State persistence in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Component organization",
+        "Responsive styling",
+        "State persistence",
+        "Beginner review"
+      ],
+      "lessons": [
+        {
+          "title": "Component organization — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Component organization within Beginner Milestone: Interactive Catalog App. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Responsive styling — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Responsive styling within Beginner Milestone: Interactive Catalog App. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "State persistence — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn State persistence within Beginner Milestone: Interactive Catalog App. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Beginner review — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Beginner review within Beginner Milestone: Interactive Catalog App. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 6 Hands-On Lab",
+        "instructions": "Deploy your catalog preview to Vercel.",
+        "tool": "StackBlitz / GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 6 Assignment: Beginner Milestone: Interactive Catalog App",
+        "instructions": "Submit your deployed Beginner React Catalog App.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 42,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "react-w6-q1",
+          "prompt": "Which topic is a primary focus of Week 6 (Beginner Milestone: Interactive Catalog App)?",
+          "options": [
+            "Component organization",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Component organization is a foundational concept introduced in Week 6."
+        },
+        {
+          "id": "react-w6-q2",
+          "prompt": "What is the recommended practice approach for Responsive styling?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "react-w6-q3",
+          "prompt": "Why is State persistence important in real-world React projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "State persistence directly improves real-world output quality."
+        },
+        {
+          "id": "react-w6-q4",
+          "prompt": "Before submitting your Week 6 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "react-w6-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "StackBlitz / GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like StackBlitz / GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Component organization",
+          "definition": "Core Week 6 concept in React applied during Beginner Milestone: Interactive Catalog App."
+        },
+        {
+          "term": "Responsive styling",
+          "definition": "Core Week 6 concept in React applied during Beginner Milestone: Interactive Catalog App."
+        },
+        {
+          "term": "State persistence",
+          "definition": "Core Week 6 concept in React applied during Beginner Milestone: Interactive Catalog App."
+        },
+        {
+          "term": "Beginner review",
+          "definition": "Core Week 6 concept in React applied during Beginner Milestone: Interactive Catalog App."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Vite React Guide",
+          "url": "https://vite.dev/guide/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 7,
+      "level": "INTERMEDIATE",
+      "title": "Client-Side Routing & Multi-Page Layouts",
+      "summary": "Week 7 of React focuses on React Router setup, Dynamic route params, Nested layouts, 404 & fallback routes, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of React Router setup and Dynamic route params.",
+        "Apply Nested layouts in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "React Router setup",
+        "Dynamic route params",
+        "Nested layouts",
+        "404 & fallback routes"
+      ],
+      "lessons": [
+        {
+          "title": "React Router setup — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn React Router setup within Client-Side Routing & Multi-Page Layouts. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Dynamic route params — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Dynamic route params within Client-Side Routing & Multi-Page Layouts. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Nested layouts — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Nested layouts within Client-Side Routing & Multi-Page Layouts. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "404 & fallback routes — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn 404 & fallback routes within Client-Side Routing & Multi-Page Layouts. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 7 Hands-On Lab",
+        "instructions": "Add /courses and /courses/:slug pages.",
+        "tool": "StackBlitz / GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 7 Assignment: Client-Side Routing & Multi-Page Layouts",
+        "instructions": "Convert your app into a multi-page routed experience with shared nav.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 49,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "react-w7-q1",
+          "prompt": "Which topic is a primary focus of Week 7 (Client-Side Routing & Multi-Page Layouts)?",
+          "options": [
+            "React Router setup",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "React Router setup is a foundational concept introduced in Week 7."
+        },
+        {
+          "id": "react-w7-q2",
+          "prompt": "What is the recommended practice approach for Dynamic route params?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "react-w7-q3",
+          "prompt": "Why is Nested layouts important in real-world React projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Nested layouts directly improves real-world output quality."
+        },
+        {
+          "id": "react-w7-q4",
+          "prompt": "Before submitting your Week 7 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "react-w7-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "StackBlitz / GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like StackBlitz / GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "React Router setup",
+          "definition": "Core Week 7 concept in React applied during Client-Side Routing & Multi-Page Layouts."
+        },
+        {
+          "term": "Dynamic route params",
+          "definition": "Core Week 7 concept in React applied during Client-Side Routing & Multi-Page Layouts."
+        },
+        {
+          "term": "Nested layouts",
+          "definition": "Core Week 7 concept in React applied during Client-Side Routing & Multi-Page Layouts."
+        },
+        {
+          "term": "404 & fallback routes",
+          "definition": "Core Week 7 concept in React applied during Client-Side Routing & Multi-Page Layouts."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "React Router Docs",
+          "url": "https://reactrouter.com/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 8,
+      "level": "INTERMEDIATE",
+      "title": "Custom Hooks & Reusable Logic",
+      "summary": "Week 8 of React focuses on Extracting custom hooks, useLocalStorage & useDebounce, Separation of concerns, Hook rules, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Extracting custom hooks and useLocalStorage & useDebounce.",
+        "Apply Separation of concerns in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Extracting custom hooks",
+        "useLocalStorage & useDebounce",
+        "Separation of concerns",
+        "Hook rules"
+      ],
+      "lessons": [
+        {
+          "title": "Extracting custom hooks — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Extracting custom hooks within Custom Hooks & Reusable Logic. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "useLocalStorage & useDebounce — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn useLocalStorage & useDebounce within Custom Hooks & Reusable Logic. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Separation of concerns — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Separation of concerns within Custom Hooks & Reusable Logic. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Hook rules — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Hook rules within Custom Hooks & Reusable Logic. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 8 Hands-On Lab",
+        "instructions": "Write a reusable useFetch and useDebounce hook.",
+        "tool": "StackBlitz / GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 8 Assignment: Custom Hooks & Reusable Logic",
+        "instructions": "Refactor data fetching and search across 3 pages using custom hooks.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 56,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "react-w8-q1",
+          "prompt": "Which topic is a primary focus of Week 8 (Custom Hooks & Reusable Logic)?",
+          "options": [
+            "Extracting custom hooks",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Extracting custom hooks is a foundational concept introduced in Week 8."
+        },
+        {
+          "id": "react-w8-q2",
+          "prompt": "What is the recommended practice approach for useLocalStorage & useDebounce?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "react-w8-q3",
+          "prompt": "Why is Separation of concerns important in real-world React projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Separation of concerns directly improves real-world output quality."
+        },
+        {
+          "id": "react-w8-q4",
+          "prompt": "Before submitting your Week 8 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "react-w8-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "StackBlitz / GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like StackBlitz / GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Extracting custom hooks",
+          "definition": "Core Week 8 concept in React applied during Custom Hooks & Reusable Logic."
+        },
+        {
+          "term": "useLocalStorage & useDebounce",
+          "definition": "Core Week 8 concept in React applied during Custom Hooks & Reusable Logic."
+        },
+        {
+          "term": "Separation of concerns",
+          "definition": "Core Week 8 concept in React applied during Custom Hooks & Reusable Logic."
+        },
+        {
+          "term": "Hook rules",
+          "definition": "Core Week 8 concept in React applied during Custom Hooks & Reusable Logic."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "React Custom Hooks",
+          "url": "https://react.dev/learn/reusing-logic-with-custom-hooks"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 9,
+      "level": "INTERMEDIATE",
+      "title": "Shared State: Context API & useReducer",
+      "summary": "Week 9 of React focuses on Prop drilling vs Context, useReducer patterns, Auth/Theme providers, Avoiding unnecessary re-renders, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Prop drilling vs Context and useReducer patterns.",
+        "Apply Auth/Theme providers in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Prop drilling vs Context",
+        "useReducer patterns",
+        "Auth/Theme providers",
+        "Avoiding unnecessary re-renders"
+      ],
+      "lessons": [
+        {
+          "title": "Prop drilling vs Context — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Prop drilling vs Context within Shared State: Context API & useReducer. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "useReducer patterns — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn useReducer patterns within Shared State: Context API & useReducer. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Auth/Theme providers — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Auth/Theme providers within Shared State: Context API & useReducer. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Avoiding unnecessary re-renders — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Avoiding unnecessary re-renders within Shared State: Context API & useReducer. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 9 Hands-On Lab",
+        "instructions": "Build a shopping/enrollment cart provider with useReducer.",
+        "tool": "StackBlitz / GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 9 Assignment: Shared State: Context API & useReducer",
+        "instructions": "Implement global bookmarking and notification toast context.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 63,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "react-w9-q1",
+          "prompt": "Which topic is a primary focus of Week 9 (Shared State: Context API & useReducer)?",
+          "options": [
+            "Prop drilling vs Context",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Prop drilling vs Context is a foundational concept introduced in Week 9."
+        },
+        {
+          "id": "react-w9-q2",
+          "prompt": "What is the recommended practice approach for useReducer patterns?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "react-w9-q3",
+          "prompt": "Why is Auth/Theme providers important in real-world React projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Auth/Theme providers directly improves real-world output quality."
+        },
+        {
+          "id": "react-w9-q4",
+          "prompt": "Before submitting your Week 9 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "react-w9-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "StackBlitz / GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like StackBlitz / GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Prop drilling vs Context",
+          "definition": "Core Week 9 concept in React applied during Shared State: Context API & useReducer."
+        },
+        {
+          "term": "useReducer patterns",
+          "definition": "Core Week 9 concept in React applied during Shared State: Context API & useReducer."
+        },
+        {
+          "term": "Auth/Theme providers",
+          "definition": "Core Week 9 concept in React applied during Shared State: Context API & useReducer."
+        },
+        {
+          "term": "Avoiding unnecessary re-renders",
+          "definition": "Core Week 9 concept in React applied during Shared State: Context API & useReducer."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "React Scaling Up with Reducer and Context",
+          "url": "https://react.dev/learn/scaling-up-with-reducer-and-context"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 10,
+      "level": "INTERMEDIATE",
+      "title": "Performance Optimization & Code Splitting",
+      "summary": "Week 10 of React focuses on React.lazy & Suspense, useMemo & useCallback wisely, Bundle size budgeting, Low-bandwidth UX, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of React.lazy & Suspense and useMemo & useCallback wisely.",
+        "Apply Bundle size budgeting in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "React.lazy & Suspense",
+        "useMemo & useCallback wisely",
+        "Bundle size budgeting",
+        "Low-bandwidth UX"
+      ],
+      "lessons": [
+        {
+          "title": "React.lazy & Suspense — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn React.lazy & Suspense within Performance Optimization & Code Splitting. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "useMemo & useCallback wisely — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn useMemo & useCallback wisely within Performance Optimization & Code Splitting. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Bundle size budgeting — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Bundle size budgeting within Performance Optimization & Code Splitting. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Low-bandwidth UX — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Low-bandwidth UX within Performance Optimization & Code Splitting. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 10 Hands-On Lab",
+        "instructions": "Lazy-load heavy dashboard routes and measure bundle savings.",
+        "tool": "StackBlitz / GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 10 Assignment: Performance Optimization & Code Splitting",
+        "instructions": "Optimize a slow list-rendering page and document improvements.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 70,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "react-w10-q1",
+          "prompt": "Which topic is a primary focus of Week 10 (Performance Optimization & Code Splitting)?",
+          "options": [
+            "React.lazy & Suspense",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "React.lazy & Suspense is a foundational concept introduced in Week 10."
+        },
+        {
+          "id": "react-w10-q2",
+          "prompt": "What is the recommended practice approach for useMemo & useCallback wisely?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "react-w10-q3",
+          "prompt": "Why is Bundle size budgeting important in real-world React projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Bundle size budgeting directly improves real-world output quality."
+        },
+        {
+          "id": "react-w10-q4",
+          "prompt": "Before submitting your Week 10 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "react-w10-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "StackBlitz / GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like StackBlitz / GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "React.lazy & Suspense",
+          "definition": "Core Week 10 concept in React applied during Performance Optimization & Code Splitting."
+        },
+        {
+          "term": "useMemo & useCallback wisely",
+          "definition": "Core Week 10 concept in React applied during Performance Optimization & Code Splitting."
+        },
+        {
+          "term": "Bundle size budgeting",
+          "definition": "Core Week 10 concept in React applied during Performance Optimization & Code Splitting."
+        },
+        {
+          "term": "Low-bandwidth UX",
+          "definition": "Core Week 10 concept in React applied during Performance Optimization & Code Splitting."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "React Reference Hooks",
+          "url": "https://react.dev/reference/react"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 11,
+      "level": "INTERMEDIATE",
+      "title": "Testing React Apps with Vitest & RTL",
+      "summary": "Week 11 of React focuses on Testing user behavior, userEvent interactions, Mocking API responses, Accessible queries, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Testing user behavior and userEvent interactions.",
+        "Apply Mocking API responses in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Testing user behavior",
+        "userEvent interactions",
+        "Mocking API responses",
+        "Accessible queries"
+      ],
+      "lessons": [
+        {
+          "title": "Testing user behavior — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Testing user behavior within Testing React Apps with Vitest & RTL. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "userEvent interactions — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn userEvent interactions within Testing React Apps with Vitest & RTL. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Mocking API responses — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Mocking API responses within Testing React Apps with Vitest & RTL. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Accessible queries — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Accessible queries within Testing React Apps with Vitest & RTL. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 11 Hands-On Lab",
+        "instructions": "Write tests for form validation and modal interactions.",
+        "tool": "StackBlitz / GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 11 Assignment: Testing React Apps with Vitest & RTL",
+        "instructions": "Deliver a React test suite covering happy and failure paths.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 77,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "react-w11-q1",
+          "prompt": "Which topic is a primary focus of Week 11 (Testing React Apps with Vitest & RTL)?",
+          "options": [
+            "Testing user behavior",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Testing user behavior is a foundational concept introduced in Week 11."
+        },
+        {
+          "id": "react-w11-q2",
+          "prompt": "What is the recommended practice approach for userEvent interactions?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "react-w11-q3",
+          "prompt": "Why is Mocking API responses important in real-world React projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Mocking API responses directly improves real-world output quality."
+        },
+        {
+          "id": "react-w11-q4",
+          "prompt": "Before submitting your Week 11 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "react-w11-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "StackBlitz / GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like StackBlitz / GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Testing user behavior",
+          "definition": "Core Week 11 concept in React applied during Testing React Apps with Vitest & RTL."
+        },
+        {
+          "term": "userEvent interactions",
+          "definition": "Core Week 11 concept in React applied during Testing React Apps with Vitest & RTL."
+        },
+        {
+          "term": "Mocking API responses",
+          "definition": "Core Week 11 concept in React applied during Testing React Apps with Vitest & RTL."
+        },
+        {
+          "term": "Accessible queries",
+          "definition": "Core Week 11 concept in React applied during Testing React Apps with Vitest & RTL."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Testing Library Docs",
+          "url": "https://testing-library.com/docs/react-testing-library/intro/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 12,
+      "level": "INTERMEDIATE",
+      "title": "Capstone Project: Deploy Production React App",
+      "summary": "Week 12 of React focuses on Production build, Environment variables, Vercel deployment, Capstone presentation, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Production build and Environment variables.",
+        "Apply Vercel deployment in a browser-based hands-on exercise.",
+        "Deliver a verified capstone project meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Production build",
+        "Environment variables",
+        "Vercel deployment",
+        "Capstone presentation"
+      ],
+      "lessons": [
+        {
+          "title": "Production build — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Production build within Capstone Project: Deploy Production React App. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Environment variables — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Environment variables within Capstone Project: Deploy Production React App. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Vercel deployment — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Vercel deployment within Capstone Project: Deploy Production React App. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Capstone presentation — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Capstone presentation within Capstone Project: Deploy Production React App. Work through the step-by-step examples in StackBlitz / GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 12 Hands-On Lab",
+        "instructions": "Run Lighthouse and mobile testing on your Vercel URL.",
+        "tool": "StackBlitz / GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Capstone: Full-Featured Course & Event Booking Web App in React",
+        "instructions": "Build and deploy a multi-page React application with search/filtering, detail pages, saved bookmarks, validated booking form, loading/error states, and automated component tests.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 84,
+        "isCapstone": true,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "react-w12-q1",
+          "prompt": "Which topic is a primary focus of Week 12 (Capstone Project: Deploy Production React App)?",
+          "options": [
+            "Production build",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Production build is a foundational concept introduced in Week 12."
+        },
+        {
+          "id": "react-w12-q2",
+          "prompt": "What is the recommended practice approach for Environment variables?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "react-w12-q3",
+          "prompt": "Why is Vercel deployment important in real-world React projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Vercel deployment directly improves real-world output quality."
+        },
+        {
+          "id": "react-w12-q4",
+          "prompt": "Before submitting your Week 12 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "react-w12-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "StackBlitz / GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like StackBlitz / GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Production build",
+          "definition": "Core Week 12 concept in React applied during Capstone Project: Deploy Production React App."
+        },
+        {
+          "term": "Environment variables",
+          "definition": "Core Week 12 concept in React applied during Capstone Project: Deploy Production React App."
+        },
+        {
+          "term": "Vercel deployment",
+          "definition": "Core Week 12 concept in React applied during Capstone Project: Deploy Production React App."
+        },
+        {
+          "term": "Capstone presentation",
+          "definition": "Core Week 12 concept in React applied during Capstone Project: Deploy Production React App."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Vercel Deployment Docs",
+          "url": "https://vercel.com/docs"
+        }
+      ],
+      "isCapstone": true
+    }
+  ]
+}

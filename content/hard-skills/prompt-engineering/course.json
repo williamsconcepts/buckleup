@@ -1,0 +1,2041 @@
+{
+  "slug": "prompt-engineering",
+  "categorySlug": "ai",
+  "title": "Prompt Engineering",
+  "subtitle": "Design reliable, repeatable AI prompts and workflows for real work.",
+  "overview": "Move beyond casual chatting with AI. Over 12 weeks you will learn structured prompting frameworks, evaluation, hallucination prevention, JSON/structured outputs, and domain-specific AI workflows.",
+  "prerequisites": "Zero prior experience required. All exercises run in free browser-based tools on laptops or tablets.",
+  "targetOutcomes": [
+    "Write clear, structured prompts using Role, Context, Task, Constraints, and Output Format.",
+    "Apply few-shot prompting, step-by-step reasoning, and self-critique loops.",
+    "Detect hallucinations, verify facts, and enforce strict JSON/table output schemas.",
+    "Build a tested, reusable Prompt Playbook for a real career or business workflow."
+  ],
+  "toolsRequired": [
+    "Google AI Studio (Free)",
+    "ChatGPT / Gemini Web (Free)",
+    "Google Docs / Sheets"
+  ],
+  "type": "HARD",
+  "durationWeeks": 12,
+  "beginnerPriceKobo": 3000000,
+  "intermediatePriceKobo": 4000000,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "How Large Language Models Actually Work",
+      "summary": "Week 1 of Prompt Engineering focuses on Tokens & context windows, Next-token prediction, Temperature & determinism, Strengths & blind spots, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Tokens & context windows and Next-token prediction.",
+        "Apply Temperature & determinism in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Tokens & context windows",
+        "Next-token prediction",
+        "Temperature & determinism",
+        "Strengths & blind spots"
+      ],
+      "lessons": [
+        {
+          "title": "Tokens & context windows — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Tokens & context windows within How Large Language Models Actually Work. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": true
+        },
+        {
+          "title": "Next-token prediction — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Next-token prediction within How Large Language Models Actually Work. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Temperature & determinism — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Temperature & determinism within How Large Language Models Actually Work. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Strengths & blind spots — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Strengths & blind spots within How Large Language Models Actually Work. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 1 Hands-On Lab",
+        "instructions": "Test the same prompt at temperature 0 vs 1 in Google AI Studio.",
+        "tool": "Google AI Studio (Free)"
+      },
+      "assignment": {
+        "title": "Week 1 Assignment: How Large Language Models Actually Work",
+        "instructions": "Document 5 tasks where LLMs excel and 5 where they fail without guardrails.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 7,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "prompt-engineering-w1-q1",
+          "prompt": "Which topic is a primary focus of Week 1 (How Large Language Models Actually Work)?",
+          "options": [
+            "Tokens & context windows",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Tokens & context windows is a foundational concept introduced in Week 1."
+        },
+        {
+          "id": "prompt-engineering-w1-q2",
+          "prompt": "What is the recommended practice approach for Next-token prediction?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "prompt-engineering-w1-q3",
+          "prompt": "Why is Temperature & determinism important in real-world Prompt Engineering projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Temperature & determinism directly improves real-world output quality."
+        },
+        {
+          "id": "prompt-engineering-w1-q4",
+          "prompt": "Before submitting your Week 1 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "prompt-engineering-w1-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google AI Studio (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google AI Studio (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Tokens & context windows",
+          "definition": "Core Week 1 concept in Prompt Engineering applied during How Large Language Models Actually Work."
+        },
+        {
+          "term": "Next-token prediction",
+          "definition": "Core Week 1 concept in Prompt Engineering applied during How Large Language Models Actually Work."
+        },
+        {
+          "term": "Temperature & determinism",
+          "definition": "Core Week 1 concept in Prompt Engineering applied during How Large Language Models Actually Work."
+        },
+        {
+          "term": "Strengths & blind spots",
+          "definition": "Core Week 1 concept in Prompt Engineering applied during How Large Language Models Actually Work."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Google Prompt Design Strategies",
+          "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "The Structured Prompt Framework (RCTCF)",
+      "summary": "Week 2 of Prompt Engineering focuses on Role & audience, Context & constraints, Task decomposition, Explicit output format, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Role & audience and Context & constraints.",
+        "Apply Task decomposition in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Role & audience",
+        "Context & constraints",
+        "Task decomposition",
+        "Explicit output format"
+      ],
+      "lessons": [
+        {
+          "title": "Role & audience — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Role & audience within The Structured Prompt Framework (RCTCF). Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Context & constraints — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Context & constraints within The Structured Prompt Framework (RCTCF). Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Task decomposition — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Task decomposition within The Structured Prompt Framework (RCTCF). Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Explicit output format — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Explicit output format within The Structured Prompt Framework (RCTCF). Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 2 Hands-On Lab",
+        "instructions": "Rewrite 3 vague prompts into structured RCTCF templates.",
+        "tool": "Google AI Studio (Free)"
+      },
+      "assignment": {
+        "title": "Week 2 Assignment: The Structured Prompt Framework (RCTCF)",
+        "instructions": "Submit 5 before/after prompt upgrades with output comparisons.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 14,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "prompt-engineering-w2-q1",
+          "prompt": "Which topic is a primary focus of Week 2 (The Structured Prompt Framework (RCTCF))?",
+          "options": [
+            "Role & audience",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Role & audience is a foundational concept introduced in Week 2."
+        },
+        {
+          "id": "prompt-engineering-w2-q2",
+          "prompt": "What is the recommended practice approach for Context & constraints?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "prompt-engineering-w2-q3",
+          "prompt": "Why is Task decomposition important in real-world Prompt Engineering projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Task decomposition directly improves real-world output quality."
+        },
+        {
+          "id": "prompt-engineering-w2-q4",
+          "prompt": "Before submitting your Week 2 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "prompt-engineering-w2-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google AI Studio (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google AI Studio (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Role & audience",
+          "definition": "Core Week 2 concept in Prompt Engineering applied during The Structured Prompt Framework (RCTCF)."
+        },
+        {
+          "term": "Context & constraints",
+          "definition": "Core Week 2 concept in Prompt Engineering applied during The Structured Prompt Framework (RCTCF)."
+        },
+        {
+          "term": "Task decomposition",
+          "definition": "Core Week 2 concept in Prompt Engineering applied during The Structured Prompt Framework (RCTCF)."
+        },
+        {
+          "term": "Explicit output format",
+          "definition": "Core Week 2 concept in Prompt Engineering applied during The Structured Prompt Framework (RCTCF)."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "OpenAI Prompt Engineering",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 3,
+      "level": "BEGINNER",
+      "title": "Few-Shot Prompting & Tone Control",
+      "summary": "Week 3 of Prompt Engineering focuses on Zero-shot vs few-shot, Selecting diverse examples, Brand voice alignment, Avoiding robotic AI phrasing, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Zero-shot vs few-shot and Selecting diverse examples.",
+        "Apply Brand voice alignment in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Zero-shot vs few-shot",
+        "Selecting diverse examples",
+        "Brand voice alignment",
+        "Avoiding robotic AI phrasing"
+      ],
+      "lessons": [
+        {
+          "title": "Zero-shot vs few-shot — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Zero-shot vs few-shot within Few-Shot Prompting & Tone Control. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Selecting diverse examples — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Selecting diverse examples within Few-Shot Prompting & Tone Control. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Brand voice alignment — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Brand voice alignment within Few-Shot Prompting & Tone Control. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Avoiding robotic AI phrasing — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Avoiding robotic AI phrasing within Few-Shot Prompting & Tone Control. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 3 Hands-On Lab",
+        "instructions": "Train a prompt with 3 real Nigerian customer-support replies.",
+        "tool": "Google AI Studio (Free)"
+      },
+      "assignment": {
+        "title": "Week 3 Assignment: Few-Shot Prompting & Tone Control",
+        "instructions": "Build a brand-voice email drafting prompt with 4 few-shot examples.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 21,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "prompt-engineering-w3-q1",
+          "prompt": "Which topic is a primary focus of Week 3 (Few-Shot Prompting & Tone Control)?",
+          "options": [
+            "Zero-shot vs few-shot",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Zero-shot vs few-shot is a foundational concept introduced in Week 3."
+        },
+        {
+          "id": "prompt-engineering-w3-q2",
+          "prompt": "What is the recommended practice approach for Selecting diverse examples?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "prompt-engineering-w3-q3",
+          "prompt": "Why is Brand voice alignment important in real-world Prompt Engineering projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Brand voice alignment directly improves real-world output quality."
+        },
+        {
+          "id": "prompt-engineering-w3-q4",
+          "prompt": "Before submitting your Week 3 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "prompt-engineering-w3-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google AI Studio (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google AI Studio (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Zero-shot vs few-shot",
+          "definition": "Core Week 3 concept in Prompt Engineering applied during Few-Shot Prompting & Tone Control."
+        },
+        {
+          "term": "Selecting diverse examples",
+          "definition": "Core Week 3 concept in Prompt Engineering applied during Few-Shot Prompting & Tone Control."
+        },
+        {
+          "term": "Brand voice alignment",
+          "definition": "Core Week 3 concept in Prompt Engineering applied during Few-Shot Prompting & Tone Control."
+        },
+        {
+          "term": "Avoiding robotic AI phrasing",
+          "definition": "Core Week 3 concept in Prompt Engineering applied during Few-Shot Prompting & Tone Control."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Prompting Guide — Few-Shot",
+          "url": "https://www.promptingguide.ai/techniques/fewshot"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 4,
+      "level": "BEGINNER",
+      "title": "Structured Outputs: Tables, Markdown & JSON",
+      "summary": "Week 4 of Prompt Engineering focuses on Enforcing schemas, Extracting fields from messy text, Handling missing values, Validation checks, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Enforcing schemas and Extracting fields from messy text.",
+        "Apply Handling missing values in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Enforcing schemas",
+        "Extracting fields from messy text",
+        "Handling missing values",
+        "Validation checks"
+      ],
+      "lessons": [
+        {
+          "title": "Enforcing schemas — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Enforcing schemas within Structured Outputs: Tables, Markdown & JSON. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Extracting fields from messy text — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Extracting fields from messy text within Structured Outputs: Tables, Markdown & JSON. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Handling missing values — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Handling missing values within Structured Outputs: Tables, Markdown & JSON. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Validation checks — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Validation checks within Structured Outputs: Tables, Markdown & JSON. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 4 Hands-On Lab",
+        "instructions": "Extract invoice fields from 5 messy WhatsApp messages into JSON.",
+        "tool": "Google AI Studio (Free)"
+      },
+      "assignment": {
+        "title": "Week 4 Assignment: Structured Outputs: Tables, Markdown & JSON",
+        "instructions": "Build a CV-to-JSON structured screening prompt.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 28,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "prompt-engineering-w4-q1",
+          "prompt": "Which topic is a primary focus of Week 4 (Structured Outputs: Tables, Markdown & JSON)?",
+          "options": [
+            "Enforcing schemas",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Enforcing schemas is a foundational concept introduced in Week 4."
+        },
+        {
+          "id": "prompt-engineering-w4-q2",
+          "prompt": "What is the recommended practice approach for Extracting fields from messy text?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "prompt-engineering-w4-q3",
+          "prompt": "Why is Handling missing values important in real-world Prompt Engineering projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Handling missing values directly improves real-world output quality."
+        },
+        {
+          "id": "prompt-engineering-w4-q4",
+          "prompt": "Before submitting your Week 4 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "prompt-engineering-w4-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google AI Studio (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google AI Studio (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Enforcing schemas",
+          "definition": "Core Week 4 concept in Prompt Engineering applied during Structured Outputs: Tables, Markdown & JSON."
+        },
+        {
+          "term": "Extracting fields from messy text",
+          "definition": "Core Week 4 concept in Prompt Engineering applied during Structured Outputs: Tables, Markdown & JSON."
+        },
+        {
+          "term": "Handling missing values",
+          "definition": "Core Week 4 concept in Prompt Engineering applied during Structured Outputs: Tables, Markdown & JSON."
+        },
+        {
+          "term": "Validation checks",
+          "definition": "Core Week 4 concept in Prompt Engineering applied during Structured Outputs: Tables, Markdown & JSON."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Gemini Structured Output",
+          "url": "https://ai.google.dev/gemini-api/docs/structured-output"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 5,
+      "level": "BEGINNER",
+      "title": "Reasoning, Decomposition & Prompt Chaining",
+      "summary": "Week 5 of Prompt Engineering focuses on Breaking complex tasks into steps, Sequential prompt chains, Draft -> Critique -> Revise, Verification prompts, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Breaking complex tasks into steps and Sequential prompt chains.",
+        "Apply Draft -> Critique -> Revise in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Breaking complex tasks into steps",
+        "Sequential prompt chains",
+        "Draft -> Critique -> Revise",
+        "Verification prompts"
+      ],
+      "lessons": [
+        {
+          "title": "Breaking complex tasks into steps — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Breaking complex tasks into steps within Reasoning, Decomposition & Prompt Chaining. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Sequential prompt chains — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Sequential prompt chains within Reasoning, Decomposition & Prompt Chaining. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Draft -> Critique -> Revise — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Draft -> Critique -> Revise within Reasoning, Decomposition & Prompt Chaining. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Verification prompts — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Verification prompts within Reasoning, Decomposition & Prompt Chaining. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 5 Hands-On Lab",
+        "instructions": "Build a 3-step research-to-report prompt chain.",
+        "tool": "Google AI Studio (Free)"
+      },
+      "assignment": {
+        "title": "Week 5 Assignment: Reasoning, Decomposition & Prompt Chaining",
+        "instructions": "Submit a chained workflow that turns meeting notes into action plans.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 35,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "prompt-engineering-w5-q1",
+          "prompt": "Which topic is a primary focus of Week 5 (Reasoning, Decomposition & Prompt Chaining)?",
+          "options": [
+            "Breaking complex tasks into steps",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Breaking complex tasks into steps is a foundational concept introduced in Week 5."
+        },
+        {
+          "id": "prompt-engineering-w5-q2",
+          "prompt": "What is the recommended practice approach for Sequential prompt chains?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "prompt-engineering-w5-q3",
+          "prompt": "Why is Draft -> Critique -> Revise important in real-world Prompt Engineering projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Draft -> Critique -> Revise directly improves real-world output quality."
+        },
+        {
+          "id": "prompt-engineering-w5-q4",
+          "prompt": "Before submitting your Week 5 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "prompt-engineering-w5-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google AI Studio (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google AI Studio (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Breaking complex tasks into steps",
+          "definition": "Core Week 5 concept in Prompt Engineering applied during Reasoning, Decomposition & Prompt Chaining."
+        },
+        {
+          "term": "Sequential prompt chains",
+          "definition": "Core Week 5 concept in Prompt Engineering applied during Reasoning, Decomposition & Prompt Chaining."
+        },
+        {
+          "term": "Draft -> Critique -> Revise",
+          "definition": "Core Week 5 concept in Prompt Engineering applied during Reasoning, Decomposition & Prompt Chaining."
+        },
+        {
+          "term": "Verification prompts",
+          "definition": "Core Week 5 concept in Prompt Engineering applied during Reasoning, Decomposition & Prompt Chaining."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Prompt Chaining Guide",
+          "url": "https://www.promptingguide.ai/techniques/prompt_chaining"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 6,
+      "level": "BEGINNER",
+      "title": "Beginner Milestone: Personal Productivity Prompt Kit",
+      "summary": "Week 6 of Prompt Engineering focuses on Organizing prompt libraries, Version notes, Time-saved benchmarks, Beginner review, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Organizing prompt libraries and Version notes.",
+        "Apply Time-saved benchmarks in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Organizing prompt libraries",
+        "Version notes",
+        "Time-saved benchmarks",
+        "Beginner review"
+      ],
+      "lessons": [
+        {
+          "title": "Organizing prompt libraries — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Organizing prompt libraries within Beginner Milestone: Personal Productivity Prompt Kit. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Version notes — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Version notes within Beginner Milestone: Personal Productivity Prompt Kit. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Time-saved benchmarks — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Time-saved benchmarks within Beginner Milestone: Personal Productivity Prompt Kit. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Beginner review — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Beginner review within Beginner Milestone: Personal Productivity Prompt Kit. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 6 Hands-On Lab",
+        "instructions": "Test your top 5 prompts on real weekly tasks.",
+        "tool": "Google AI Studio (Free)"
+      },
+      "assignment": {
+        "title": "Week 6 Assignment: Beginner Milestone: Personal Productivity Prompt Kit",
+        "instructions": "Submit your documented 5-Prompt Personal Productivity Kit.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 42,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "prompt-engineering-w6-q1",
+          "prompt": "Which topic is a primary focus of Week 6 (Beginner Milestone: Personal Productivity Prompt Kit)?",
+          "options": [
+            "Organizing prompt libraries",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Organizing prompt libraries is a foundational concept introduced in Week 6."
+        },
+        {
+          "id": "prompt-engineering-w6-q2",
+          "prompt": "What is the recommended practice approach for Version notes?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "prompt-engineering-w6-q3",
+          "prompt": "Why is Time-saved benchmarks important in real-world Prompt Engineering projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Time-saved benchmarks directly improves real-world output quality."
+        },
+        {
+          "id": "prompt-engineering-w6-q4",
+          "prompt": "Before submitting your Week 6 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "prompt-engineering-w6-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google AI Studio (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google AI Studio (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Organizing prompt libraries",
+          "definition": "Core Week 6 concept in Prompt Engineering applied during Beginner Milestone: Personal Productivity Prompt Kit."
+        },
+        {
+          "term": "Version notes",
+          "definition": "Core Week 6 concept in Prompt Engineering applied during Beginner Milestone: Personal Productivity Prompt Kit."
+        },
+        {
+          "term": "Time-saved benchmarks",
+          "definition": "Core Week 6 concept in Prompt Engineering applied during Beginner Milestone: Personal Productivity Prompt Kit."
+        },
+        {
+          "term": "Beginner review",
+          "definition": "Core Week 6 concept in Prompt Engineering applied during Beginner Milestone: Personal Productivity Prompt Kit."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Anthropic Prompt Library",
+          "url": "https://docs.anthropic.com/en/prompt-library/library"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 7,
+      "level": "INTERMEDIATE",
+      "title": "Preventing Hallucinations & Grounding with Sources",
+      "summary": "Week 7 of Prompt Engineering focuses on Why hallucinations happen, Grounding in provided text, Citation requirements, Abstention ('I don't know'), with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Why hallucinations happen and Grounding in provided text.",
+        "Apply Citation requirements in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Why hallucinations happen",
+        "Grounding in provided text",
+        "Citation requirements",
+        "Abstention ('I don't know')"
+      ],
+      "lessons": [
+        {
+          "title": "Why hallucinations happen — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Why hallucinations happen within Preventing Hallucinations & Grounding with Sources. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Grounding in provided text — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Grounding in provided text within Preventing Hallucinations & Grounding with Sources. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Citation requirements — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Citation requirements within Preventing Hallucinations & Grounding with Sources. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Abstention ('I don't know') — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Abstention ('I don't know') within Preventing Hallucinations & Grounding with Sources. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 7 Hands-On Lab",
+        "instructions": "Write a strict Q&A prompt that refuses to answer outside a given policy doc.",
+        "tool": "Google AI Studio (Free)"
+      },
+      "assignment": {
+        "title": "Week 7 Assignment: Preventing Hallucinations & Grounding with Sources",
+        "instructions": "Test and harden a grounded FAQ assistant against 10 trick questions.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 49,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "prompt-engineering-w7-q1",
+          "prompt": "Which topic is a primary focus of Week 7 (Preventing Hallucinations & Grounding with Sources)?",
+          "options": [
+            "Why hallucinations happen",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Why hallucinations happen is a foundational concept introduced in Week 7."
+        },
+        {
+          "id": "prompt-engineering-w7-q2",
+          "prompt": "What is the recommended practice approach for Grounding in provided text?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "prompt-engineering-w7-q3",
+          "prompt": "Why is Citation requirements important in real-world Prompt Engineering projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Citation requirements directly improves real-world output quality."
+        },
+        {
+          "id": "prompt-engineering-w7-q4",
+          "prompt": "Before submitting your Week 7 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "prompt-engineering-w7-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google AI Studio (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google AI Studio (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Why hallucinations happen",
+          "definition": "Core Week 7 concept in Prompt Engineering applied during Preventing Hallucinations & Grounding with Sources."
+        },
+        {
+          "term": "Grounding in provided text",
+          "definition": "Core Week 7 concept in Prompt Engineering applied during Preventing Hallucinations & Grounding with Sources."
+        },
+        {
+          "term": "Citation requirements",
+          "definition": "Core Week 7 concept in Prompt Engineering applied during Preventing Hallucinations & Grounding with Sources."
+        },
+        {
+          "term": "Abstention ('I don't know')",
+          "definition": "Core Week 7 concept in Prompt Engineering applied during Preventing Hallucinations & Grounding with Sources."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Prompting Guide — Reliability",
+          "url": "https://www.promptingguide.ai/guides/optimizing-prompts"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 8,
+      "level": "INTERMEDIATE",
+      "title": "Prompt Evaluation & Rubric Testing",
+      "summary": "Week 8 of Prompt Engineering focuses on Test sets & edge cases, Pass/fail rubrics, Comparing prompt v1 vs v2, Regression tracking, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Test sets & edge cases and Pass/fail rubrics.",
+        "Apply Comparing prompt v1 vs v2 in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Test sets & edge cases",
+        "Pass/fail rubrics",
+        "Comparing prompt v1 vs v2",
+        "Regression tracking"
+      ],
+      "lessons": [
+        {
+          "title": "Test sets & edge cases — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Test sets & edge cases within Prompt Evaluation & Rubric Testing. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Pass/fail rubrics — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Pass/fail rubrics within Prompt Evaluation & Rubric Testing. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Comparing prompt v1 vs v2 — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Comparing prompt v1 vs v2 within Prompt Evaluation & Rubric Testing. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Regression tracking — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Regression tracking within Prompt Evaluation & Rubric Testing. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 8 Hands-On Lab",
+        "instructions": "Score 10 test inputs in a Google Sheet evaluation matrix.",
+        "tool": "Google AI Studio (Free)"
+      },
+      "assignment": {
+        "title": "Week 8 Assignment: Prompt Evaluation & Rubric Testing",
+        "instructions": "Deliver an A/B prompt evaluation sheet proving measurable quality gain.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 56,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "prompt-engineering-w8-q1",
+          "prompt": "Which topic is a primary focus of Week 8 (Prompt Evaluation & Rubric Testing)?",
+          "options": [
+            "Test sets & edge cases",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Test sets & edge cases is a foundational concept introduced in Week 8."
+        },
+        {
+          "id": "prompt-engineering-w8-q2",
+          "prompt": "What is the recommended practice approach for Pass/fail rubrics?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "prompt-engineering-w8-q3",
+          "prompt": "Why is Comparing prompt v1 vs v2 important in real-world Prompt Engineering projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Comparing prompt v1 vs v2 directly improves real-world output quality."
+        },
+        {
+          "id": "prompt-engineering-w8-q4",
+          "prompt": "Before submitting your Week 8 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "prompt-engineering-w8-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google AI Studio (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google AI Studio (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Test sets & edge cases",
+          "definition": "Core Week 8 concept in Prompt Engineering applied during Prompt Evaluation & Rubric Testing."
+        },
+        {
+          "term": "Pass/fail rubrics",
+          "definition": "Core Week 8 concept in Prompt Engineering applied during Prompt Evaluation & Rubric Testing."
+        },
+        {
+          "term": "Comparing prompt v1 vs v2",
+          "definition": "Core Week 8 concept in Prompt Engineering applied during Prompt Evaluation & Rubric Testing."
+        },
+        {
+          "term": "Regression tracking",
+          "definition": "Core Week 8 concept in Prompt Engineering applied during Prompt Evaluation & Rubric Testing."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "LLM Evaluation Basics",
+          "url": "https://www.promptingguide.ai/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 9,
+      "level": "INTERMEDIATE",
+      "title": "Multimodal Prompting (Images, PDFs & Tables)",
+      "summary": "Week 9 of Prompt Engineering focuses on Analyzing receipts & charts, Summarizing long PDFs, Extracting tables from scans, Verification habits, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Analyzing receipts & charts and Summarizing long PDFs.",
+        "Apply Extracting tables from scans in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Analyzing receipts & charts",
+        "Summarizing long PDFs",
+        "Extracting tables from scans",
+        "Verification habits"
+      ],
+      "lessons": [
+        {
+          "title": "Analyzing receipts & charts — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Analyzing receipts & charts within Multimodal Prompting (Images, PDFs & Tables). Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Summarizing long PDFs — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Summarizing long PDFs within Multimodal Prompting (Images, PDFs & Tables). Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Extracting tables from scans — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Extracting tables from scans within Multimodal Prompting (Images, PDFs & Tables). Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Verification habits — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Verification habits within Multimodal Prompting (Images, PDFs & Tables). Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 9 Hands-On Lab",
+        "instructions": "Extract structured inventory data from a sample photo/PDF.",
+        "tool": "Google AI Studio (Free)"
+      },
+      "assignment": {
+        "title": "Week 9 Assignment: Multimodal Prompting (Images, PDFs & Tables)",
+        "instructions": "Build a PDF-to-executive-brief analysis workflow.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 63,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "prompt-engineering-w9-q1",
+          "prompt": "Which topic is a primary focus of Week 9 (Multimodal Prompting (Images, PDFs & Tables))?",
+          "options": [
+            "Analyzing receipts & charts",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Analyzing receipts & charts is a foundational concept introduced in Week 9."
+        },
+        {
+          "id": "prompt-engineering-w9-q2",
+          "prompt": "What is the recommended practice approach for Summarizing long PDFs?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "prompt-engineering-w9-q3",
+          "prompt": "Why is Extracting tables from scans important in real-world Prompt Engineering projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Extracting tables from scans directly improves real-world output quality."
+        },
+        {
+          "id": "prompt-engineering-w9-q4",
+          "prompt": "Before submitting your Week 9 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "prompt-engineering-w9-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google AI Studio (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google AI Studio (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Analyzing receipts & charts",
+          "definition": "Core Week 9 concept in Prompt Engineering applied during Multimodal Prompting (Images, PDFs & Tables)."
+        },
+        {
+          "term": "Summarizing long PDFs",
+          "definition": "Core Week 9 concept in Prompt Engineering applied during Multimodal Prompting (Images, PDFs & Tables)."
+        },
+        {
+          "term": "Extracting tables from scans",
+          "definition": "Core Week 9 concept in Prompt Engineering applied during Multimodal Prompting (Images, PDFs & Tables)."
+        },
+        {
+          "term": "Verification habits",
+          "definition": "Core Week 9 concept in Prompt Engineering applied during Multimodal Prompting (Images, PDFs & Tables)."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Gemini Multimodal Docs",
+          "url": "https://ai.google.dev/gemini-api/docs/vision"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 10,
+      "level": "INTERMEDIATE",
+      "title": "Data, Coding & Spreadsheet Prompting",
+      "summary": "Week 10 of Prompt Engineering focuses on Generating Excel & SQL formulas, Explaining errors, Writing test cases, Reviewing AI code safely, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Generating Excel & SQL formulas and Explaining errors.",
+        "Apply Writing test cases in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Generating Excel & SQL formulas",
+        "Explaining errors",
+        "Writing test cases",
+        "Reviewing AI code safely"
+      ],
+      "lessons": [
+        {
+          "title": "Generating Excel & SQL formulas — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Generating Excel & SQL formulas within Data, Coding & Spreadsheet Prompting. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Explaining errors — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Explaining errors within Data, Coding & Spreadsheet Prompting. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Writing test cases — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Writing test cases within Data, Coding & Spreadsheet Prompting. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Reviewing AI code safely — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Reviewing AI code safely within Data, Coding & Spreadsheet Prompting. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 10 Hands-On Lab",
+        "instructions": "Use AI to draft and verify 5 SQL queries and Excel formulas.",
+        "tool": "Google AI Studio (Free)"
+      },
+      "assignment": {
+        "title": "Week 10 Assignment: Data, Coding & Spreadsheet Prompting",
+        "instructions": "Document a safe AI-assisted data cleaning workflow with human checks.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 70,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "prompt-engineering-w10-q1",
+          "prompt": "Which topic is a primary focus of Week 10 (Data, Coding & Spreadsheet Prompting)?",
+          "options": [
+            "Generating Excel & SQL formulas",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Generating Excel & SQL formulas is a foundational concept introduced in Week 10."
+        },
+        {
+          "id": "prompt-engineering-w10-q2",
+          "prompt": "What is the recommended practice approach for Explaining errors?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "prompt-engineering-w10-q3",
+          "prompt": "Why is Writing test cases important in real-world Prompt Engineering projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Writing test cases directly improves real-world output quality."
+        },
+        {
+          "id": "prompt-engineering-w10-q4",
+          "prompt": "Before submitting your Week 10 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "prompt-engineering-w10-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google AI Studio (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google AI Studio (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Generating Excel & SQL formulas",
+          "definition": "Core Week 10 concept in Prompt Engineering applied during Data, Coding & Spreadsheet Prompting."
+        },
+        {
+          "term": "Explaining errors",
+          "definition": "Core Week 10 concept in Prompt Engineering applied during Data, Coding & Spreadsheet Prompting."
+        },
+        {
+          "term": "Writing test cases",
+          "definition": "Core Week 10 concept in Prompt Engineering applied during Data, Coding & Spreadsheet Prompting."
+        },
+        {
+          "term": "Reviewing AI code safely",
+          "definition": "Core Week 10 concept in Prompt Engineering applied during Data, Coding & Spreadsheet Prompting."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Google AI Studio",
+          "url": "https://aistudio.google.com/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 11,
+      "level": "INTERMEDIATE",
+      "title": "AI Safety, Privacy, NDPR & Prompt Injection",
+      "summary": "Week 11 of Prompt Engineering focuses on PII redaction before prompting, Prompt injection attacks, Copyright & attribution, Organizational AI policies, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of PII redaction before prompting and Prompt injection attacks.",
+        "Apply Copyright & attribution in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "PII redaction before prompting",
+        "Prompt injection attacks",
+        "Copyright & attribution",
+        "Organizational AI policies"
+      ],
+      "lessons": [
+        {
+          "title": "PII redaction before prompting — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn PII redaction before prompting within AI Safety, Privacy, NDPR & Prompt Injection. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Prompt injection attacks — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Prompt injection attacks within AI Safety, Privacy, NDPR & Prompt Injection. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Copyright & attribution — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Copyright & attribution within AI Safety, Privacy, NDPR & Prompt Injection. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Organizational AI policies — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Organizational AI policies within AI Safety, Privacy, NDPR & Prompt Injection. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 11 Hands-On Lab",
+        "instructions": "Identify 5 prompt-injection vulnerabilities in a customer bot prompt.",
+        "tool": "Google AI Studio (Free)"
+      },
+      "assignment": {
+        "title": "Week 11 Assignment: AI Safety, Privacy, NDPR & Prompt Injection",
+        "instructions": "Write a 1-page Safe AI Usage & Privacy Policy for an SME.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 77,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "prompt-engineering-w11-q1",
+          "prompt": "Which topic is a primary focus of Week 11 (AI Safety, Privacy, NDPR & Prompt Injection)?",
+          "options": [
+            "PII redaction before prompting",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "PII redaction before prompting is a foundational concept introduced in Week 11."
+        },
+        {
+          "id": "prompt-engineering-w11-q2",
+          "prompt": "What is the recommended practice approach for Prompt injection attacks?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "prompt-engineering-w11-q3",
+          "prompt": "Why is Copyright & attribution important in real-world Prompt Engineering projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Copyright & attribution directly improves real-world output quality."
+        },
+        {
+          "id": "prompt-engineering-w11-q4",
+          "prompt": "Before submitting your Week 11 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "prompt-engineering-w11-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google AI Studio (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google AI Studio (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "PII redaction before prompting",
+          "definition": "Core Week 11 concept in Prompt Engineering applied during AI Safety, Privacy, NDPR & Prompt Injection."
+        },
+        {
+          "term": "Prompt injection attacks",
+          "definition": "Core Week 11 concept in Prompt Engineering applied during AI Safety, Privacy, NDPR & Prompt Injection."
+        },
+        {
+          "term": "Copyright & attribution",
+          "definition": "Core Week 11 concept in Prompt Engineering applied during AI Safety, Privacy, NDPR & Prompt Injection."
+        },
+        {
+          "term": "Organizational AI policies",
+          "definition": "Core Week 11 concept in Prompt Engineering applied during AI Safety, Privacy, NDPR & Prompt Injection."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "OWASP Top 10 for LLM Apps",
+          "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 12,
+      "level": "INTERMEDIATE",
+      "title": "Capstone Project: Evaluated Domain Prompt Playbook",
+      "summary": "Week 12 of Prompt Engineering focuses on 10-template playbook, Edge-case test matrix, Usage SOP, Portfolio publish, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of 10-template playbook and Edge-case test matrix.",
+        "Apply Usage SOP in a browser-based hands-on exercise.",
+        "Deliver a verified capstone project meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "10-template playbook",
+        "Edge-case test matrix",
+        "Usage SOP",
+        "Portfolio publish"
+      ],
+      "lessons": [
+        {
+          "title": "10-template playbook — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn 10-template playbook within Capstone Project: Evaluated Domain Prompt Playbook. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Edge-case test matrix — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Edge-case test matrix within Capstone Project: Evaluated Domain Prompt Playbook. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Usage SOP — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Usage SOP within Capstone Project: Evaluated Domain Prompt Playbook. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Portfolio publish — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Portfolio publish within Capstone Project: Evaluated Domain Prompt Playbook. Work through the step-by-step examples in Google AI Studio (Free), check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 12 Hands-On Lab",
+        "instructions": "Run final evaluation pass across all 10 templates.",
+        "tool": "Google AI Studio (Free)"
+      },
+      "assignment": {
+        "title": "Capstone: Evaluated Domain Prompt Playbook & Workflow System",
+        "instructions": "Design 10 production-grade prompt templates for a chosen domain (marketing, HR, operations, education, or software), test each across 5 edge cases, score outputs on a rubric, and document guardrails.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 84,
+        "isCapstone": true,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "prompt-engineering-w12-q1",
+          "prompt": "Which topic is a primary focus of Week 12 (Capstone Project: Evaluated Domain Prompt Playbook)?",
+          "options": [
+            "10-template playbook",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "10-template playbook is a foundational concept introduced in Week 12."
+        },
+        {
+          "id": "prompt-engineering-w12-q2",
+          "prompt": "What is the recommended practice approach for Edge-case test matrix?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "prompt-engineering-w12-q3",
+          "prompt": "Why is Usage SOP important in real-world Prompt Engineering projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Usage SOP directly improves real-world output quality."
+        },
+        {
+          "id": "prompt-engineering-w12-q4",
+          "prompt": "Before submitting your Week 12 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "prompt-engineering-w12-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "Google AI Studio (Free)",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like Google AI Studio (Free)."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "10-template playbook",
+          "definition": "Core Week 12 concept in Prompt Engineering applied during Capstone Project: Evaluated Domain Prompt Playbook."
+        },
+        {
+          "term": "Edge-case test matrix",
+          "definition": "Core Week 12 concept in Prompt Engineering applied during Capstone Project: Evaluated Domain Prompt Playbook."
+        },
+        {
+          "term": "Usage SOP",
+          "definition": "Core Week 12 concept in Prompt Engineering applied during Capstone Project: Evaluated Domain Prompt Playbook."
+        },
+        {
+          "term": "Portfolio publish",
+          "definition": "Core Week 12 concept in Prompt Engineering applied during Capstone Project: Evaluated Domain Prompt Playbook."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Google AI Docs",
+          "url": "https://ai.google.dev/"
+        }
+      ],
+      "isCapstone": true
+    }
+  ]
+}

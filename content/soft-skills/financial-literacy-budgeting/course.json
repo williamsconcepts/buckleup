@@ -1,0 +1,209 @@
+{
+  "slug": "financial-literacy-budgeting",
+  "categorySlug": "soft-skills",
+  "title": "Financial Literacy & Budgeting",
+  "subtitle": "Manage Naira cash flow, emergency savings, and smart financial habits.",
+  "overview": "A free 2-week course on tracking expenses, building a Naira budget, creating an emergency fund, avoiding predatory debt, and understanding saving vs investing.",
+  "prerequisites": "Open to anyone—free, self-paced, and requires no prior background.",
+  "targetOutcomes": [
+    "Understand practical frameworks for financial literacy & budgeting.",
+    "Complete a structured personal reflection exercise you can reuse.",
+    "Apply curated free resources to sustain long-term growth."
+  ],
+  "toolsRequired": [
+    "Smartphone or Browser",
+    "Notebook / Google Docs"
+  ],
+  "type": "SOFT",
+  "durationWeeks": 2,
+  "beginnerPriceKobo": 0,
+  "intermediatePriceKobo": 0,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Financial Literacy & Budgeting — Part 1",
+      "summary": "A free 2-week course on tracking expenses, building a Naira budget, creating an emergency fund, avoiding predatory debt, and understanding saving vs investing.",
+      "learningObjectives": [
+        "Apply tracking every naira: income vs expenses in your weekly routine.",
+        "Apply practical budgeting (50/30/20 adapted) in your weekly routine."
+      ],
+      "topics": [
+        "Tracking Every Naira: Income vs Expenses",
+        "Practical Budgeting (50/30/20 Adapted)"
+      ],
+      "lessons": [
+        {
+          "title": "Tracking Every Naira: Income vs Expenses",
+          "type": "TEXT",
+          "content": "You cannot improve cash flow you do not measure—categorize fixed vs variable spending. Curated external resource: Khan Academy — Personal Finance (https://www.khanacademy.org/college-careers-more/personal-finance).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Practical Budgeting (50/30/20 Adapted)",
+          "type": "TEXT",
+          "content": "Adapt percentage budgets realistically for irregular or student/early-career income. Curated external resource: CFPB — Budgeting Tools (https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Build a 1-month Naira cash-flow budget separating essentials, savings/emergency fund, and discretionary spending.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "financial-literacy-budgeting-w1-q1",
+          "prompt": "What is the core takeaway of \"Tracking Every Naira: Income vs Expenses\"?",
+          "options": [
+            "You cannot improve cash flow you do not measure—categorize fixed vs variable spending.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "financial-literacy-budgeting-w1-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "financial-literacy-budgeting-w1-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Khan Academy — Personal Finance",
+          "url": "https://www.khanacademy.org/college-careers-more/personal-finance"
+        },
+        {
+          "title": "CFPB — Budgeting Tools",
+          "url": "https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Khan Academy — Personal Finance",
+          "type": "LINK",
+          "externalUrl": "https://www.khanacademy.org/college-careers-more/personal-finance"
+        },
+        {
+          "title": "CFPB — Budgeting Tools",
+          "type": "LINK",
+          "externalUrl": "https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Financial Literacy & Budgeting — Part 2",
+      "summary": "A free 2-week course on tracking expenses, building a Naira budget, creating an emergency fund, avoiding predatory debt, and understanding saving vs investing.",
+      "learningObjectives": [
+        "Apply emergency funds & avoiding high-interest debt in your weekly routine.",
+        "Apply compound interest & long-term investing basics in your weekly routine."
+      ],
+      "topics": [
+        "Emergency Funds & Avoiding High-Interest Debt",
+        "Compound Interest & Long-Term Investing Basics"
+      ],
+      "lessons": [
+        {
+          "title": "Emergency Funds & Avoiding High-Interest Debt",
+          "type": "TEXT",
+          "content": "Build 3–6 months of core expenses and recognize the true annualized cost of quick-loan apps. Curated external resource: Investopedia — Emergency Fund (https://www.investopedia.com/terms/e/emergency_fund.asp).",
+          "durationMinutes": 12,
+          "isPreview": true
+        },
+        {
+          "title": "Compound Interest & Long-Term Investing Basics",
+          "type": "TEXT",
+          "content": "Understand inflation, risk diversification, and spotting investment scams. Curated external resource: SEC Nigeria — Investor Education (https://sec.gov.ng/).",
+          "durationMinutes": 12,
+          "isPreview": true
+        }
+      ],
+      "practiceTask": {
+        "title": "Personal Reflection Exercise",
+        "instructions": "Build a 1-month Naira cash-flow budget separating essentials, savings/emergency fund, and discretionary spending.",
+        "tool": "Notebook or Google Docs"
+      },
+      "quiz": [
+        {
+          "id": "financial-literacy-budgeting-w2-q1",
+          "prompt": "What is the core takeaway of \"Emergency Funds & Avoiding High-Interest Debt\"?",
+          "options": [
+            "Build 3–6 months of core expenses and recognize the true annualized cost of quick-loan apps.",
+            "Ignore feedback and avoid planning",
+            "Wait for perfection before starting",
+            "Rely on luck alone"
+          ],
+          "correctOptionIndex": 0
+        },
+        {
+          "id": "financial-literacy-budgeting-w2-q2",
+          "prompt": "How should you turn a soft-skill concept into lasting behavior?",
+          "options": [
+            "Read once and forget",
+            "Apply one small concrete action this week and review results",
+            "Only study theory without practice",
+            "Wait until next year"
+          ],
+          "correctOptionIndex": 1
+        },
+        {
+          "id": "financial-literacy-budgeting-w2-q3",
+          "prompt": "How much does a Buckle Up Academy soft-skill course cost?",
+          "options": [
+            "₦0 — Always Free with instant enrollment",
+            "₦50,000",
+            "₦25,000",
+            "Requires instructor approval"
+          ],
+          "correctOptionIndex": 0
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Investopedia — Emergency Fund",
+          "url": "https://www.investopedia.com/terms/e/emergency_fund.asp"
+        },
+        {
+          "title": "SEC Nigeria — Investor Education",
+          "url": "https://sec.gov.ng/"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Investopedia — Emergency Fund",
+          "type": "LINK",
+          "externalUrl": "https://www.investopedia.com/terms/e/emergency_fund.asp"
+        },
+        {
+          "title": "SEC Nigeria — Investor Education",
+          "type": "LINK",
+          "externalUrl": "https://sec.gov.ng/"
+        }
+      ],
+      "isCapstone": false
+    }
+  ]
+}

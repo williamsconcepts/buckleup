@@ -1,0 +1,2042 @@
+{
+  "slug": "javascript",
+  "categorySlug": "web-development",
+  "title": "JavaScript",
+  "subtitle": "Master core programming logic, DOM interactivity, and async APIs.",
+  "overview": "Go from zero programming experience to building interactive, API-driven web applications using modern ES6+ JavaScript in browser-based coding tools.",
+  "prerequisites": "Zero prior experience required. All exercises run in free browser-based tools on laptops or tablets.",
+  "targetOutcomes": [
+    "Write clean ES6+ JavaScript using variables, functions, arrays, objects, and control flow.",
+    "Manipulate the DOM, handle user events, and persist state in localStorage.",
+    "Consume REST APIs cleanly with async/await, error handling, and loading states.",
+    "Build and deploy a complete interactive web application for your portfolio."
+  ],
+  "toolsRequired": [
+    "GitHub Codespaces",
+    "Browser DevTools Console",
+    "PlayCode / CodePen",
+    "GitHub Pages"
+  ],
+  "type": "HARD",
+  "durationWeeks": 12,
+  "beginnerPriceKobo": 3500000,
+  "intermediatePriceKobo": 4500000,
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "level": "BEGINNER",
+      "title": "Variables, Data Types & Operators",
+      "summary": "Week 1 of JavaScript focuses on let vs const, Strings, numbers & booleans, Template literals, Console debugging, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of let vs const and Strings, numbers & booleans.",
+        "Apply Template literals in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "let vs const",
+        "Strings, numbers & booleans",
+        "Template literals",
+        "Console debugging"
+      ],
+      "lessons": [
+        {
+          "title": "let vs const — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn let vs const within Variables, Data Types & Operators. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": true
+        },
+        {
+          "title": "Strings, numbers & booleans — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Strings, numbers & booleans within Variables, Data Types & Operators. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Template literals — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Template literals within Variables, Data Types & Operators. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Console debugging — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Console debugging within Variables, Data Types & Operators. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 1 Hands-On Lab",
+        "instructions": "Build a Naira-to-kobo price converter in the browser console.",
+        "tool": "GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 1 Assignment: Variables, Data Types & Operators",
+        "instructions": "Write 5 utility functions for receipts, discounts, and greetings.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 7,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "javascript-w1-q1",
+          "prompt": "Which topic is a primary focus of Week 1 (Variables, Data Types & Operators)?",
+          "options": [
+            "let vs const",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "let vs const is a foundational concept introduced in Week 1."
+        },
+        {
+          "id": "javascript-w1-q2",
+          "prompt": "What is the recommended practice approach for Strings, numbers & booleans?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "javascript-w1-q3",
+          "prompt": "Why is Template literals important in real-world JavaScript projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Template literals directly improves real-world output quality."
+        },
+        {
+          "id": "javascript-w1-q4",
+          "prompt": "Before submitting your Week 1 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "javascript-w1-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "let vs const",
+          "definition": "Core Week 1 concept in JavaScript applied during Variables, Data Types & Operators."
+        },
+        {
+          "term": "Strings, numbers & booleans",
+          "definition": "Core Week 1 concept in JavaScript applied during Variables, Data Types & Operators."
+        },
+        {
+          "term": "Template literals",
+          "definition": "Core Week 1 concept in JavaScript applied during Variables, Data Types & Operators."
+        },
+        {
+          "term": "Console debugging",
+          "definition": "Core Week 1 concept in JavaScript applied during Variables, Data Types & Operators."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN JS First Steps",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 2,
+      "level": "BEGINNER",
+      "title": "Conditionals, Loops & Problem Solving",
+      "summary": "Week 2 of JavaScript focuses on if/else & switch, Comparison & logical ops, for & while loops, Tracing logic step by step, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of if/else & switch and Comparison & logical ops.",
+        "Apply for & while loops in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "if/else & switch",
+        "Comparison & logical ops",
+        "for & while loops",
+        "Tracing logic step by step"
+      ],
+      "lessons": [
+        {
+          "title": "if/else & switch — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn if/else & switch within Conditionals, Loops & Problem Solving. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Comparison & logical ops — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Comparison & logical ops within Conditionals, Loops & Problem Solving. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "for & while loops — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn for & while loops within Conditionals, Loops & Problem Solving. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Tracing logic step by step — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Tracing logic step by step within Conditionals, Loops & Problem Solving. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 2 Hands-On Lab",
+        "instructions": "Write a grading classifier that maps scores (0–100) to grades.",
+        "tool": "GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 2 Assignment: Conditionals, Loops & Problem Solving",
+        "instructions": "Build a quiz score evaluator with pass/fail summary logic.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 14,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "javascript-w2-q1",
+          "prompt": "Which topic is a primary focus of Week 2 (Conditionals, Loops & Problem Solving)?",
+          "options": [
+            "if/else & switch",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "if/else & switch is a foundational concept introduced in Week 2."
+        },
+        {
+          "id": "javascript-w2-q2",
+          "prompt": "What is the recommended practice approach for Comparison & logical ops?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "javascript-w2-q3",
+          "prompt": "Why is for & while loops important in real-world JavaScript projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "for & while loops directly improves real-world output quality."
+        },
+        {
+          "id": "javascript-w2-q4",
+          "prompt": "Before submitting your Week 2 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "javascript-w2-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "if/else & switch",
+          "definition": "Core Week 2 concept in JavaScript applied during Conditionals, Loops & Problem Solving."
+        },
+        {
+          "term": "Comparison & logical ops",
+          "definition": "Core Week 2 concept in JavaScript applied during Conditionals, Loops & Problem Solving."
+        },
+        {
+          "term": "for & while loops",
+          "definition": "Core Week 2 concept in JavaScript applied during Conditionals, Loops & Problem Solving."
+        },
+        {
+          "term": "Tracing logic step by step",
+          "definition": "Core Week 2 concept in JavaScript applied during Conditionals, Loops & Problem Solving."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Building Blocks",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 3,
+      "level": "BEGINNER",
+      "title": "Functions, Scope & Clean Code",
+      "summary": "Week 3 of JavaScript focuses on Function declarations & arrows, Parameters & return values, Block scope, Pure functions, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Function declarations & arrows and Parameters & return values.",
+        "Apply Block scope in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Function declarations & arrows",
+        "Parameters & return values",
+        "Block scope",
+        "Pure functions"
+      ],
+      "lessons": [
+        {
+          "title": "Function declarations & arrows — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Function declarations & arrows within Functions, Scope & Clean Code. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Parameters & return values — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Parameters & return values within Functions, Scope & Clean Code. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Block scope — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Block scope within Functions, Scope & Clean Code. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Pure functions — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Pure functions within Functions, Scope & Clean Code. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 3 Hands-On Lab",
+        "instructions": "Refactor repetitive calculation code into reusable pure functions.",
+        "tool": "GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 3 Assignment: Functions, Scope & Clean Code",
+        "instructions": "Create a mini library of 6 tested business calculation functions.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 21,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "javascript-w3-q1",
+          "prompt": "Which topic is a primary focus of Week 3 (Functions, Scope & Clean Code)?",
+          "options": [
+            "Function declarations & arrows",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Function declarations & arrows is a foundational concept introduced in Week 3."
+        },
+        {
+          "id": "javascript-w3-q2",
+          "prompt": "What is the recommended practice approach for Parameters & return values?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "javascript-w3-q3",
+          "prompt": "Why is Block scope important in real-world JavaScript projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Block scope directly improves real-world output quality."
+        },
+        {
+          "id": "javascript-w3-q4",
+          "prompt": "Before submitting your Week 3 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "javascript-w3-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Function declarations & arrows",
+          "definition": "Core Week 3 concept in JavaScript applied during Functions, Scope & Clean Code."
+        },
+        {
+          "term": "Parameters & return values",
+          "definition": "Core Week 3 concept in JavaScript applied during Functions, Scope & Clean Code."
+        },
+        {
+          "term": "Block scope",
+          "definition": "Core Week 3 concept in JavaScript applied during Functions, Scope & Clean Code."
+        },
+        {
+          "term": "Pure functions",
+          "definition": "Core Week 3 concept in JavaScript applied during Functions, Scope & Clean Code."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Functions",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 4,
+      "level": "BEGINNER",
+      "title": "Arrays & Objects for Real-World Data",
+      "summary": "Week 4 of JavaScript focuses on Object literals & destructuring, map, filter, reduce, Sorting & searching, Nested JSON structures, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Object literals & destructuring and map, filter, reduce.",
+        "Apply Sorting & searching in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Object literals & destructuring",
+        "map, filter, reduce",
+        "Sorting & searching",
+        "Nested JSON structures"
+      ],
+      "lessons": [
+        {
+          "title": "Object literals & destructuring — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Object literals & destructuring within Arrays & Objects for Real-World Data. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "map, filter, reduce — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn map, filter, reduce within Arrays & Objects for Real-World Data. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Sorting & searching — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Sorting & searching within Arrays & Objects for Real-World Data. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Nested JSON structures — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Nested JSON structures within Arrays & Objects for Real-World Data. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 4 Hands-On Lab",
+        "instructions": "Filter and summarize a list of 20 student enrollment records.",
+        "tool": "GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 4 Assignment: Arrays & Objects for Real-World Data",
+        "instructions": "Build a course catalog search and category summary script.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 28,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "javascript-w4-q1",
+          "prompt": "Which topic is a primary focus of Week 4 (Arrays & Objects for Real-World Data)?",
+          "options": [
+            "Object literals & destructuring",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Object literals & destructuring is a foundational concept introduced in Week 4."
+        },
+        {
+          "id": "javascript-w4-q2",
+          "prompt": "What is the recommended practice approach for map, filter, reduce?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "javascript-w4-q3",
+          "prompt": "Why is Sorting & searching important in real-world JavaScript projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Sorting & searching directly improves real-world output quality."
+        },
+        {
+          "id": "javascript-w4-q4",
+          "prompt": "Before submitting your Week 4 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "javascript-w4-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Object literals & destructuring",
+          "definition": "Core Week 4 concept in JavaScript applied during Arrays & Objects for Real-World Data."
+        },
+        {
+          "term": "map, filter, reduce",
+          "definition": "Core Week 4 concept in JavaScript applied during Arrays & Objects for Real-World Data."
+        },
+        {
+          "term": "Sorting & searching",
+          "definition": "Core Week 4 concept in JavaScript applied during Arrays & Objects for Real-World Data."
+        },
+        {
+          "term": "Nested JSON structures",
+          "definition": "Core Week 4 concept in JavaScript applied during Arrays & Objects for Real-World Data."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Working with Objects",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 5,
+      "level": "BEGINNER",
+      "title": "DOM Manipulation & Event Handling",
+      "summary": "Week 5 of JavaScript focuses on querySelector & DOM tree, addEventListener, Form submission handling, Dynamic rendering, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of querySelector & DOM tree and addEventListener.",
+        "Apply Form submission handling in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "querySelector & DOM tree",
+        "addEventListener",
+        "Form submission handling",
+        "Dynamic rendering"
+      ],
+      "lessons": [
+        {
+          "title": "querySelector & DOM tree — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn querySelector & DOM tree within DOM Manipulation & Event Handling. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "addEventListener — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn addEventListener within DOM Manipulation & Event Handling. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Form submission handling — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Form submission handling within DOM Manipulation & Event Handling. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Dynamic rendering — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Dynamic rendering within DOM Manipulation & Event Handling. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 5 Hands-On Lab",
+        "instructions": "Build an interactive study task checklist in the browser.",
+        "tool": "GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 5 Assignment: DOM Manipulation & Event Handling",
+        "instructions": "Create a live budget calculator UI with instant totals.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 35,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "javascript-w5-q1",
+          "prompt": "Which topic is a primary focus of Week 5 (DOM Manipulation & Event Handling)?",
+          "options": [
+            "querySelector & DOM tree",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "querySelector & DOM tree is a foundational concept introduced in Week 5."
+        },
+        {
+          "id": "javascript-w5-q2",
+          "prompt": "What is the recommended practice approach for addEventListener?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "javascript-w5-q3",
+          "prompt": "Why is Form submission handling important in real-world JavaScript projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Form submission handling directly improves real-world output quality."
+        },
+        {
+          "id": "javascript-w5-q4",
+          "prompt": "Before submitting your Week 5 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "javascript-w5-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "querySelector & DOM tree",
+          "definition": "Core Week 5 concept in JavaScript applied during DOM Manipulation & Event Handling."
+        },
+        {
+          "term": "addEventListener",
+          "definition": "Core Week 5 concept in JavaScript applied during DOM Manipulation & Event Handling."
+        },
+        {
+          "term": "Form submission handling",
+          "definition": "Core Week 5 concept in JavaScript applied during DOM Manipulation & Event Handling."
+        },
+        {
+          "term": "Dynamic rendering",
+          "definition": "Core Week 5 concept in JavaScript applied during DOM Manipulation & Event Handling."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Manipulating Documents",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Manipulating_documents"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 6,
+      "level": "BEGINNER",
+      "title": "Beginner Milestone: Interactive Study Planner",
+      "summary": "Week 6 of JavaScript focuses on localStorage persistence, JSON.stringify/parse, Input validation, Beginner review, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of localStorage persistence and JSON.stringify/parse.",
+        "Apply Input validation in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "localStorage persistence",
+        "JSON.stringify/parse",
+        "Input validation",
+        "Beginner review"
+      ],
+      "lessons": [
+        {
+          "title": "localStorage persistence — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn localStorage persistence within Beginner Milestone: Interactive Study Planner. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "JSON.stringify/parse — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn JSON.stringify/parse within Beginner Milestone: Interactive Study Planner. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Input validation — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Input validation within Beginner Milestone: Interactive Study Planner. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Beginner review — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Beginner review within Beginner Milestone: Interactive Study Planner. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 6 Hands-On Lab",
+        "instructions": "Save and reload user tasks across browser refreshes.",
+        "tool": "GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 6 Assignment: Beginner Milestone: Interactive Study Planner",
+        "instructions": "Submit a deployed interactive Weekly Study Planner (Beginner Milestone).",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 42,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "javascript-w6-q1",
+          "prompt": "Which topic is a primary focus of Week 6 (Beginner Milestone: Interactive Study Planner)?",
+          "options": [
+            "localStorage persistence",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "localStorage persistence is a foundational concept introduced in Week 6."
+        },
+        {
+          "id": "javascript-w6-q2",
+          "prompt": "What is the recommended practice approach for JSON.stringify/parse?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "javascript-w6-q3",
+          "prompt": "Why is Input validation important in real-world JavaScript projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Input validation directly improves real-world output quality."
+        },
+        {
+          "id": "javascript-w6-q4",
+          "prompt": "Before submitting your Week 6 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "javascript-w6-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "localStorage persistence",
+          "definition": "Core Week 6 concept in JavaScript applied during Beginner Milestone: Interactive Study Planner."
+        },
+        {
+          "term": "JSON.stringify/parse",
+          "definition": "Core Week 6 concept in JavaScript applied during Beginner Milestone: Interactive Study Planner."
+        },
+        {
+          "term": "Input validation",
+          "definition": "Core Week 6 concept in JavaScript applied during Beginner Milestone: Interactive Study Planner."
+        },
+        {
+          "term": "Beginner review",
+          "definition": "Core Week 6 concept in JavaScript applied during Beginner Milestone: Interactive Study Planner."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Web Storage API",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 7,
+      "level": "INTERMEDIATE",
+      "title": "Modern ES6+ Modules & Error Handling",
+      "summary": "Week 7 of JavaScript focuses on import/export modules, Spread/rest & optional chaining, try/catch & custom Errors, Defensive coding, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of import/export modules and Spread/rest & optional chaining.",
+        "Apply try/catch & custom Errors in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "import/export modules",
+        "Spread/rest & optional chaining",
+        "try/catch & custom Errors",
+        "Defensive coding"
+      ],
+      "lessons": [
+        {
+          "title": "import/export modules — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn import/export modules within Modern ES6+ Modules & Error Handling. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Spread/rest & optional chaining — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Spread/rest & optional chaining within Modern ES6+ Modules & Error Handling. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "try/catch & custom Errors — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn try/catch & custom Errors within Modern ES6+ Modules & Error Handling. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Defensive coding — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Defensive coding within Modern ES6+ Modules & Error Handling. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 7 Hands-On Lab",
+        "instructions": "Split a single-file script into clean ES modules.",
+        "tool": "GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 7 Assignment: Modern ES6+ Modules & Error Handling",
+        "instructions": "Refactor your planner into modular state, storage, and UI files.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 49,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "javascript-w7-q1",
+          "prompt": "Which topic is a primary focus of Week 7 (Modern ES6+ Modules & Error Handling)?",
+          "options": [
+            "import/export modules",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "import/export modules is a foundational concept introduced in Week 7."
+        },
+        {
+          "id": "javascript-w7-q2",
+          "prompt": "What is the recommended practice approach for Spread/rest & optional chaining?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "javascript-w7-q3",
+          "prompt": "Why is try/catch & custom Errors important in real-world JavaScript projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "try/catch & custom Errors directly improves real-world output quality."
+        },
+        {
+          "id": "javascript-w7-q4",
+          "prompt": "Before submitting your Week 7 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "javascript-w7-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "import/export modules",
+          "definition": "Core Week 7 concept in JavaScript applied during Modern ES6+ Modules & Error Handling."
+        },
+        {
+          "term": "Spread/rest & optional chaining",
+          "definition": "Core Week 7 concept in JavaScript applied during Modern ES6+ Modules & Error Handling."
+        },
+        {
+          "term": "try/catch & custom Errors",
+          "definition": "Core Week 7 concept in JavaScript applied during Modern ES6+ Modules & Error Handling."
+        },
+        {
+          "term": "Defensive coding",
+          "definition": "Core Week 7 concept in JavaScript applied during Modern ES6+ Modules & Error Handling."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN JavaScript Modules",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 8,
+      "level": "INTERMEDIATE",
+      "title": "Asynchronous JavaScript: Promises & Async/Await",
+      "summary": "Week 8 of JavaScript focuses on Event loop basics, Promises & chaining, async/await, Handling timeouts & retries, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Event loop basics and Promises & chaining.",
+        "Apply async/await in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Event loop basics",
+        "Promises & chaining",
+        "async/await",
+        "Handling timeouts & retries"
+      ],
+      "lessons": [
+        {
+          "title": "Event loop basics — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Event loop basics within Asynchronous JavaScript: Promises & Async/Await. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Promises & chaining — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Promises & chaining within Asynchronous JavaScript: Promises & Async/Await. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "async/await — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn async/await within Asynchronous JavaScript: Promises & Async/Await. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Handling timeouts & retries — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Handling timeouts & retries within Asynchronous JavaScript: Promises & Async/Await. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 8 Hands-On Lab",
+        "instructions": "Simulate sequential and parallel async tasks with Promise.all.",
+        "tool": "GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 8 Assignment: Asynchronous JavaScript: Promises & Async/Await",
+        "instructions": "Build an async task runner with loading and retry UI.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 56,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "javascript-w8-q1",
+          "prompt": "Which topic is a primary focus of Week 8 (Asynchronous JavaScript: Promises & Async/Await)?",
+          "options": [
+            "Event loop basics",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Event loop basics is a foundational concept introduced in Week 8."
+        },
+        {
+          "id": "javascript-w8-q2",
+          "prompt": "What is the recommended practice approach for Promises & chaining?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "javascript-w8-q3",
+          "prompt": "Why is async/await important in real-world JavaScript projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "async/await directly improves real-world output quality."
+        },
+        {
+          "id": "javascript-w8-q4",
+          "prompt": "Before submitting your Week 8 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "javascript-w8-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Event loop basics",
+          "definition": "Core Week 8 concept in JavaScript applied during Asynchronous JavaScript: Promises & Async/Await."
+        },
+        {
+          "term": "Promises & chaining",
+          "definition": "Core Week 8 concept in JavaScript applied during Asynchronous JavaScript: Promises & Async/Await."
+        },
+        {
+          "term": "async/await",
+          "definition": "Core Week 8 concept in JavaScript applied during Asynchronous JavaScript: Promises & Async/Await."
+        },
+        {
+          "term": "Handling timeouts & retries",
+          "definition": "Core Week 8 concept in JavaScript applied during Asynchronous JavaScript: Promises & Async/Await."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Async JS",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 9,
+      "level": "INTERMEDIATE",
+      "title": "Working with REST APIs & Fetch",
+      "summary": "Week 9 of JavaScript focuses on HTTP methods & status codes, fetch() & JSON parsing, Empty/loading/error states, AbortController, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of HTTP methods & status codes and fetch() & JSON parsing.",
+        "Apply Empty/loading/error states in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "HTTP methods & status codes",
+        "fetch() & JSON parsing",
+        "Empty/loading/error states",
+        "AbortController"
+      ],
+      "lessons": [
+        {
+          "title": "HTTP methods & status codes — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn HTTP methods & status codes within Working with REST APIs & Fetch. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "fetch() & JSON parsing — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn fetch() & JSON parsing within Working with REST APIs & Fetch. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Empty/loading/error states — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Empty/loading/error states within Working with REST APIs & Fetch. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "AbortController — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn AbortController within Working with REST APIs & Fetch. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 9 Hands-On Lab",
+        "instructions": "Fetch and display live data from a public REST API.",
+        "tool": "GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 9 Assignment: Working with REST APIs & Fetch",
+        "instructions": "Build a searchable country & currency explorer using fetch().",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 63,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "javascript-w9-q1",
+          "prompt": "Which topic is a primary focus of Week 9 (Working with REST APIs & Fetch)?",
+          "options": [
+            "HTTP methods & status codes",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "HTTP methods & status codes is a foundational concept introduced in Week 9."
+        },
+        {
+          "id": "javascript-w9-q2",
+          "prompt": "What is the recommended practice approach for fetch() & JSON parsing?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "javascript-w9-q3",
+          "prompt": "Why is Empty/loading/error states important in real-world JavaScript projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Empty/loading/error states directly improves real-world output quality."
+        },
+        {
+          "id": "javascript-w9-q4",
+          "prompt": "Before submitting your Week 9 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "javascript-w9-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "HTTP methods & status codes",
+          "definition": "Core Week 9 concept in JavaScript applied during Working with REST APIs & Fetch."
+        },
+        {
+          "term": "fetch() & JSON parsing",
+          "definition": "Core Week 9 concept in JavaScript applied during Working with REST APIs & Fetch."
+        },
+        {
+          "term": "Empty/loading/error states",
+          "definition": "Core Week 9 concept in JavaScript applied during Working with REST APIs & Fetch."
+        },
+        {
+          "term": "AbortController",
+          "definition": "Core Week 9 concept in JavaScript applied during Working with REST APIs & Fetch."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Fetch API",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 10,
+      "level": "INTERMEDIATE",
+      "title": "State Management & Client-Side Architecture",
+      "summary": "Week 10 of JavaScript focuses on Single source of truth, Unidirectional data flow, Event delegation, Debouncing search inputs, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Single source of truth and Unidirectional data flow.",
+        "Apply Event delegation in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Single source of truth",
+        "Unidirectional data flow",
+        "Event delegation",
+        "Debouncing search inputs"
+      ],
+      "lessons": [
+        {
+          "title": "Single source of truth — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Single source of truth within State Management & Client-Side Architecture. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Unidirectional data flow — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Unidirectional data flow within State Management & Client-Side Architecture. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Event delegation — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Event delegation within State Management & Client-Side Architecture. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Debouncing search inputs — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Debouncing search inputs within State Management & Client-Side Architecture. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 10 Hands-On Lab",
+        "instructions": "Implement debounced live search across 100 items.",
+        "tool": "GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 10 Assignment: State Management & Client-Side Architecture",
+        "instructions": "Build a multi-filter data table with sorting and pagination.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 70,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "javascript-w10-q1",
+          "prompt": "Which topic is a primary focus of Week 10 (State Management & Client-Side Architecture)?",
+          "options": [
+            "Single source of truth",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Single source of truth is a foundational concept introduced in Week 10."
+        },
+        {
+          "id": "javascript-w10-q2",
+          "prompt": "What is the recommended practice approach for Unidirectional data flow?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "javascript-w10-q3",
+          "prompt": "Why is Event delegation important in real-world JavaScript projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Event delegation directly improves real-world output quality."
+        },
+        {
+          "id": "javascript-w10-q4",
+          "prompt": "Before submitting your Week 10 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "javascript-w10-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Single source of truth",
+          "definition": "Core Week 10 concept in JavaScript applied during State Management & Client-Side Architecture."
+        },
+        {
+          "term": "Unidirectional data flow",
+          "definition": "Core Week 10 concept in JavaScript applied during State Management & Client-Side Architecture."
+        },
+        {
+          "term": "Event delegation",
+          "definition": "Core Week 10 concept in JavaScript applied during State Management & Client-Side Architecture."
+        },
+        {
+          "term": "Debouncing search inputs",
+          "definition": "Core Week 10 concept in JavaScript applied during State Management & Client-Side Architecture."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "javascript.info Events",
+          "url": "https://javascript.info/event-delegation"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 11,
+      "level": "INTERMEDIATE",
+      "title": "Testing JavaScript & Debugging in Production",
+      "summary": "Week 11 of JavaScript focuses on Unit testing with Vitest, Edge-case testing, Browser breakpoints, Avoiding XSS with textContent, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of Unit testing with Vitest and Edge-case testing.",
+        "Apply Browser breakpoints in a browser-based hands-on exercise.",
+        "Deliver a verified weekly assignment meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "Unit testing with Vitest",
+        "Edge-case testing",
+        "Browser breakpoints",
+        "Avoiding XSS with textContent"
+      ],
+      "lessons": [
+        {
+          "title": "Unit testing with Vitest — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn Unit testing with Vitest within Testing JavaScript & Debugging in Production. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Edge-case testing — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Edge-case testing within Testing JavaScript & Debugging in Production. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Browser breakpoints — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Browser breakpoints within Testing JavaScript & Debugging in Production. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Avoiding XSS with textContent — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Avoiding XSS with textContent within Testing JavaScript & Debugging in Production. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 11 Hands-On Lab",
+        "instructions": "Write 8 unit tests for your utility functions.",
+        "tool": "GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Week 11 Assignment: Testing JavaScript & Debugging in Production",
+        "instructions": "Achieve >85% unit test coverage on your capstone core logic.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 77,
+        "isCapstone": false,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "javascript-w11-q1",
+          "prompt": "Which topic is a primary focus of Week 11 (Testing JavaScript & Debugging in Production)?",
+          "options": [
+            "Unit testing with Vitest",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Unit testing with Vitest is a foundational concept introduced in Week 11."
+        },
+        {
+          "id": "javascript-w11-q2",
+          "prompt": "What is the recommended practice approach for Edge-case testing?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "javascript-w11-q3",
+          "prompt": "Why is Browser breakpoints important in real-world JavaScript projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Browser breakpoints directly improves real-world output quality."
+        },
+        {
+          "id": "javascript-w11-q4",
+          "prompt": "Before submitting your Week 11 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "javascript-w11-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "Unit testing with Vitest",
+          "definition": "Core Week 11 concept in JavaScript applied during Testing JavaScript & Debugging in Production."
+        },
+        {
+          "term": "Edge-case testing",
+          "definition": "Core Week 11 concept in JavaScript applied during Testing JavaScript & Debugging in Production."
+        },
+        {
+          "term": "Browser breakpoints",
+          "definition": "Core Week 11 concept in JavaScript applied during Testing JavaScript & Debugging in Production."
+        },
+        {
+          "term": "Avoiding XSS with textContent",
+          "definition": "Core Week 11 concept in JavaScript applied during Testing JavaScript & Debugging in Production."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "Vitest Getting Started",
+          "url": "https://vitest.dev/guide/"
+        }
+      ],
+      "isCapstone": false
+    },
+    {
+      "weekNumber": 12,
+      "level": "INTERMEDIATE",
+      "title": "Capstone Project: SME Expense & Invoice Tracker",
+      "summary": "Week 12 of JavaScript focuses on End-to-end integration, Mobile QA, Deployment, Code walkthrough, with hands-on exercises and a graded deliverable.",
+      "learningObjectives": [
+        "Explain the core principles of End-to-end integration and Mobile QA.",
+        "Apply Deployment in a browser-based hands-on exercise.",
+        "Deliver a verified capstone project meeting the Buckle Up rubric."
+      ],
+      "topics": [
+        "End-to-end integration",
+        "Mobile QA",
+        "Deployment",
+        "Code walkthrough"
+      ],
+      "lessons": [
+        {
+          "title": "End-to-end integration — Core Concepts & Walkthrough",
+          "type": "VIDEO",
+          "content": "In this lesson, you will learn End-to-end integration within Capstone Project: SME Expense & Invoice Tracker. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 18,
+          "isPreview": false
+        },
+        {
+          "title": "Mobile QA — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Mobile QA within Capstone Project: SME Expense & Invoice Tracker. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Deployment — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Deployment within Capstone Project: SME Expense & Invoice Tracker. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        },
+        {
+          "title": "Code walkthrough — Core Concepts & Walkthrough",
+          "type": "TEXT",
+          "content": "In this lesson, you will learn Code walkthrough within Capstone Project: SME Expense & Invoice Tracker. Work through the step-by-step examples in GitHub Codespaces, check common pitfalls, and complete the mini-check before moving to the next lesson.",
+          "durationMinutes": 14,
+          "isPreview": false
+        }
+      ],
+      "practiceTask": {
+        "title": "Week 12 Hands-On Lab",
+        "instructions": "Run full QA on mobile viewport and offline reload.",
+        "tool": "GitHub Codespaces"
+      },
+      "assignment": {
+        "title": "Capstone: Interactive SME Expense & Invoice Tracker Web App",
+        "instructions": "Build a mobile-first JavaScript app with add/edit/delete transactions, category filtering, NGN currency formatting, localStorage persistence, and live exchange-rate API lookup.",
+        "maxScore": 100,
+        "deadlineDaysFromEnroll": 84,
+        "isCapstone": true,
+        "rubric": [
+          {
+            "criterion": "Correctness & Functionality",
+            "points": 40,
+            "description": "Meets all functional requirements with zero critical errors."
+          },
+          {
+            "criterion": "Code / Work Structure & Clarity",
+            "points": 25,
+            "description": "Clean organization, clear naming, and reproducible steps."
+          },
+          {
+            "criterion": "Best Practices & Accessibility/Security",
+            "points": 20,
+            "description": "Applies week standards cleanly with edge cases handled."
+          },
+          {
+            "criterion": "Documentation & Reflection",
+            "points": 15,
+            "description": "Clear README or written explanation of decisions made."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "id": "javascript-w12-q1",
+          "prompt": "Which topic is a primary focus of Week 12 (Capstone Project: SME Expense & Invoice Tracker)?",
+          "options": [
+            "End-to-end integration",
+            "Unrelated legacy hardware",
+            "Manual paper filing",
+            "None of the above"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "End-to-end integration is a foundational concept introduced in Week 12."
+        },
+        {
+          "id": "javascript-w12-q2",
+          "prompt": "What is the recommended practice approach for Mobile QA?",
+          "options": [
+            "Skip testing until Week 12",
+            "Build and verify small working examples in your browser tool",
+            "Memorize syntax without running it",
+            "Copy code without understanding it"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Incremental hands-on verification builds lasting practical fluency."
+        },
+        {
+          "id": "javascript-w12-q3",
+          "prompt": "Why is Deployment important in real-world JavaScript projects?",
+          "options": [
+            "It improves reliability, clarity, and maintainability",
+            "It only applies to desktop-only systems",
+            "It replaces the need for testing",
+            "It is optional filler"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Deployment directly improves real-world output quality."
+        },
+        {
+          "id": "javascript-w12-q4",
+          "prompt": "Before submitting your Week 12 assignment, what should you always check?",
+          "options": [
+            "Only that the filename looks nice",
+            "All rubric criteria, edge cases, and clear documentation",
+            "Nothing—instructors fix broken submissions",
+            "Delete your practice notes"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Checking the rubric prevents avoidable point deductions."
+        },
+        {
+          "id": "javascript-w12-q5",
+          "prompt": "Which free browser-friendly tool is recommended in this course?",
+          "options": [
+            "GitHub Codespaces",
+            "A $3,000 proprietary license",
+            "Offline floppy disk tools",
+            "None—coding on paper only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Buckle Up Academy prioritizes free, browser-based tools like GitHub Codespaces."
+        }
+      ],
+      "keyTerms": [
+        {
+          "term": "End-to-end integration",
+          "definition": "Core Week 12 concept in JavaScript applied during Capstone Project: SME Expense & Invoice Tracker."
+        },
+        {
+          "term": "Mobile QA",
+          "definition": "Core Week 12 concept in JavaScript applied during Capstone Project: SME Expense & Invoice Tracker."
+        },
+        {
+          "term": "Deployment",
+          "definition": "Core Week 12 concept in JavaScript applied during Capstone Project: SME Expense & Invoice Tracker."
+        },
+        {
+          "term": "Code walkthrough",
+          "definition": "Core Week 12 concept in JavaScript applied during Capstone Project: SME Expense & Invoice Tracker."
+        }
+      ],
+      "furtherReading": [
+        {
+          "title": "MDN Deploying Apps",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing"
+        }
+      ],
+      "isCapstone": true
+    }
+  ]
+}
