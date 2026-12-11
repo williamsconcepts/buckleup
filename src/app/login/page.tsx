@@ -23,12 +23,22 @@ export default function LoginPage() {
     setLoading(true);
     try {
       const result = await signIn("credentials", {
-        email,
+        email: email.trim(),
         password,
         redirect: false,
       });
-      if (!result || result.error) {
-        setError("Invalid email or password. Account locks after 5 failed attempts.");
+      if (!result) {
+        setError(
+          "Authentication service returned no response. Verify AUTH_SECRET is set in Vercel Environment Variables and redeploy."
+        );
+      } else if (result.error) {
+        if (result.error === "CredentialsSignin") {
+          setError("Invalid email or password. Account locks after 5 failed attempts.");
+        } else {
+          setError(
+            `Authentication error (${result.error}). Verify AUTH_SECRET and DATABASE_URL in Vercel Environment Variables and redeploy.`
+          );
+        }
       } else {
         // Route each user strictly to their own role's portal
         const sessionRes = await fetch("/api/auth/session");
