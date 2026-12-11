@@ -2,7 +2,6 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { signIn } from "next-auth/react";
 import { ArrowLeft, GraduationCap, ShieldCheck } from "lucide-react";
 import { GoogleSignInButton } from "@/components/auth/google-signin-button";
 import { Alert } from "@/components/ui/alert";
@@ -10,6 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { FormField, Input } from "@/components/ui/input";
 import { PasswordInput } from "@/components/ui/password-input";
+import { signInWithCredentials } from "@/lib/auth/client-signin";
 
 export default function LoginPage() {
   const [email, setEmail] = React.useState("");
@@ -22,37 +22,15 @@ export default function LoginPage() {
     setError(null);
     setLoading(true);
     try {
-      const result = await signIn("credentials", {
-        email: email.trim(),
-        password,
-        redirect: false,
-      });
-      if (!result) {
-        setError(
-          "Authentication service returned no response. Verify AUTH_SECRET is set in Vercel Environment Variables and redeploy."
-        );
-      } else if (result.error) {
-        if (result.error === "CredentialsSignin") {
-          setError("Invalid email or password. Account locks after 5 failed attempts.");
-        } else {
-          setError(
-            `Authentication error (${result.error}). Verify AUTH_SECRET and DATABASE_URL in Vercel Environment Variables and redeploy.`
-          );
-        }
+      const result = await signInWithCredentials(email, password);
+      if (!result.ok) {
+        setError(result.error ?? "Invalid email or password.");
+      } else if (result.role === "ADMIN") {
+        window.location.href = "/admin/dashboard";
+      } else if (result.role === "INSTRUCTOR") {
+        window.location.href = "/instructor/dashboard";
       } else {
-        // Route each user strictly to their own role's portal
-        const sessionRes = await fetch("/api/auth/session");
-        const sessionData = sessionRes.ok
-          ? ((await sessionRes.json()) as { user?: { role?: string } })
-          : null;
-        const role = sessionData?.user?.role;
-        if (role === "ADMIN") {
-          window.location.href = "/admin/dashboard";
-        } else if (role === "INSTRUCTOR") {
-          window.location.href = "/instructor/dashboard";
-        } else {
-          window.location.href = "/dashboard";
-        }
+        window.location.href = "/dashboard";
       }
     } catch {
       setError("Could not reach the server. Confirm the app and database are running.");

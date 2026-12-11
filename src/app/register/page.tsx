@@ -2,7 +2,6 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { signIn } from "next-auth/react";
 import {
   ArrowLeft,
   BookOpen,
@@ -17,6 +16,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { FormField, Input } from "@/components/ui/input";
 import { PasswordInput } from "@/components/ui/password-input";
+import { signInWithCredentials } from "@/lib/auth/client-signin";
 
 export default function RegisterPage() {
   const [firstName, setFirstName] = React.useState("");
@@ -47,13 +47,9 @@ export default function RegisterPage() {
       }
 
       setSuccess("Account created! Signing you into your dashboard...");
-      const loginResult = await signIn("credentials", {
-        email,
-        password,
-        redirect: false,
-      });
+      const loginResult = await signInWithCredentials(email, password);
 
-      if (loginResult && !loginResult.error) {
+      if (loginResult.ok) {
         window.location.href = "/dashboard?welcome=1";
       } else {
         window.location.href = "/login?registered=1";

@@ -10,6 +10,9 @@ import {
 import { recordAuditLog } from "@/lib/security/audit";
 import { sendEmail } from "@/lib/email/mailer";
 
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+
 const RegisterSchema = z.object({
   email: z.string().trim().email().max(255),
   password: z.string().min(10).max(128),

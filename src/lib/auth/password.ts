@@ -1,5 +1,7 @@
-import { hash, verify } from "@node-rs/argon2";
 import crypto from "crypto";
+import { promisify } from "util";
+
+const scryptAsync = promisify(crypto.scrypt);
 
 const COMMON_BREACHED_PASSWORDS = new Set([
   "password123!",
@@ -47,21 +49,61 @@ export function validatePasswordStrength(password: string): PasswordValidationRe
   return { valid: errors.length === 0, errors };
 }
 
+async function loadArgon2(): Promise<typeof import("@node-rs/argon2") | null> {
+  try {
+    return await import("@node-rs/argon2");
+  } catch {
+    return null;
+  }
+}
+
+async function hashWithScrypt(plainPassword: string): Promise<string> {
+  const salt = crypto.randomBytes(16).toString("hex");
+  const derived = (await scryptAsync(plainPassword, salt, 64)) as Buffer;
+  return `$scrypt$${salt}$${derived.toString("hex")}`;
+}
+
+async function verifyWithScrypt(hashStr: string, plainPassword: string): Promise<boolean> {
+  const parts = hashStr.split("$");
+  // Format: ["", "scrypt", salt, hexKey]
+  if (parts.length !== 4 || parts[1] !== "scrypt" || !parts[2] || !parts[3]) {
+    return false;
+  }
+  const derived = (await scryptAsync(plainPassword, parts[2], 64)) as Buffer;
+  const expected = Buffer.from(parts[3], "hex");
+  if (derived.length !== expected.length) {
+    return false;
+  }
+  return crypto.timingSafeEqual(derived, expected);
+}
+
 /**
- * Hash a password with Argon2id (OWASP recommended parameters).
+ * Hash a password with Argon2id (OWASP recommended) and automatically fall back
+ * to Node's built-in memory-hard scrypt if the native argon2 binary is unavailable on serverless.
  */
 export async function hashPassword(plainPassword: string): Promise<string> {
-  return hash(plainPassword, {
-    algorithm: 2, // Argon2id
-    memoryCost: 19456, // 19 MiB
-    timeCost: 2,
-    parallelism: 1,
-  });
+  const argon2 = await loadArgon2();
+  if (argon2) {
+    return argon2.hash(plainPassword, {
+      algorithm: 2, // Argon2id
+      memoryCost: 19456, // 19 MiB
+      timeCost: 2,
+      parallelism: 1,
+    });
+  }
+  return hashWithScrypt(plainPassword);
 }
 
 export async function verifyPassword(hashStr: string, plainPassword: string): Promise<boolean> {
   try {
-    return await verify(hashStr, plainPassword);
+    if (hashStr.startsWith("$scrypt$")) {
+      return await verifyWithScrypt(hashStr, plainPassword);
+    }
+    const argon2 = await loadArgon2();
+    if (!argon2) {
+      return false;
+    }
+    return await argon2.verify(hashStr, plainPassword);
   } catch {
     return false;
   }
