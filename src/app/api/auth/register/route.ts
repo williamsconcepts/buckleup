@@ -68,11 +68,15 @@ export async function POST(request: NextRequest) {
     const { rawToken, tokenHash } = generateSecureToken();
 
     // SECURITY: Role is ALWAYS hardcoded to STUDENT on public signup (blocks mass-assignment)
+    // Until transactional email (RESEND_API_KEY) is configured, mark emailVerified immediately
+    // so new students are signed in smoothly into onboarding.
+    const emailConfigured = Boolean(process.env.RESEND_API_KEY);
     const user = await prisma.user.create({
       data: {
         email,
         passwordHash,
         role: "STUDENT",
+        emailVerified: emailConfigured ? null : new Date(),
         profile: {
           create: {
             firstName: parsed.data.firstName.trim(),
@@ -91,11 +95,13 @@ export async function POST(request: NextRequest) {
       },
     });
 
-    await sendEmail({
-      to: email,
-      subject: "Verify your Buckle Up Academy email",
-      text: `Welcome to Buckle Up Academy! Verify your email: ${process.env.NEXTAUTH_URL ?? "http://localhost:3000"}/verify-email?token=${rawToken}`,
-    });
+    if (emailConfigured) {
+      await sendEmail({
+        to: email,
+        subject: "Verify your Buckle Up Academy email",
+        text: `Welcome to Buckle Up Academy! Verify your email: ${process.env.NEXTAUTH_URL ?? "http://localhost:3000"}/verify-email?token=${rawToken}`,
+      });
+    }
 
     await recordAuditLog({
       actorId: user.id,
@@ -106,7 +112,10 @@ export async function POST(request: NextRequest) {
     });
 
     return NextResponse.json(
-      { message: "Account created. Please check your email to verify your account.", user },
+      {
+        message: "Account created! Taking you to your dashboard...",
+        user,
+      },
       { status: 201 }
     );
   } catch (error) {

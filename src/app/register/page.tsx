@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
+import { signIn } from "next-auth/react";
 import {
   ArrowLeft,
   BookOpen,
@@ -10,6 +11,7 @@ import {
   GraduationCap,
   ShieldCheck,
 } from "lucide-react";
+import { GoogleSignInButton } from "@/components/auth/google-signin-button";
 import { Alert } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -41,8 +43,20 @@ export default function RegisterPage() {
       const data = isJson ? ((await response.json()) as { error?: string; message?: string }) : {};
       if (!response.ok) {
         setError(data.error ?? `Registration failed (HTTP ${response.status}).`);
+        return;
+      }
+
+      setSuccess("Account created! Signing you into your dashboard...");
+      const loginResult = await signIn("credentials", {
+        email,
+        password,
+        redirect: false,
+      });
+
+      if (loginResult && !loginResult.error) {
+        window.location.href = "/dashboard?welcome=1";
       } else {
-        setSuccess(data.message ?? "Account created. Check your email to verify.");
+        window.location.href = "/login?registered=1";
       }
     } catch {
       setError("Could not reach the server. Confirm the app is running and try again.");
@@ -120,7 +134,8 @@ export default function RegisterPage() {
               automatically.
             </CardDescription>
           </CardHeader>
-          <CardContent>
+          <CardContent className="space-y-4">
+            <GoogleSignInButton callbackUrl="/dashboard?welcome=1" />
             <form onSubmit={handleSubmit} className="space-y-4">
               {error ? <Alert variant="error">{error}</Alert> : null}
               {success ? <Alert variant="success">{success}</Alert> : null}

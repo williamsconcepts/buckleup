@@ -4,6 +4,7 @@ import * as React from "react";
 import Link from "next/link";
 import { signIn } from "next-auth/react";
 import { ArrowLeft, GraduationCap, Lock, ShieldCheck } from "lucide-react";
+import { GoogleSignInButton } from "@/components/auth/google-signin-button";
 import { Alert } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -94,7 +95,8 @@ export default function LoginPage() {
               Enter your email and password to access your Student, Instructor, or Admin portal.
             </CardDescription>
           </CardHeader>
-          <CardContent>
+          <CardContent className="space-y-4">
+            <GoogleSignInButton callbackUrl="/dashboard" />
             <form onSubmit={handleSubmit} className="space-y-4">
               {error ? <Alert variant="error">{error}</Alert> : null}
 
