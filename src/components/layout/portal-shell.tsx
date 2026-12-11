@@ -14,11 +14,12 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { MobileNavMenu } from "@/components/layout/mobile-nav";
 
 export function PublicHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-navy-light bg-navy text-white">
-      <div className="container flex h-16 items-center justify-between gap-4">
+      <div className="container relative flex h-16 items-center justify-between gap-4">
         <Link href="/" className="flex items-center gap-2.5">
           <div className="flex h-8 w-8 items-center justify-center rounded-md bg-brand-orange text-navy">
             <GraduationCap className="h-5 w-5" aria-hidden="true" />
@@ -45,12 +46,18 @@ export function PublicHeader() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Button asChild size="sm" variant="ghost" className="text-tint-mid hover:bg-navy-light hover:text-white">
+          <Button
+            asChild
+            size="sm"
+            variant="ghost"
+            className="hidden text-tint-mid hover:bg-navy-light hover:text-white sm:inline-flex"
+          >
             <Link href="/login">Sign In</Link>
           </Button>
           <Button asChild size="sm" variant="primary">
             <Link href="/register">Get Started</Link>
           </Button>
+          <MobileNavMenu />
         </div>
       </div>
     </header>
@@ -64,8 +71,8 @@ export function PublicFooter() {
         <div className="space-y-2">
           <p className="font-bold text-white">Buckle Up Academy</p>
           <p className="text-caption text-tint-strong">
-            Structured 12-week technical courses and free self-paced soft-skill courses designed
-            for practical career growth.
+            Structured 12-week technical courses and free self-paced soft-skill courses designed for
+            practical career growth.
           </p>
         </div>
         <div className="space-y-2">
@@ -190,7 +197,12 @@ export function PortalShell({
             <Badge variant="orange">{role}</Badge>
           </div>
           <div className="flex items-center gap-2">
-            <Button asChild size="sm" variant="outline" className="border-navy-muted bg-navy-light text-white hover:bg-navy-muted hover:text-white">
+            <Button
+              asChild
+              size="sm"
+              variant="outline"
+              className="border-navy-muted bg-navy-light text-white hover:bg-navy-muted hover:text-white"
+            >
               <Link href="/catalog">Catalog</Link>
             </Button>
           </div>
