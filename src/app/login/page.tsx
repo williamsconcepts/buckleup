@@ -32,7 +32,19 @@ export default function LoginPage() {
       if (!result || result.error) {
         setError("Invalid credentials or 2FA code. Account locks after 5 failed attempts.");
       } else {
-        window.location.href = "/dashboard";
+        // Route each user strictly to their own role's portal
+        const sessionRes = await fetch("/api/auth/session");
+        const sessionData = sessionRes.ok
+          ? ((await sessionRes.json()) as { user?: { role?: string } })
+          : null;
+        const role = sessionData?.user?.role;
+        if (role === "ADMIN") {
+          window.location.href = "/admin/dashboard";
+        } else if (role === "INSTRUCTOR") {
+          window.location.href = "/instructor/dashboard";
+        } else {
+          window.location.href = "/dashboard";
+        }
       }
     } catch {
       setError("Could not reach the server. Confirm the app and database are running.");

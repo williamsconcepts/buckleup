@@ -7,9 +7,8 @@ import { Menu, X } from "lucide-react";
 const MOBILE_LINKS = [
   { href: "/catalog?type=SOFT", label: "Free Soft Skills" },
   { href: "/catalog?type=HARD", label: "12-Week Hard Skills" },
-  { href: "/dashboard", label: "Student Portal" },
-  { href: "/instructor/dashboard", label: "Instructor Portal" },
-  { href: "/admin/dashboard", label: "Admin Console" },
+  { href: "/catalog", label: "Full Catalog" },
+  { href: "/verify/BUA-2026-SAMPLE", label: "Verify Certificate" },
   { href: "/login", label: "Sign In" },
   { href: "/register", label: "Create Free Account" },
 ];

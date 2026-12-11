@@ -10,11 +10,11 @@ import {
   Settings,
   Shield,
   Tag,
-  Users,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { MobileNavMenu } from "@/components/layout/mobile-nav";
+import { SignOutButton } from "@/components/auth/sign-out-button";
 
 export function PublicHeader() {
   return (
@@ -34,14 +34,14 @@ export function PublicHeader() {
           <Link href="/catalog?type=HARD" className="text-small text-tint-mid hover:text-white">
             12-Week Hard Skills
           </Link>
-          <Link href="/dashboard" className="text-small text-tint-mid hover:text-white">
-            Student Portal
+          <Link href="/catalog" className="text-small text-tint-mid hover:text-white">
+            Full Catalog
           </Link>
-          <Link href="/instructor/dashboard" className="text-small text-tint-mid hover:text-white">
-            Instructors
-          </Link>
-          <Link href="/admin/dashboard" className="text-small text-tint-mid hover:text-white">
-            Admin
+          <Link
+            href="/verify/BUA-2026-SAMPLE"
+            className="text-small text-tint-mid hover:text-white"
+          >
+            Verify Certificate
           </Link>
         </nav>
 
@@ -101,21 +101,16 @@ export function PublicFooter() {
           </ul>
         </div>
         <div className="space-y-2">
-          <p className="font-semibold text-white">Portals</p>
+          <p className="font-semibold text-white">Account</p>
           <ul className="space-y-1 text-caption">
             <li>
-              <Link href="/dashboard" className="hover:text-white">
-                Student Dashboard
+              <Link href="/register" className="hover:text-white">
+                Create Free Account
               </Link>
             </li>
             <li>
-              <Link href="/instructor/dashboard" className="hover:text-white">
-                Instructor Portal
-              </Link>
-            </li>
-            <li>
-              <Link href="/admin/dashboard" className="hover:text-white">
-                Admin Console
+              <Link href="/login" className="hover:text-white">
+                Sign In
               </Link>
             </li>
             <li>
@@ -128,13 +123,9 @@ export function PublicFooter() {
         <div className="space-y-2">
           <p className="font-semibold text-white">Standards</p>
           <ul className="space-y-1 text-caption">
-            <li>
-              <Link href="/design-system" className="hover:text-white">
-                Design System
-              </Link>
-            </li>
             <li>Payments secured by Paystack (NGN)</li>
             <li>NDPR-aligned data protection</li>
+            <li>Mobile-first, low-bandwidth delivery</li>
           </ul>
         </div>
       </div>
@@ -164,7 +155,6 @@ const PORTAL_NAV: Record<"STUDENT" | "INSTRUCTOR" | "ADMIN", NavItem[]> = {
     { href: "/admin/dashboard", label: "Analytics & Overview", icon: LayoutDashboard },
     { href: "/admin/courses", label: "Course Builder & Import", icon: BookOpen },
     { href: "/admin/pricing", label: "Price Rules & Queue", icon: CreditCard },
-    { href: "/instructor/dashboard", label: "Instructors", icon: Users },
     { href: "/api/admin/audit-logs/export", label: "Export Audit CSV", icon: Shield },
     { href: "/design-system", label: "Design System", icon: Settings },
   ],
@@ -205,6 +195,7 @@ export function PortalShell({
             >
               <Link href="/catalog">Catalog</Link>
             </Button>
+            <SignOutButton />
           </div>
         </div>
       </header>

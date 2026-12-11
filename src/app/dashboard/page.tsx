@@ -13,7 +13,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { ProgressBar } from "@/components/ui/progress";
-import { getCurrentUser } from "@/lib/auth/session";
+import { requirePortalRole } from "@/lib/auth/portal-guard";
 import { prisma } from "@/lib/db/prisma";
 
 export const dynamic = "force-dynamic";
@@ -23,6 +23,8 @@ export default async function StudentDashboardPage({
 }: {
   searchParams: Promise<{ welcome?: string }>;
 }) {
+  // Enforce strict Student-only dashboard isolation (Instructors & Admins redirect to their own portal)
+  const user = await requirePortalRole(["STUDENT"]);
   const params = await searchParams;
   const showWelcome = params.welcome === "1";
 
@@ -37,33 +39,30 @@ export default async function StudentDashboardPage({
   }> = [];
 
   try {
-    const user = await getCurrentUser();
-    if (user) {
-      const dbUser = await prisma.user.findUnique({
-        where: { id: user.id },
-        include: {
-          profile: { select: { firstName: true } },
-          enrollments: {
-            where: { status: { in: ["ACTIVE", "COMPLETED"] } },
-            include: {
-              courseLevel: {
-                include: { course: { select: { slug: true, title: true, type: true } } },
-              },
+    const dbUser = await prisma.user.findUnique({
+      where: { id: user.id },
+      include: {
+        profile: { select: { firstName: true } },
+        enrollments: {
+          where: { status: { in: ["ACTIVE", "COMPLETED"] } },
+          include: {
+            courseLevel: {
+              include: { course: { select: { slug: true, title: true, type: true } } },
             },
-            orderBy: { enrolledAt: "desc" },
           },
+          orderBy: { enrolledAt: "desc" },
         },
-      });
-      firstName = dbUser?.profile?.firstName;
-      enrolledItems = (dbUser?.enrollments ?? []).map((e) => ({
-        id: e.id,
-        courseSlug: e.courseLevel.course.slug,
-        courseTitle: e.courseLevel.course.title,
-        levelTitle: e.courseLevel.title,
-        courseType: e.courseLevel.course.type,
-        progressPercent: e.progressPercent,
-      }));
-    }
+      },
+    });
+    firstName = dbUser?.profile?.firstName;
+    enrolledItems = (dbUser?.enrollments ?? []).map((e) => ({
+      id: e.id,
+      courseSlug: e.courseLevel.course.slug,
+      courseTitle: e.courseLevel.course.title,
+      levelTitle: e.courseLevel.title,
+      courseType: e.courseLevel.course.type,
+      progressPercent: e.progressPercent,
+    }));
   } catch {
     // Graceful fallback when DB is unreachable
   }
