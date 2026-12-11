@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js & Build Caches
+.next/
+out/
+build/
+dist/
+.vercel/
+.turbo/
+.cache/
+.npm/
+.husky/_/
+
+# Testing & Coverage
+coverage/
+playwright-report/
+test-results/
+
+# Environment
+.env
+.env*.local
+
+# Generated binary course materials (uploaded to R2; regenerated via scripts/generate-materials)
+content/materials/**/*.pdf
+content/materials/**/*.pptx
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
