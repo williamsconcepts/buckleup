@@ -18,6 +18,7 @@
     "db:validate": "prisma validate",
     "db:migrate": "prisma migrate dev",
     "db:seed": "tsx prisma/seed.ts",
+    "postinstall": "prisma generate",
     "prepare": "husky"
   },
   "prisma": {

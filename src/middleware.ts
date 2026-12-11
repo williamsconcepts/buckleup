@@ -7,10 +7,13 @@ function generateNonce(): string {
   return btoa(String.fromCharCode(...bytes));
 }
 
-export function buildCspHeader(nonce: string, isDev = process.env.NODE_ENV !== "production"): string {
+export function buildCspHeader(isDev = process.env.NODE_ENV !== "production"): string {
+  // Note: Next.js static prerendered App Router pages emit inline hydration scripts
+  // without per-request nonces. Using 'self' 'unsafe-inline' avoids blocking hydration
+  // (blank screen on Vercel) while keeping strict origin, object, and framing controls.
   const scriptSrc = isDev
-    ? `'self' 'nonce-${nonce}' 'unsafe-eval' https://challenges.cloudflare.com https://js.paystack.co`
-    : `'self' 'nonce-${nonce}' https://challenges.cloudflare.com https://js.paystack.co`;
+    ? "'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com https://js.paystack.co"
+    : "'self' 'unsafe-inline' https://challenges.cloudflare.com https://js.paystack.co";
 
   return [
     "default-src 'self'",
@@ -46,14 +49,16 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(loginUrl);
   }
 
+  const csp = buildCspHeader();
   const requestHeaders = new Headers(request.headers);
   requestHeaders.set("x-nonce", nonce);
+  requestHeaders.set("Content-Security-Policy", csp);
 
   const response = NextResponse.next({
     request: { headers: requestHeaders },
   });
 
-  response.headers.set("Content-Security-Policy", buildCspHeader(nonce));
+  response.headers.set("Content-Security-Policy", csp);
   response.headers.set("Strict-Transport-Security", "max-age=63072000; includeSubDomains; preload");
   response.headers.set("X-Frame-Options", "DENY");
   response.headers.set("X-Content-Type-Options", "nosniff");
